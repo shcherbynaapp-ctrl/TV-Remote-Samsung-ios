@@ -1,0 +1,533 @@
+{
+  "name": "TV Remote for Samsung Tizen",
+  "supportUrl": "https://shcherbynaapp-ctrl.github.io/TV-Remote-Samsung-ios/support/",
+  "marketingUrl": "https://shcherbynaapp-ctrl.github.io/TV-Remote-Samsung-ios/",
+  "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/TV-Remote-Samsung-ios/privacy/",
+  "storeGroups": {
+    "United States": [
+      "en-US",
+      "en-GB",
+      "es-MX"
+    ],
+    "Canada": [
+      "en-CA",
+      "fr-CA"
+    ]
+  },
+  "locales": [
+    {
+      "language": "English (U.S.)",
+      "codes": [
+        "en-US"
+      ],
+      "subtitle": "Smart Wi-Fi Clicker & Touchpad",
+      "keywords": "universal,controller,television,keyboard,mouse,qled,oled,crystal,uhd,4k,volume,channel,free,zapper",
+      "promotionalText": "Control your Samsung TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just press Allow on the TV once.",
+      "description": "Turn your iPhone into a fast, beautiful remote for your Samsung Smart TV with Tizen.\n\n• Finds your TV automatically on your Wi-Fi\n• Connect once: just press Allow on the TV\n• D-pad, OK, Back, Home, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to move, tap for OK\n• Keyboard: type searches on the TV from your phone\n• Open YouTube, Netflix, Prime Video, Disney+ and more in one tap\n• Media keys, number pad, color buttons, haptic feedback\n• Change the TV volume with your iPhone's volume buttons\n• Several TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi: your iPhone and TV must be on the same network. For Samsung Smart TVs with Tizen (2016 and newer).\nSamsung and Tizen are trademarks of their owners. This app is not affiliated with Samsung Electronics."
+    },
+    {
+      "language": "English (U.K.)",
+      "codes": [
+        "en-GB"
+      ],
+      "subtitle": "Wi-Fi Handset with Trackpad",
+      "keywords": "telly,typing,input,cast,media,player,dpad,mute,power,screen,home,box,netflix,youtube,display,easy",
+      "promotionalText": "Control your Samsung telly from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just press Allow on the TV once.",
+      "description": "Turn your iPhone into a fast, beautiful remote for your Samsung Smart TV (telly) with Tizen.\n\n• Finds your TV automatically on your Wi-Fi\n• Connect once: just press Allow on the TV\n• D-pad, OK, Back, Home, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to move, tap for OK\n• Keyboard: type searches on the TV from your phone\n• Open YouTube, Netflix, Prime Video, Disney+ and more in one tap\n• Media keys, number pad, colour buttons, haptic feedback\n• Change the TV volume with your iPhone's volume buttons\n• Several TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi: your iPhone and TV must be on the same network. For Samsung Smart TVs with Tizen (2016 and newer).\nSamsung and Tizen are trademarks of their owners. This app is not affiliated with Samsung Electronics."
+    },
+    {
+      "language": "English (Australia)",
+      "codes": [
+        "en-AU"
+      ],
+      "subtitle": "Smart Wi-Fi Clicker & Touchpad",
+      "keywords": "universal,controller,television,telly,keyboard,mouse,qled,oled,uhd,4k,volume,channel,free,trackpad",
+      "promotionalText": "Control your Samsung TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just press Allow on the TV once.",
+      "description": "Turn your iPhone into a fast, beautiful remote for your Samsung Smart TV with Tizen.\n\n• Finds your TV automatically on your Wi-Fi\n• Connect once: just press Allow on the TV\n• D-pad, OK, Back, Home, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to move, tap for OK\n• Keyboard: type searches on the TV from your phone\n• Open YouTube, Netflix, Prime Video, Disney+ and more in one tap\n• Media keys, number pad, colour buttons, haptic feedback\n• Change the TV volume with your iPhone's volume buttons\n• Several TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi: your iPhone and TV must be on the same network. For Samsung Smart TVs with Tizen (2016 and newer).\nSamsung and Tizen are trademarks of their owners. This app is not affiliated with Samsung Electronics."
+    },
+    {
+      "language": "English (Canada)",
+      "codes": [
+        "en-CA"
+      ],
+      "subtitle": "Smart Wi-Fi Clicker & Touchpad",
+      "keywords": "universal,controller,television,keyboard,mouse,qled,oled,crystal,uhd,4k,volume,channel,free,zapper",
+      "promotionalText": "Control your Samsung TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just press Allow on the TV once.",
+      "description": "Turn your iPhone into a fast, beautiful remote for your Samsung Smart TV with Tizen.\n\n• Finds your TV automatically on your Wi-Fi\n• Connect once: just press Allow on the TV\n• D-pad, OK, Back, Home, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to move, tap for OK\n• Keyboard: type searches on the TV from your phone\n• Open YouTube, Netflix, Prime Video, Disney+ and more in one tap\n• Media keys, number pad, color buttons, haptic feedback\n• Change the TV volume with your iPhone's volume buttons\n• Several TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi: your iPhone and TV must be on the same network. For Samsung Smart TVs with Tizen (2016 and newer).\nSamsung and Tizen are trademarks of their owners. This app is not affiliated with Samsung Electronics."
+    },
+    {
+      "language": "Spanish (Mexico)",
+      "codes": [
+        "es-MX"
+      ],
+      "subtitle": "Control remoto Wi-Fi, touchpad",
+      "keywords": "televisor,pantalla,teclado,ratón,mando,botones,canales,volumen,gratis,inteligente,aplicación",
+      "promotionalText": "Controla tu TV Samsung desde el iPhone: cruceta neón, touchpad, teclado y apps con un toque. Gratis, sin anuncios ni suscripciones. Solo pulsa Permitir en la TV.",
+      "description": "Convierte tu iPhone en un control rápido y bonito para tu Samsung Smart TV con Tizen.\n\n• Encuentra tu TV automáticamente en tu Wi-Fi\n• Conexión única: solo pulsa Permitir en la TV\n• Cruceta, OK, Atrás, Inicio, Encendido, Volumen, Silencio, Canales\n• Touchpad con sensibilidad ajustable: desliza para moverte, toca para OK\n• Teclado: escribe búsquedas en la TV desde tu teléfono\n• Abre YouTube, Netflix, Prime Video, Disney+ y más con un toque\n• Teclas multimedia, teclado numérico, botones de color, respuesta háptica\n• Cambia el volumen de la TV con los botones de volumen del iPhone\n• Varias TV, diseño neón oscuro con animaciones fluidas\n• Gratis: sin anuncios ni suscripciones\n\nFunciona por tu Wi-Fi local: el iPhone y la TV deben estar en la misma red. Para Samsung Smart TV con Tizen (2016 y posteriores).\nSamsung y Tizen son marcas de sus propietarios. Esta app no está afiliada a Samsung Electronics."
+    },
+    {
+      "language": "Spanish (Spain)",
+      "codes": [
+        "es-ES"
+      ],
+      "subtitle": "Mando a distancia por Wi-Fi",
+      "keywords": "televisor,tele,pantalla,teclado,ratón,universal,control,touchpad,canales,volumen,gratis,qled",
+      "promotionalText": "Controla tu tele Samsung desde el iPhone: cruceta neón, touchpad, teclado y apps con un toque. Gratis, sin anuncios ni suscripciones. Solo pulsa Permitir en la TV.",
+      "description": "Convierte tu iPhone en un mando rápido y bonito para tu Samsung Smart TV con Tizen.\n\n• Encuentra tu TV automáticamente en tu Wi-Fi\n• Conexión única: solo pulsa Permitir en la TV\n• Cruceta, OK, Atrás, Inicio, Encendido, Volumen, Silencio, Canales\n• Touchpad con sensibilidad ajustable: desliza para moverte, toca para OK\n• Teclado: escribe búsquedas en la TV desde tu teléfono\n• Abre YouTube, Netflix, Prime Video, Disney+ y más con un toque\n• Teclas multimedia, teclado numérico, botones de color, respuesta háptica\n• Cambia el volumen de la TV con los botones de volumen del iPhone\n• Varias TV, diseño neón oscuro con animaciones fluidas\n• Gratis: sin anuncios ni suscripciones\n\nFunciona por tu Wi-Fi local: el iPhone y la TV deben estar en la misma red. Para Samsung Smart TV con Tizen (2016 y posteriores).\nSamsung y Tizen son marcas de sus propietarios. Esta app no está afiliada a Samsung Electronics."
+    },
+    {
+      "language": "French",
+      "codes": [
+        "fr-FR"
+      ],
+      "subtitle": "Télécommande Wi-Fi et pavé",
+      "keywords": "télé,télévision,écran,clavier,souris,universelle,contrôle,touchpad,chaînes,volume,gratuit,qled",
+      "promotionalText": "Pilotez votre TV Samsung depuis l'iPhone : croix néon, pavé tactile, clavier et apps en un geste. Gratuit, sans pub ni abonnement. Autorisez une fois sur la TV.",
+      "description": "Transformez votre iPhone en une télécommande rapide et élégante pour votre Samsung Smart TV sous Tizen.\n\n• Trouve votre TV automatiquement sur votre Wi-Fi\n• Connexion unique : appuyez simplement sur Autoriser sur la TV\n• Croix directionnelle, OK, Retour, Accueil, Marche, Volume, Muet, Chaînes\n• Pavé tactile à sensibilité réglable : glissez pour naviguer, touchez pour OK\n• Clavier : tapez vos recherches sur la TV depuis votre téléphone\n• Ouvrez YouTube, Netflix, Prime Video, Disney+ et plus en un geste\n• Touches multimédia, pavé numérique, touches de couleur, retour haptique\n• Réglez le volume de la TV avec les boutons de volume de l'iPhone\n• Plusieurs TV, design néon sombre aux animations fluides\n• Gratuit : sans publicité ni abonnement\n\nFonctionne sur votre Wi-Fi local : l'iPhone et la TV doivent être sur le même réseau. Pour Samsung Smart TV sous Tizen (2016 et plus récents).\nSamsung et Tizen sont des marques de leurs propriétaires. Cette app n'est pas affiliée à Samsung Electronics."
+    },
+    {
+      "language": "French (Canada)",
+      "codes": [
+        "fr-CA"
+      ],
+      "subtitle": "Télécommande Wi-Fi et pavé",
+      "keywords": "télé,télévision,écran,clavier,souris,universelle,manette,chaînes,son,gratuit,zappette,intelligente",
+      "promotionalText": "Pilotez votre téléviseur Samsung depuis l'iPhone : croix néon, pavé tactile, clavier et apps en un geste. Gratuit, sans pub ni abonnement. Autorisez une fois.",
+      "description": "Transformez votre iPhone en une télécommande rapide et élégante pour votre Samsung Smart TV sous Tizen.\n\n• Trouve votre téléviseur automatiquement sur votre Wi-Fi\n• Connexion unique : appuyez simplement sur Autoriser sur le téléviseur\n• Croix directionnelle, OK, Retour, Accueil, Marche, Volume, Muet, Chaînes\n• Pavé tactile à sensibilité réglable : glissez pour naviguer, touchez pour OK\n• Clavier : tapez vos recherches sur le téléviseur depuis votre téléphone\n• Ouvrez YouTube, Netflix, Prime Video, Disney+ et plus en un geste\n• Touches multimédia, pavé numérique, touches de couleur, retour haptique\n• Réglez le volume de la TV avec les boutons de volume de l'iPhone\n• Plusieurs TV, design néon sombre aux animations fluides\n• Gratuit : sans publicité ni abonnement\n\nFonctionne sur votre Wi-Fi local : l'iPhone et la TV doivent être sur le même réseau. Pour Samsung Smart TV sous Tizen (2016 et plus récents).\nSamsung et Tizen sont des marques de leurs propriétaires. Cette app n'est pas affiliée à Samsung Electronics."
+    },
+    {
+      "language": "German",
+      "codes": [
+        "de-DE"
+      ],
+      "subtitle": "Fernbedienung per WLAN",
+      "keywords": "fernseher,steuerung,touchpad,tastatur,maus,universal,lautstärke,sender,kostenlos,qled,oled,glotze",
+      "promotionalText": "Steuere deinen Samsung Fernseher mit dem iPhone: Neon-Steuerkreuz, Touchpad, Tastatur und Apps mit einem Tipp. Kostenlos, ohne Werbung und Abo.",
+      "description": "Mach dein iPhone zu einer schnellen, schönen Fernbedienung für deinen Samsung Smart TV mit Tizen.\n\n• Findet deinen Fernseher automatisch im WLAN\n• Einmal verbinden: einfach am Fernseher auf Zulassen drücken\n• Steuerkreuz, OK, Zurück, Home, Ein/Aus, Lautstärke, Stumm, Sender\n• Touchpad mit einstellbarer Empfindlichkeit: wischen zum Bewegen, tippen für OK\n• Tastatur: Suchbegriffe vom Handy aus auf dem Fernseher eingeben\n• YouTube, Netflix, Prime Video, Disney+ und mehr mit einem Tipp öffnen\n• Medientasten, Ziffernblock, Farbtasten, haptisches Feedback\n• Lautstärke des Fernsehers mit den Lautstärketasten des iPhone ändern\n• Mehrere Fernseher, dunkles Neon-Design mit flüssigen Animationen\n• Kostenlos: keine Werbung, keine Abos\n\nFunktioniert über dein lokales WLAN: iPhone und Fernseher müssen im selben Netzwerk sein. Für Samsung Smart TVs mit Tizen (ab 2016).\nSamsung und Tizen sind Marken ihrer Inhaber. Diese App steht in keiner Verbindung zu Samsung Electronics."
+    },
+    {
+      "language": "Italian",
+      "codes": [
+        "it"
+      ],
+      "subtitle": "Telecomando Wi-Fi e touchpad",
+      "keywords": "televisore,televisione,schermo,tastiera,mouse,universale,controllo,canali,volume,gratis,qled,oled",
+      "promotionalText": "Controlla la tua TV Samsung dall'iPhone: croce al neon, touchpad, tastiera e app con un tocco. Gratis, senza pubblicità né abbonamenti. Consenti una volta sulla TV.",
+      "description": "Trasforma il tuo iPhone in un telecomando veloce ed elegante per la tua Samsung Smart TV con Tizen.\n\n• Trova la TV automaticamente sul tuo Wi-Fi\n• Connessione unica: basta premere Consenti sulla TV\n• Croce direzionale, OK, Indietro, Home, Accensione, Volume, Muto, Canali\n• Touchpad con sensibilità regolabile: scorri per muoverti, tocca per OK\n• Tastiera: scrivi le ricerche sulla TV dal telefono\n• Apri YouTube, Netflix, Prime Video, Disney+ e altro con un tocco\n• Tasti multimediali, tastierino numerico, tasti colorati, feedback aptico\n• Cambia il volume della TV con i tasti volume dell'iPhone\n• Più TV, design neon scuro con animazioni fluide\n• Gratis: niente pubblicità, niente abbonamenti\n\nFunziona sul Wi-Fi locale: iPhone e TV devono essere sulla stessa rete. Per Samsung Smart TV con Tizen (dal 2016 in poi).\nSamsung e Tizen sono marchi dei rispettivi proprietari. Questa app non è affiliata a Samsung Electronics."
+    },
+    {
+      "language": "Portuguese (Portugal)",
+      "codes": [
+        "pt-PT"
+      ],
+      "subtitle": "Comando à distância por Wi-Fi",
+      "keywords": "televisão,televisor,ecrã,teclado,rato,universal,controlo,touchpad,canais,volume,grátis,qled,app",
+      "promotionalText": "Controle a sua TV Samsung no iPhone: direcional néon, touchpad, teclado e apps com um toque. Grátis, sem anúncios nem subscrições. Basta Permitir na TV uma vez.",
+      "description": "Transforme o seu iPhone num comando rápido e bonito para a sua Samsung Smart TV com Tizen.\n\n• Encontra a TV automaticamente no seu Wi-Fi\n• Ligação única: basta tocar em Permitir na TV\n• Direcional, OK, Voltar, Início, Ligar, Volume, Silêncio, Canais\n• Touchpad com sensibilidade ajustável: deslize para mover, toque para OK\n• Teclado: escreva pesquisas na TV a partir do telemóvel\n• Abra YouTube, Netflix, Prime Video, Disney+ e mais com um toque\n• Teclas multimédia, teclado numérico, botões de cor, resposta háptica\n• Mude o volume da TV com os botões de volume do iPhone\n• Várias TV, design néon escuro com animações suaves\n• Grátis: sem anúncios nem subscrições\n\nFunciona pelo Wi-Fi local: o iPhone e a TV têm de estar na mesma rede. Para Samsung Smart TV com Tizen (2016 e mais recentes).\nSamsung e Tizen são marcas dos respetivos proprietários. Esta app não é afiliada à Samsung Electronics."
+    },
+    {
+      "language": "Portuguese (Brazil)",
+      "codes": [
+        "pt-BR"
+      ],
+      "subtitle": "Controle remoto Wi-Fi e mouse",
+      "keywords": "televisão,televisor,tela,teclado,touchpad,universal,canais,volume,grátis,qled,oled,inteligente,app",
+      "promotionalText": "Controle sua TV Samsung pelo iPhone: direcional neon, touchpad, teclado e apps com um toque. Grátis, sem anúncios nem assinaturas. Basta Permitir na TV uma vez.",
+      "description": "Transforme seu iPhone em um controle rápido e bonito para sua Samsung Smart TV com Tizen.\n\n• Encontra a TV automaticamente no seu Wi-Fi\n• Conexão única: é só tocar em Permitir na TV\n• Direcional, OK, Voltar, Início, Ligar, Volume, Mudo, Canais\n• Touchpad com sensibilidade ajustável: deslize para mover, toque para OK\n• Teclado: digite buscas na TV pelo celular\n• Abra YouTube, Netflix, Prime Video, Disney+ e mais com um toque\n• Teclas de mídia, teclado numérico, botões coloridos, resposta tátil\n• Mude o volume da TV com os botões de volume do iPhone\n• Várias TVs, design neon escuro com animações suaves\n• Grátis: sem anúncios nem assinaturas\n\nFunciona pelo Wi-Fi local: o iPhone e a TV precisam estar na mesma rede. Para Samsung Smart TV com Tizen (2016 em diante).\nSamsung e Tizen são marcas de seus proprietários. Este app não é afiliado à Samsung Electronics."
+    },
+    {
+      "language": "Russian",
+      "codes": [
+        "ru"
+      ],
+      "subtitle": "Пульт для телевизора по Wi-Fi",
+      "keywords": "телевизор,телик,управление,тачпад,клавиатура,мышь,универсальный,громкость,каналы,бесплатно,самсунг",
+      "promotionalText": "Управляйте телевизором Samsung с iPhone: неоновый джойстик, тачпад, клавиатура и приложения в одно касание. Бесплатно, без рекламы и подписок.",
+      "description": "Превратите iPhone в быстрый и красивый пульт для Samsung Smart TV на Tizen.\n\n• Сам находит телевизор в вашей сети Wi-Fi\n• Подключение один раз: просто нажмите «Разрешить» на ТВ\n• Джойстик, OK, Назад, Домой, Питание, Громкость, Без звука, Каналы\n• Тачпад с регулируемой чувствительностью: свайп для перемещения, касание для OK\n• Клавиатура: вводите поиск на телевизоре с телефона\n• Открывайте YouTube, Netflix, Prime Video, Disney+ и другие в одно касание\n• Медиакнопки, цифры, цветные кнопки, тактильный отклик\n• Меняйте громкость ТВ кнопками громкости iPhone\n• Несколько телевизоров, тёмный неоновый дизайн с плавными анимациями\n• Бесплатно: без рекламы и подписок\n\nРаботает по локальной сети Wi-Fi: iPhone и ТВ должны быть в одной сети. Для Samsung Smart TV на Tizen (2016 года и новее).\nSamsung и Tizen являются товарными знаками их владельцев. Приложение не связано с Samsung Electronics."
+    },
+    {
+      "language": "Ukrainian",
+      "codes": [
+        "uk"
+      ],
+      "subtitle": "Пульт для телевізора по Wi-Fi",
+      "keywords": "телевізор,керування,тачпад,клавіатура,миша,універсальний,гучність,канали,безкоштовно,самсунг",
+      "promotionalText": "Керуйте телевізором Samsung з iPhone: неоновий джойстик, тачпад, клавіатура й застосунки в один дотик. Безкоштовно, без реклами та підписок.",
+      "description": "Перетворіть iPhone на швидкий і гарний пульт для Samsung Smart TV на Tizen.\n\n• Сам знаходить телевізор у вашій мережі Wi-Fi\n• Підключення один раз: просто натисніть «Дозволити» на ТВ\n• Джойстик, OK, Назад, Додому, Живлення, Гучність, Без звуку, Канали\n• Тачпад з регульованою чутливістю: свайп для переміщення, дотик для OK\n• Клавіатура: вводьте пошук на телевізорі з телефона\n• Відкривайте YouTube, Netflix, Prime Video, Disney+ та інші в один дотик\n• Медіакнопки, цифри, кольорові кнопки, тактильний відгук\n• Змінюйте гучність ТВ кнопками гучності iPhone\n• Кілька телевізорів, темний неоновий дизайн із плавними анімаціями\n• Безкоштовно: без реклами й підписок\n\nПрацює через локальну мережу Wi-Fi: iPhone і ТВ мають бути в одній мережі. Для Samsung Smart TV на Tizen (2016 року й новіших).\nSamsung і Tizen є торговельними марками їхніх власників. Застосунок не пов'язаний із Samsung Electronics."
+    },
+    {
+      "language": "Turkish",
+      "codes": [
+        "tr"
+      ],
+      "subtitle": "Wi-Fi ile televizyon kumandası",
+      "keywords": "kumanda,uzaktan,kontrol,touchpad,klavye,fare,evrensel,ses,kanal,ücretsiz,akıllı,qled,oled,uygulama",
+      "promotionalText": "Samsung TV'nizi iPhone'dan yönetin: neon yön tuşları, touchpad, klavye ve tek dokunuşla uygulamalar. Ücretsiz, reklamsız, abonelik yok. TV'de bir kez İzin Ver'e basın.",
+      "description": "iPhone'unuzu Tizen'li Samsung Smart TV'niz için hızlı ve şık bir kumandaya dönüştürün.\n\n• TV'nizi Wi-Fi ağınızda otomatik bulur\n• Tek seferlik bağlantı: TV'de İzin Ver'e basmanız yeterli\n• Yön tuşları, OK, Geri, Ana Sayfa, Güç, Ses, Sessiz, Kanallar\n• Hassasiyeti ayarlanabilen touchpad: kaydırarak gezinin, OK için dokunun\n• Klavye: aramaları telefondan TV'ye yazın\n• YouTube, Netflix, Prime Video, Disney+ ve daha fazlasını tek dokunuşla açın\n• Medya tuşları, sayı tuşları, renkli tuşlar, dokunsal geri bildirim\n• TV sesini iPhone'un ses tuşlarıyla değiştirin\n• Birden fazla TV, akıcı animasyonlu koyu neon tasarım\n• Ücretsiz: reklam yok, abonelik yok\n\nYerel Wi-Fi üzerinden çalışır: iPhone ve TV aynı ağda olmalıdır. Tizen'li Samsung Smart TV'ler için (2016 ve sonrası).\nSamsung ve Tizen, sahiplerinin ticari markalarıdır. Bu uygulamanın Samsung Electronics ile bağlantısı yoktur."
+    },
+    {
+      "language": "Japanese",
+      "codes": [
+        "ja"
+      ],
+      "subtitle": "Wi-Fiでテレビ操作・タッチパッド",
+      "keywords": "リモコン,テレビ,操作,タッチパッド,キーボード,マウス,音量,チャンネル,無料,スマート,ユニバーサル,サムスン",
+      "promotionalText": "iPhoneでSamsungテレビを操作：ネオン十字キー、タッチパッド、キーボード、アプリをワンタップで。無料・広告なし・サブスクなし。テレビで一度「許可」するだけ。",
+      "description": "iPhoneを、Tizen搭載のSamsung Smart TV用の速くて美しいリモコンに。\n\n• Wi-Fi上のテレビを自動で検出\n• 接続は一度だけ：テレビで「許可」を押すだけ\n• 十字キー、OK、戻る、ホーム、電源、音量、消音、チャンネル\n• 感度を調整できるタッチパッド：スワイプで移動、タップでOK\n• キーボード：スマホからテレビに検索文字を入力\n• YouTube、Netflix、Prime Video、Disney+などをワンタップで起動\n• メディアキー、数字キー、カラーボタン、触覚フィードバック\n• iPhoneの音量ボタンでテレビの音量を変更\n• 複数のテレビに対応、なめらかなアニメーションのダークネオンデザイン\n• 無料：広告なし、サブスクなし\n\nローカルWi-Fiで動作します。iPhoneとテレビを同じネットワークに接続してください。Tizen搭載Samsung Smart TV（2016年以降）に対応。\nSamsungおよびTizenは各所有者の商標です。本アプリはSamsung Electronicsとは提携していません。"
+    },
+    {
+      "language": "Korean",
+      "codes": [
+        "ko"
+      ],
+      "subtitle": "Wi-Fi TV 리모컨과 터치패드",
+      "keywords": "텔레비전,티비,조작,키보드,마우스,볼륨,채널,무료,스마트,삼성,만능,원격",
+      "promotionalText": "iPhone으로 Samsung TV를 조작하세요: 네온 방향키, 터치패드, 키보드, 원탭 앱 실행. 무료, 광고 없음, 구독 없음. TV에서 한 번만 허용하면 끝.",
+      "description": "iPhone을 Tizen 기반 Samsung Smart TV용 빠르고 멋진 리모컨으로 바꿔 보세요.\n\n• Wi-Fi에서 TV를 자동으로 찾기\n• 한 번만 연결: TV에서 허용만 누르면 됩니다\n• 방향키, OK, 뒤로, 홈, 전원, 볼륨, 음소거, 채널\n• 감도 조절 터치패드: 스와이프로 이동, 탭하면 OK\n• 키보드: 휴대폰으로 TV에 검색어 입력\n• YouTube, Netflix, Prime Video, Disney+ 등을 한 번에 실행\n• 미디어 키, 숫자 키, 컬러 버튼, 햅틱 피드백\n• iPhone 볼륨 버튼으로 TV 볼륨 조절\n• 여러 대의 TV, 부드러운 애니메이션의 다크 네온 디자인\n• 무료: 광고 없음, 구독 없음\n\n로컬 Wi-Fi로 작동합니다. iPhone과 TV가 같은 네트워크에 있어야 합니다. Tizen 기반 Samsung Smart TV(2016년 이후 모델)용.\nSamsung 및 Tizen은 각 소유자의 상표입니다. 이 앱은 Samsung Electronics와 관련이 없습니다."
+    },
+    {
+      "language": "Chinese (Simplified)",
+      "codes": [
+        "zh-Hans"
+      ],
+      "subtitle": "Wi-Fi 电视遥控器与触控板",
+      "keywords": "遥控器,电视,遥控,触控板,键盘,鼠标,音量,频道,免费,智能,万能,三星",
+      "promotionalText": "用 iPhone 控制 Samsung 电视：霓虹方向键、触控板、键盘，一键打开应用。免费、无广告、无订阅。只需在电视上允许一次。",
+      "description": "把 iPhone 变成 Tizen 系统 Samsung Smart TV 的快速、美观的遥控器。\n\n• 自动在 Wi-Fi 中找到电视\n• 只需连接一次：在电视上按“允许”即可\n• 方向键、OK、返回、主页、电源、音量、静音、频道\n• 灵敏度可调的触控板：滑动移动，轻点确定\n• 键盘：用手机在电视上输入搜索内容\n• 一键打开 YouTube、Netflix、Prime Video、Disney+ 等\n• 媒体键、数字键、彩色按键、触感反馈\n• 用 iPhone 的音量键调节电视音量\n• 支持多台电视，暗色霓虹设计，动画流畅\n• 免费：无广告，无订阅\n\n通过本地 Wi-Fi 工作：iPhone 与电视需在同一网络。适用于 Tizen 系统的 Samsung Smart TV（2016 年及以后）。\nSamsung 和 Tizen 是其各自所有者的商标。本应用与 Samsung Electronics 无关联。"
+    },
+    {
+      "language": "Chinese (Traditional)",
+      "codes": [
+        "zh-Hant"
+      ],
+      "subtitle": "Wi-Fi 電視遙控器與觸控板",
+      "keywords": "遙控器,電視,遙控,觸控板,鍵盤,滑鼠,音量,頻道,免費,智慧,萬用,三星",
+      "promotionalText": "用 iPhone 控制 Samsung 電視：霓虹方向鍵、觸控板、鍵盤，一鍵開啟 App。免費、無廣告、無訂閱。只需在電視上允許一次。",
+      "description": "將 iPhone 變成 Tizen 系統 Samsung Smart TV 的快速又美觀的遙控器。\n\n• 自動在 Wi-Fi 中找到電視\n• 只需連線一次：在電視上按「允許」即可\n• 方向鍵、OK、返回、首頁、電源、音量、靜音、頻道\n• 靈敏度可調的觸控板：滑動移動，輕點確定\n• 鍵盤：用手機在電視上輸入搜尋內容\n• 一鍵開啟 YouTube、Netflix、Prime Video、Disney+ 等\n• 媒體鍵、數字鍵、彩色按鍵、觸覺回饋\n• 用 iPhone 的音量鍵調整電視音量\n• 支援多台電視，深色霓虹設計，動畫流暢\n• 免費：無廣告，無訂閱\n\n透過區域 Wi-Fi 運作：iPhone 與電視需在同一網路。適用於 Tizen 系統的 Samsung Smart TV（2016 年及之後）。\nSamsung 與 Tizen 為其各自所有者的商標。本 App 與 Samsung Electronics 無關聯。"
+    },
+    {
+      "language": "Dutch",
+      "codes": [
+        "nl-NL"
+      ],
+      "subtitle": "Afstandsbediening via wifi",
+      "keywords": "televisie,bediening,touchpad,toetsenbord,muis,universeel,volume,zender,gratis,qled,oled,slimme,app",
+      "promotionalText": "Bedien je Samsung-tv met je iPhone: neon D-pad, touchpad, toetsenbord en apps met één tik. Gratis, zonder advertenties of abonnement. Eén keer Toestaan op de tv.",
+      "description": "Maak van je iPhone een snelle, mooie afstandsbediening voor je Samsung Smart TV met Tizen.\n\n• Vindt je tv automatisch op je wifi\n• Eén keer verbinden: druk gewoon op Toestaan op de tv\n• D-pad, OK, Terug, Home, Aan/uit, Volume, Dempen, Zenders\n• Touchpad met instelbare gevoeligheid: veeg om te bewegen, tik voor OK\n• Toetsenbord: typ zoekopdrachten op de tv vanaf je telefoon\n• Open YouTube, Netflix, Prime Video, Disney+ en meer met één tik\n• Mediatoetsen, cijfertoetsen, kleurtoetsen, haptische feedback\n• Wijzig het tv-volume met de volumeknoppen van je iPhone\n• Meerdere tv's, donker neonontwerp met vloeiende animaties\n• Gratis: geen advertenties, geen abonnementen\n\nWerkt via je lokale wifi: iPhone en tv moeten op hetzelfde netwerk zitten. Voor Samsung Smart TV's met Tizen (2016 en nieuwer).\nSamsung en Tizen zijn handelsmerken van hun eigenaren. Deze app is niet verbonden aan Samsung Electronics."
+    },
+    {
+      "language": "Polish",
+      "codes": [
+        "pl"
+      ],
+      "subtitle": "Pilot do telewizora po Wi-Fi",
+      "keywords": "telewizor,sterowanie,touchpad,klawiatura,mysz,uniwersalny,głośność,kanały,darmowy,qled,oled,smart",
+      "promotionalText": "Steruj telewizorem Samsung z iPhone'a: neonowy krzyżak, touchpad, klawiatura i aplikacje jednym dotknięciem. Za darmo, bez reklam i subskrypcji.",
+      "description": "Zamień iPhone'a w szybki i piękny pilot do telewizora Samsung Smart TV z Tizen.\n\n• Sam znajduje telewizor w Twojej sieci Wi-Fi\n• Łączysz się raz: wystarczy nacisnąć Zezwól na telewizorze\n• Krzyżak, OK, Wstecz, Home, Zasilanie, Głośność, Wycisz, Kanały\n• Touchpad z regulowaną czułością: przesuń, by się poruszać, stuknij dla OK\n• Klawiatura: wpisuj wyszukiwania na telewizorze z telefonu\n• Otwieraj YouTube, Netflix, Prime Video, Disney+ i inne jednym dotknięciem\n• Klawisze multimediów, klawiatura numeryczna, kolorowe przyciski, haptyka\n• Zmieniaj głośność telewizora przyciskami głośności iPhone'a\n• Kilka telewizorów, ciemny neonowy design z płynnymi animacjami\n• Za darmo: bez reklam i subskrypcji\n\nDziała przez lokalne Wi-Fi: iPhone i telewizor muszą być w tej samej sieci. Dla Samsung Smart TV z Tizen (od 2016 roku).\nSamsung i Tizen są znakami towarowymi ich właścicieli. Ta aplikacja nie jest powiązana z Samsung Electronics."
+    },
+    {
+      "language": "Swedish",
+      "codes": [
+        "sv"
+      ],
+      "subtitle": "Fjärrkontroll via wifi",
+      "keywords": "teve,styrning,touchpad,tangentbord,mus,universal,volym,kanal,gratis,qled,oled,smart,app,dosa",
+      "promotionalText": "Styr din Samsung-tv med iPhone: neon-styrkors, touchpad, tangentbord och appar med ett tryck. Gratis, utan reklam och prenumeration. Tryck Tillåt på tv:n en gång.",
+      "description": "Gör din iPhone till en snabb och snygg fjärrkontroll för din Samsung Smart TV med Tizen.\n\n• Hittar din tv automatiskt på ditt wifi\n• Anslut en gång: tryck bara på Tillåt på tv:n\n• Styrkors, OK, Tillbaka, Hem, Av/på, Volym, Ljud av, Kanaler\n• Touchpad med justerbar känslighet: svep för att flytta, tryck för OK\n• Tangentbord: skriv sökningar på tv:n från telefonen\n• Öppna YouTube, Netflix, Prime Video, Disney+ och mer med ett tryck\n• Medieknappar, sifferknappar, färgknappar, haptisk feedback\n• Ändra tv:ns volym med iPhonens volymknappar\n• Flera tv-apparater, mörk neondesign med mjuka animationer\n• Gratis: ingen reklam, inga prenumerationer\n\nFungerar via ditt lokala wifi: iPhone och tv måste vara på samma nätverk. För Samsung Smart TV med Tizen (2016 och nyare).\nSamsung och Tizen är varumärken som tillhör sina ägare. Appen är inte ansluten till Samsung Electronics."
+    },
+    {
+      "language": "Danish",
+      "codes": [
+        "da"
+      ],
+      "subtitle": "Fjernbetjening via wi-fi",
+      "keywords": "fjernsyn,styring,touchpad,tastatur,mus,universal,lydstyrke,kanal,gratis,qled,oled,smart,app",
+      "promotionalText": "Styr dit Samsung-tv med iPhone: neon-retningsknapper, touchpad, tastatur og apps med ét tryk. Gratis, uden reklamer og abonnement. Tryk Tillad på tv'et én gang.",
+      "description": "Gør din iPhone til en hurtig og flot fjernbetjening til dit Samsung Smart TV med Tizen.\n\n• Finder automatisk dit tv på dit wi-fi\n• Forbind én gang: tryk bare på Tillad på tv'et\n• Retningsknapper, OK, Tilbage, Hjem, Tænd/sluk, Lydstyrke, Lyd fra, Kanaler\n• Touchpad med justerbar følsomhed: stryg for at flytte, tryk for OK\n• Tastatur: skriv søgninger på tv'et fra telefonen\n• Åbn YouTube, Netflix, Prime Video, Disney+ og mere med ét tryk\n• Medieknapper, taltastatur, farveknapper, haptisk feedback\n• Skift tv'ets lydstyrke med iPhonens lydstyrkeknapper\n• Flere tv, mørkt neondesign med bløde animationer\n• Gratis: ingen reklamer, ingen abonnementer\n\nVirker via dit lokale wi-fi: iPhone og tv skal være på samme netværk. Til Samsung Smart TV med Tizen (2016 og nyere).\nSamsung og Tizen er varemærker tilhørende deres ejere. Appen er ikke tilknyttet Samsung Electronics."
+    },
+    {
+      "language": "Norwegian",
+      "codes": [
+        "no"
+      ],
+      "subtitle": "Fjernkontroll via wifi",
+      "keywords": "fjernsyn,styring,touchpad,tastatur,mus,universal,volum,kanal,gratis,qled,oled,smart,app",
+      "promotionalText": "Styr Samsung-TV-en med iPhone: neon-styrekors, touchpad, tastatur og apper med ett trykk. Gratis, uten reklame og abonnement. Trykk Tillat på TV-en én gang.",
+      "description": "Gjør iPhone til en rask og vakker fjernkontroll for Samsung Smart TV med Tizen.\n\n• Finner TV-en automatisk på wifi\n• Koble til én gang: bare trykk Tillat på TV-en\n• Styrekors, OK, Tilbake, Hjem, Av/på, Volum, Lyd av, Kanaler\n• Touchpad med justerbar følsomhet: sveip for å flytte, trykk for OK\n• Tastatur: skriv søk på TV-en fra telefonen\n• Åpne YouTube, Netflix, Prime Video, Disney+ og mer med ett trykk\n• Medieknapper, talltaster, fargeknapper, haptisk tilbakemelding\n• Endre TV-volumet med volumknappene på iPhone\n• Flere TV-er, mørkt neondesign med myke animasjoner\n• Gratis: ingen reklame, ingen abonnement\n\nFungerer via lokalt wifi: iPhone og TV må være på samme nettverk. For Samsung Smart TV med Tizen (2016 og nyere).\nSamsung og Tizen er varemerker som tilhører eierne. Appen er ikke tilknyttet Samsung Electronics."
+    },
+    {
+      "language": "Finnish",
+      "codes": [
+        "fi"
+      ],
+      "subtitle": "Kaukosäädin Wi-Fin kautta",
+      "keywords": "televisio,ohjain,kosketuslevy,näppäimistö,hiiri,yleis,äänenvoimakkuus,kanava,ilmainen,qled,älytv",
+      "promotionalText": "Ohjaa Samsung-televisiota iPhonella: neon-suuntanäppäimet, kosketuslevy, näppäimistö ja sovellukset yhdellä napautuksella. Ilmainen, ei mainoksia eikä tilauksia.",
+      "description": "Tee iPhonesta nopea ja kaunis kaukosäädin Tizen-käyttöiselle Samsung Smart TV:lle.\n\n• Löytää television automaattisesti Wi-Fi-verkosta\n• Yhdistä kerran: paina vain Salli televisiossa\n• Suuntanäppäimet, OK, Takaisin, Koti, Virta, Äänenvoimakkuus, Mykistys, Kanavat\n• Kosketuslevy säädettävällä herkkyydellä: pyyhkäise liikkuaksesi, napauta OK\n• Näppäimistö: kirjoita hakuja televisioon puhelimesta\n• Avaa YouTube, Netflix, Prime Video, Disney+ ja muut yhdellä napautuksella\n• Medianäppäimet, numeronäppäimet, värinäppäimet, haptinen palaute\n• Säädä television äänenvoimakkuutta iPhonen äänipainikkeilla\n• Useita televisioita, tumma neonmuotoilu ja sulavat animaatiot\n• Ilmainen: ei mainoksia, ei tilauksia\n\nToimii paikallisen Wi-Fin kautta: iPhonen ja television on oltava samassa verkossa. Tizen-käyttöisille Samsung Smart TV:ille (2016 ja uudemmat).\nSamsung ja Tizen ovat omistajiensa tavaramerkkejä. Sovellus ei liity Samsung Electronicsiin."
+    },
+    {
+      "language": "Czech",
+      "codes": [
+        "cs"
+      ],
+      "subtitle": "Ovladač k televizi přes Wi-Fi",
+      "keywords": "televize,dálkový,touchpad,klávesnice,myš,univerzální,hlasitost,kanály,zdarma,qled,oled,chytrá",
+      "promotionalText": "Ovládejte televizi Samsung z iPhonu: neonový kříž, touchpad, klávesnice a aplikace jedním klepnutím. Zdarma, bez reklam a předplatného. Stačí jednou Povolit.",
+      "description": "Proměňte iPhone v rychlý a krásný ovladač pro Samsung Smart TV s Tizen.\n\n• Sám najde televizi ve vaší Wi-Fi\n• Připojení jednou: stačí na televizi stisknout Povolit\n• Směrový kříž, OK, Zpět, Domů, Napájení, Hlasitost, Ztlumit, Kanály\n• Touchpad s nastavitelnou citlivostí: tažením se pohybujte, klepnutím OK\n• Klávesnice: pište hledání na televizi z telefonu\n• Otevírejte YouTube, Netflix, Prime Video, Disney+ a další jedním klepnutím\n• Multimediální tlačítka, číslice, barevná tlačítka, haptická odezva\n• Měňte hlasitost televize tlačítky hlasitosti iPhonu\n• Více televizí, tmavý neonový design s plynulými animacemi\n• Zdarma: bez reklam a předplatného\n\nFunguje přes místní Wi-Fi: iPhone a televize musí být ve stejné síti. Pro Samsung Smart TV s Tizen (od roku 2016).\nSamsung a Tizen jsou ochranné známky svých vlastníků. Aplikace není spojena se Samsung Electronics."
+    },
+    {
+      "language": "Romanian",
+      "codes": [
+        "ro"
+      ],
+      "subtitle": "Telecomandă prin Wi-Fi",
+      "keywords": "televizor,control,touchpad,tastatură,mouse,universală,volum,canale,gratuit,qled,oled,smart,aplicație",
+      "promotionalText": "Controlează televizorul Samsung de pe iPhone: săgeți neon, touchpad, tastatură și aplicații dintr-o atingere. Gratuit, fără reclame sau abonamente.",
+      "description": "Transformă iPhone-ul într-o telecomandă rapidă și frumoasă pentru Samsung Smart TV cu Tizen.\n\n• Găsește automat televizorul în rețeaua Wi-Fi\n• Te conectezi o singură dată: apeși Permite pe televizor\n• Săgeți, OK, Înapoi, Acasă, Pornire, Volum, Fără sonor, Canale\n• Touchpad cu sensibilitate reglabilă: glisează pentru mișcare, atinge pentru OK\n• Tastatură: scrie căutări pe televizor de pe telefon\n• Deschide YouTube, Netflix, Prime Video, Disney+ și altele dintr-o atingere\n• Taste media, taste numerice, butoane colorate, feedback haptic\n• Schimbă volumul televizorului cu butoanele de volum ale iPhone-ului\n• Mai multe televizoare, design neon întunecat cu animații fluide\n• Gratuit: fără reclame, fără abonamente\n\nFuncționează prin Wi-Fi-ul local: iPhone-ul și televizorul trebuie să fie în aceeași rețea. Pentru Samsung Smart TV cu Tizen (din 2016).\nSamsung și Tizen sunt mărci ale proprietarilor lor. Această aplicație nu este afiliată cu Samsung Electronics."
+    },
+    {
+      "language": "Hungarian",
+      "codes": [
+        "hu"
+      ],
+      "subtitle": "Távirányító Wi-Fin keresztül",
+      "keywords": "televízió,tévé,irányítás,touchpad,billentyűzet,egér,univerzális,hangerő,csatorna,ingyenes,qled,okos",
+      "promotionalText": "Irányítsd a Samsung tévét iPhone-ról: neon nyílgombok, touchpad, billentyűzet és appok egy érintéssel. Ingyenes, reklám és előfizetés nélkül.",
+      "description": "Alakítsd iPhone-odat gyors és szép távirányítóvá a Tizen alapú Samsung Smart TV-hez.\n\n• Automatikusan megtalálja a tévét a Wi-Fi-hálózaton\n• Egyszeri csatlakozás: csak nyomd meg az Engedélyezés gombot a tévén\n• Nyílgombok, OK, Vissza, Kezdőlap, Be/ki, Hangerő, Némítás, Csatornák\n• Állítható érzékenységű touchpad: húzd a mozgatáshoz, koppints az OK-hoz\n• Billentyűzet: írj keresést a tévére a telefonról\n• Nyisd meg a YouTube-ot, Netflixet, Prime Videót, Disney+-t és mást egy érintéssel\n• Médiagombok, számgombok, színes gombok, haptikus visszajelzés\n• Állítsd a tévé hangerejét az iPhone hangerőgombjaival\n• Több tévé, sötét neon dizájn sima animációkkal\n• Ingyenes: nincs reklám, nincs előfizetés\n\nHelyi Wi-Fin működik: az iPhone-nak és a tévének ugyanazon a hálózaton kell lennie. Tizen alapú Samsung Smart TV-khez (2016-tól).\nA Samsung és a Tizen a tulajdonosaik védjegyei. Az alkalmazás nem áll kapcsolatban a Samsung Electronicsszal."
+    },
+    {
+      "language": "Greek",
+      "codes": [
+        "el"
+      ],
+      "subtitle": "Τηλεχειριστήριο μέσω Wi-Fi",
+      "keywords": "τηλεόραση,χειριστήριο,touchpad,πληκτρολόγιο,ποντίκι,ένταση,κανάλια,δωρεάν,έξυπνη,qled,oled",
+      "promotionalText": "Ελέγξτε την τηλεόραση Samsung από το iPhone: νέον βελάκια, touchpad, πληκτρολόγιο και εφαρμογές με ένα άγγιγμα. Δωρεάν, χωρίς διαφημίσεις και συνδρομές.",
+      "description": "Μετατρέψτε το iPhone σε γρήγορο και όμορφο τηλεχειριστήριο για Samsung Smart TV με Tizen.\n\n• Βρίσκει αυτόματα την τηλεόραση στο Wi-Fi σας\n• Σύνδεση μία φορά: απλώς πατήστε Αποδοχή στην τηλεόραση\n• Βελάκια, OK, Πίσω, Αρχική, Ενεργοποίηση, Ένταση, Σίγαση, Κανάλια\n• Touchpad με ρυθμιζόμενη ευαισθησία: σύρετε για κίνηση, πατήστε για OK\n• Πληκτρολόγιο: γράψτε αναζητήσεις στην τηλεόραση από το κινητό\n• Ανοίξτε YouTube, Netflix, Prime Video, Disney+ και άλλα με ένα άγγιγμα\n• Πλήκτρα πολυμέσων, αριθμοί, χρωματιστά πλήκτρα, απτική απόκριση\n• Αλλάξτε την ένταση της τηλεόρασης με τα κουμπιά έντασης του iPhone\n• Πολλές τηλεοράσεις, σκούρο νέον design με ομαλά εφέ\n• Δωρεάν: χωρίς διαφημίσεις, χωρίς συνδρομές\n\nΛειτουργεί μέσω τοπικού Wi-Fi: το iPhone και η τηλεόραση πρέπει να είναι στο ίδιο δίκτυο. Για Samsung Smart TV με Tizen (2016 και νεότερες).\nΤα Samsung και Tizen είναι εμπορικά σήματα των κατόχων τους. Η εφαρμογή δεν σχετίζεται με τη Samsung Electronics."
+    },
+    {
+      "language": "Vietnamese",
+      "codes": [
+        "vi"
+      ],
+      "subtitle": "Điều khiển tivi qua Wi-Fi",
+      "keywords": "ti vi,truyền hình,bàn phím,chuột,touchpad,âm lượng,kênh,miễn phí,thông minh,đa năng,qled",
+      "promotionalText": "Điều khiển tivi Samsung bằng iPhone: phím điều hướng neon, touchpad, bàn phím và mở ứng dụng một chạm. Miễn phí, không quảng cáo, không đăng ký.",
+      "description": "Biến iPhone thành chiếc điều khiển nhanh và đẹp cho Samsung Smart TV chạy Tizen.\n\n• Tự động tìm tivi trong mạng Wi-Fi\n• Kết nối một lần: chỉ cần bấm Cho phép trên tivi\n• Phím điều hướng, OK, Quay lại, Trang chủ, Nguồn, Âm lượng, Tắt tiếng, Kênh\n• Touchpad chỉnh độ nhạy: vuốt để di chuyển, chạm để OK\n• Bàn phím: nhập tìm kiếm trên tivi từ điện thoại\n• Mở YouTube, Netflix, Prime Video, Disney+ và hơn thế bằng một chạm\n• Phím đa phương tiện, phím số, nút màu, phản hồi xúc giác\n• Chỉnh âm lượng tivi bằng nút âm lượng của iPhone\n• Nhiều tivi, thiết kế neon tối với hiệu ứng mượt mà\n• Miễn phí: không quảng cáo, không đăng ký\n\nHoạt động qua Wi-Fi nội bộ: iPhone và tivi phải cùng một mạng. Dành cho Samsung Smart TV chạy Tizen (từ 2016 trở về sau).\nSamsung và Tizen là nhãn hiệu của chủ sở hữu. Ứng dụng này không liên kết với Samsung Electronics."
+    },
+    {
+      "language": "Thai",
+      "codes": [
+        "th"
+      ],
+      "subtitle": "รีโมททีวีผ่าน Wi-Fi และทัชแพด",
+      "keywords": "รีโมท,ทีวี,โทรทัศน์,ควบคุม,ทัชแพด,คีย์บอร์ด,เมาส์,เสียง,ช่อง,ฟรี,สมาร์ท,ซัมซุง",
+      "promotionalText": "ควบคุมทีวี Samsung จาก iPhone: ปุ่มทิศทางนีออน ทัชแพด คีย์บอร์ด และเปิดแอปในแตะเดียว ฟรี ไม่มีโฆษณา ไม่มีการสมัครสมาชิก กดอนุญาตบนทีวีครั้งเดียว",
+      "description": "เปลี่ยน iPhone ให้เป็นรีโมทที่รวดเร็วและสวยงามสำหรับ Samsung Smart TV ที่ใช้ Tizen\n\n• ค้นหาทีวีใน Wi-Fi ของคุณโดยอัตโนมัติ\n• เชื่อมต่อครั้งเดียว: แค่กดอนุญาตบนทีวี\n• ปุ่มทิศทาง, OK, ย้อนกลับ, หน้าหลัก, เปิด/ปิด, เสียง, ปิดเสียง, ช่อง\n• ทัชแพดปรับความไวได้: ปัดเพื่อเลื่อน แตะเพื่อ OK\n• คีย์บอร์ด: พิมพ์ค้นหาบนทีวีจากโทรศัพท์\n• เปิด YouTube, Netflix, Prime Video, Disney+ และอื่นๆ ในแตะเดียว\n• ปุ่มมีเดีย ปุ่มตัวเลข ปุ่มสี การสั่นตอบสนอง\n• ปรับเสียงทีวีด้วยปุ่มเสียงของ iPhone\n• รองรับหลายทีวี ดีไซน์นีออนโทนมืดพร้อมแอนิเมชันลื่นไหล\n• ฟรี: ไม่มีโฆษณา ไม่มีการสมัครสมาชิก\n\nทำงานผ่าน Wi-Fi ในบ้าน: iPhone และทีวีต้องอยู่ในเครือข่ายเดียวกัน สำหรับ Samsung Smart TV ที่ใช้ Tizen (ปี 2016 ขึ้นไป)\nSamsung และ Tizen เป็นเครื่องหมายการค้าของเจ้าของ แอปนี้ไม่มีส่วนเกี่ยวข้องกับ Samsung Electronics"
+    },
+    {
+      "language": "Indonesian",
+      "codes": [
+        "id"
+      ],
+      "subtitle": "Remot televisi lewat Wi-Fi",
+      "keywords": "kendali,touchpad,keyboard,mouse,universal,volume,saluran,gratis,pintar,qled,oled,aplikasi",
+      "promotionalText": "Kendalikan TV Samsung dari iPhone: tombol arah neon, touchpad, keyboard, dan buka aplikasi sekali ketuk. Gratis, tanpa iklan dan langganan. Izinkan sekali di TV.",
+      "description": "Ubah iPhone menjadi remot yang cepat dan indah untuk Samsung Smart TV dengan Tizen.\n\n• Menemukan TV secara otomatis di Wi-Fi Anda\n• Hubungkan sekali: cukup tekan Izinkan di TV\n• Tombol arah, OK, Kembali, Beranda, Daya, Volume, Bisu, Saluran\n• Touchpad dengan sensitivitas yang dapat diatur: geser untuk bergerak, ketuk untuk OK\n• Keyboard: ketik pencarian di TV dari ponsel\n• Buka YouTube, Netflix, Prime Video, Disney+ dan lainnya sekali ketuk\n• Tombol media, tombol angka, tombol warna, umpan balik haptik\n• Ubah volume TV dengan tombol volume iPhone\n• Beberapa TV, desain neon gelap dengan animasi halus\n• Gratis: tanpa iklan, tanpa langganan\n\nBekerja lewat Wi-Fi lokal: iPhone dan TV harus berada di jaringan yang sama. Untuk Samsung Smart TV dengan Tizen (2016 dan lebih baru).\nSamsung dan Tizen adalah merek dagang pemiliknya. Aplikasi ini tidak berafiliasi dengan Samsung Electronics."
+    },
+    {
+      "language": "Malay",
+      "codes": [
+        "ms"
+      ],
+      "subtitle": "Alat kawalan jauh dengan Wi-Fi",
+      "keywords": "televisyen,touchpad,papan kekunci,tetikus,universal,kelantangan,saluran,percuma,pintar,qled",
+      "promotionalText": "Kawal TV Samsung dari iPhone: butang arah neon, touchpad, papan kekunci dan buka apl sekali ketik. Percuma, tanpa iklan dan langganan. Benarkan sekali pada TV.",
+      "description": "Jadikan iPhone alat kawalan jauh yang pantas dan cantik untuk Samsung Smart TV dengan Tizen.\n\n• Mencari TV secara automatik dalam Wi-Fi anda\n• Sambung sekali: hanya tekan Benarkan pada TV\n• Butang arah, OK, Kembali, Utama, Kuasa, Kelantangan, Senyap, Saluran\n• Touchpad dengan kepekaan boleh laras: leret untuk bergerak, ketik untuk OK\n• Papan kekunci: taip carian pada TV dari telefon\n• Buka YouTube, Netflix, Prime Video, Disney+ dan banyak lagi sekali ketik\n• Kekunci media, kekunci nombor, butang warna, maklum balas haptik\n• Tukar kelantangan TV dengan butang kelantangan iPhone\n• Beberapa TV, reka bentuk neon gelap dengan animasi lancar\n• Percuma: tiada iklan, tiada langganan\n\nBerfungsi melalui Wi-Fi tempatan: iPhone dan TV mesti dalam rangkaian yang sama. Untuk Samsung Smart TV dengan Tizen (2016 dan lebih baharu).\nSamsung dan Tizen ialah tanda dagangan pemiliknya. Apl ini tidak bergabung dengan Samsung Electronics."
+    },
+    {
+      "language": "Hindi",
+      "codes": [
+        "hi"
+      ],
+      "subtitle": "Wi-Fi से टीवी रिमोट और टचपैड",
+      "keywords": "टेलीविजन,कंट्रोल,कीबोर्ड,माउस,आवाज़,चैनल,मुफ्त,स्मार्ट,सैमसंग,यूनिवर्सल",
+      "promotionalText": "iPhone से Samsung टीवी चलाएँ: नियॉन डी-पैड, टचपैड, कीबोर्ड और एक टैप में ऐप्स। मुफ्त, बिना विज्ञापन और सदस्यता के। टीवी पर एक बार अनुमति दें।",
+      "description": "अपने iPhone को Tizen वाले Samsung Smart TV के लिए तेज़ और सुंदर रिमोट बनाएँ।\n\n• आपके Wi-Fi पर टीवी अपने आप ढूँढता है\n• एक बार कनेक्ट करें: बस टीवी पर अनुमति दबाएँ\n• डी-पैड, OK, पीछे, होम, पावर, आवाज़, म्यूट, चैनल\n• समायोज्य संवेदनशीलता वाला टचपैड: चलाने के लिए स्वाइप, OK के लिए टैप\n• कीबोर्ड: फ़ोन से टीवी पर खोज टाइप करें\n• YouTube, Netflix, Prime Video, Disney+ और भी बहुत कुछ एक टैप में खोलें\n• मीडिया बटन, नंबर पैड, रंगीन बटन, हैप्टिक फ़ीडबैक\n• iPhone के वॉल्यूम बटन से टीवी की आवाज़ बदलें\n• कई टीवी, सहज एनिमेशन के साथ गहरा नियॉन डिज़ाइन\n• मुफ्त: कोई विज्ञापन नहीं, कोई सदस्यता नहीं\n\nस्थानीय Wi-Fi पर काम करता है: iPhone और टीवी एक ही नेटवर्क पर होने चाहिए। Tizen वाले Samsung Smart TV (2016 और नए) के लिए।\nSamsung और Tizen अपने मालिकों के ट्रेडमार्क हैं। यह ऐप Samsung Electronics से संबद्ध नहीं है।"
+    },
+    {
+      "language": "Arabic",
+      "codes": [
+        "ar-SA",
+        "ar"
+      ],
+      "subtitle": "ريموت التلفاز عبر Wi-Fi",
+      "keywords": "تلفاز,تلفزيون,تحكم,لوحة لمس,لوحة مفاتيح,ماوس,صوت,قنوات,مجاني,ذكي,سامسونج",
+      "promotionalText": "تحكم في تلفاز Samsung من iPhone: أسهم نيون ولوحة لمس ولوحة مفاتيح وتطبيقات بلمسة واحدة. مجاني بلا إعلانات ولا اشتراكات. اضغط سماح على التلفاز مرة واحدة.",
+      "description": "حوّل iPhone إلى جهاز تحكم سريع وأنيق لتلفاز Samsung Smart TV بنظام Tizen.\n\n• يعثر على التلفاز تلقائيًا في شبكة Wi-Fi\n• اتصال لمرة واحدة: فقط اضغط سماح على التلفاز\n• أسهم، OK، رجوع، الرئيسية، التشغيل، الصوت، كتم، القنوات\n• لوحة لمس بحساسية قابلة للضبط: اسحب للتنقل واضغط لـ OK\n• لوحة مفاتيح: اكتب البحث على التلفاز من هاتفك\n• افتح YouTube, Netflix, Prime Video, Disney+ وغيرها بلمسة واحدة\n• أزرار الوسائط، الأرقام، الأزرار الملونة، الاستجابة اللمسية\n• غيّر صوت التلفاز بأزرار الصوت في iPhone\n• عدة أجهزة تلفاز، تصميم نيون داكن مع حركات سلسة\n• مجاني: بلا إعلانات وبلا اشتراكات\n\nيعمل عبر شبكة Wi-Fi المحلية: يجب أن يكون iPhone والتلفاز على الشبكة نفسها. لأجهزة Samsung Smart TV بنظام Tizen (2016 وأحدث).\nSamsung وTizen علامتان تجاريتان لمالكيهما. هذا التطبيق غير تابع لشركة Samsung Electronics."
+    },
+    {
+      "language": "Hebrew",
+      "codes": [
+        "he"
+      ],
+      "subtitle": "שלט לטלוויזיה דרך Wi-Fi",
+      "keywords": "טלוויזיה,שליטה,משטח מגע,מקלדת,עכבר,עוצמה,ערוצים,חינם,חכמה,אוניברסלי,סמסונג",
+      "promotionalText": "שלטו בטלוויזיית Samsung מה-iPhone: חיצי ניאון, משטח מגע, מקלדת ואפליקציות בהקשה. חינם, בלי פרסומות ומנויים. פשוט אשרו פעם אחת בטלוויזיה.",
+      "description": "הפכו את ה-iPhone לשלט מהיר ויפה ל-Samsung Smart TV עם Tizen.\n\n• מוצא את הטלוויזיה אוטומטית ב-Wi-Fi\n• חיבור פעם אחת: פשוט לוחצים אישור בטלוויזיה\n• חיצים, OK, חזרה, בית, הפעלה, עוצמה, השתקה, ערוצים\n• משטח מגע עם רגישות מתכווננת: החליקו כדי לזוז, הקישו ל-OK\n• מקלדת: הקלידו חיפושים בטלוויזיה מהטלפון\n• פתחו YouTube, Netflix, Prime Video, Disney+ ועוד בהקשה אחת\n• מקשי מדיה, מקשי מספרים, כפתורים צבעוניים, משוב הפטי\n• שנו את עוצמת הטלוויזיה בכפתורי העוצמה של ה-iPhone\n• כמה טלוויזיות, עיצוב ניאון כהה עם אנימציות חלקות\n• חינם: בלי פרסומות, בלי מנויים\n\nעובד דרך ה-Wi-Fi המקומי: ה-iPhone והטלוויזיה חייבים להיות באותה רשת. עבור Samsung Smart TV עם Tizen (2016 ואילך).\nSamsung ו-Tizen הם סימנים מסחריים של בעליהם. האפליקציה אינה קשורה ל-Samsung Electronics."
+    },
+    {
+      "language": "Slovak",
+      "codes": [
+        "sk"
+      ],
+      "subtitle": "Ovládač k televízoru cez Wi-Fi",
+      "keywords": "televízor,diaľkový,touchpad,klávesnica,myš,univerzálny,hlasitosť,kanály,zadarmo,qled,oled,smart",
+      "promotionalText": "Ovládajte televízor Samsung z iPhonu: neónový kríž, touchpad, klávesnica a aplikácie jedným ťuknutím. Zadarmo, bez reklám a predplatného. Stačí raz Povoliť.",
+      "description": "Premeňte iPhone na rýchly a krásny ovládač pre Samsung Smart TV s Tizen.\n\n• Sám nájde televízor vo vašej Wi-Fi\n• Pripojenie raz: stačí na televízore stlačiť Povoliť\n• Smerový kríž, OK, Späť, Domov, Napájanie, Hlasitosť, Stlmiť, Kanály\n• Touchpad s nastaviteľnou citlivosťou: potiahnutím sa pohybujte, ťuknutím OK\n• Klávesnica: píšte vyhľadávanie na televízore z telefónu\n• Otvárajte YouTube, Netflix, Prime Video, Disney+ a ďalšie jedným ťuknutím\n• Multimediálne tlačidlá, číslice, farebné tlačidlá, haptická odozva\n• Meňte hlasitosť televízora tlačidlami hlasitosti iPhonu\n• Viac televízorov, tmavý neónový dizajn s plynulými animáciami\n• Zadarmo: bez reklám a predplatného\n\nFunguje cez miestnu Wi-Fi: iPhone a televízor musia byť v rovnakej sieti. Pre Samsung Smart TV s Tizen (od roku 2016).\nSamsung a Tizen sú ochranné známky ich vlastníkov. Aplikácia nie je spojená so Samsung Electronics."
+    },
+    {
+      "language": "Croatian",
+      "codes": [
+        "hr"
+      ],
+      "subtitle": "Daljinski upravljač, Wi-Fi",
+      "keywords": "televizor,upravljanje,touchpad,tipkovnica,miš,univerzalni,glasnoća,kanali,besplatno,qled,oled",
+      "promotionalText": "Upravljajte Samsung televizorom s iPhonea: neonske strelice, touchpad, tipkovnica i aplikacije jednim dodirom. Besplatno, bez oglasa i pretplata.",
+      "description": "Pretvorite iPhone u brz i lijep daljinski upravljač za Samsung Smart TV s Tizenom.\n\n• Automatski pronalazi televizor na vašoj Wi-Fi mreži\n• Povežite se jednom: samo pritisnite Dopusti na televizoru\n• Strelice, OK, Natrag, Početna, Uključivanje, Glasnoća, Bez zvuka, Kanali\n• Touchpad s podesivom osjetljivošću: povucite za kretanje, dodirnite za OK\n• Tipkovnica: upisujte pretrage na televizoru s telefona\n• Otvorite YouTube, Netflix, Prime Video, Disney+ i više jednim dodirom\n• Medijske tipke, brojčane tipke, tipke u boji, haptička povratna informacija\n• Mijenjajte glasnoću televizora tipkama za glasnoću na iPhoneu\n• Više televizora, tamni neonski dizajn s glatkim animacijama\n• Besplatno: bez oglasa i pretplata\n\nRadi preko lokalne Wi-Fi mreže: iPhone i televizor moraju biti na istoj mreži. Za Samsung Smart TV s Tizenom (2016. i noviji).\nSamsung i Tizen zaštitni su znakovi svojih vlasnika. Aplikacija nije povezana sa Samsung Electronics."
+    },
+    {
+      "language": "Catalan",
+      "codes": [
+        "ca"
+      ],
+      "subtitle": "Comandament a distància Wi-Fi",
+      "keywords": "televisor,tele,control,touchpad,teclat,ratolí,universal,volum,canals,gratis,qled,oled,intel·ligent",
+      "promotionalText": "Controla el televisor Samsung des de l'iPhone: creueta neó, touchpad, teclat i apps amb un toc. Gratis, sense anuncis ni subscripcions. Només cal Permetre un cop.",
+      "description": "Converteix el teu iPhone en un comandament ràpid i bonic per al teu Samsung Smart TV amb Tizen.\n\n• Troba el televisor automàticament a la teva Wi-Fi\n• Connexió única: només cal prémer Permetre al televisor\n• Creueta, OK, Enrere, Inici, Engegada, Volum, Silenci, Canals\n• Touchpad amb sensibilitat ajustable: llisca per moure't, toca per a OK\n• Teclat: escriu cerques al televisor des del telèfon\n• Obre YouTube, Netflix, Prime Video, Disney+ i més amb un toc\n• Tecles multimèdia, teclat numèric, botons de colors, resposta hàptica\n• Canvia el volum del televisor amb els botons de volum de l'iPhone\n• Diversos televisors, disseny neó fosc amb animacions fluides\n• Gratis: sense anuncis ni subscripcions\n\nFunciona per la Wi-Fi local: l'iPhone i el televisor han de ser a la mateixa xarxa. Per a Samsung Smart TV amb Tizen (2016 i posteriors).\nSamsung i Tizen són marques dels seus propietaris. Aquesta app no està afiliada a Samsung Electronics."
+    },
+    {
+      "language": "Slovenian",
+      "codes": [
+        "sl-SI",
+        "sl"
+      ],
+      "subtitle": "Daljinec za TV prek Wi-Fi",
+      "keywords": "televizor,upravljalnik,touchpad,tipkovnica,miška,univerzalni,glasnost,kanali,brezplačno,qled,oled",
+      "promotionalText": "Upravljajte televizor Samsung z iPhona: neonske puščice, touchpad, tipkovnica in aplikacije z enim dotikom. Brezplačno, brez oglasov in naročnin.",
+      "description": "Spremenite iPhone v hiter in lep daljinec za Samsung Smart TV s Tizenom.\n\n• Samodejno najde televizor v vašem omrežju Wi-Fi\n• Povežite se enkrat: le pritisnite Dovoli na televizorju\n• Puščice, OK, Nazaj, Domov, Vklop, Glasnost, Utišaj, Kanali\n• Touchpad z nastavljivo občutljivostjo: povlecite za premik, tapnite za OK\n• Tipkovnica: iskanje vpisujte na televizor s telefona\n• Odprite YouTube, Netflix, Prime Video, Disney+ in drugo z enim dotikom\n• Predstavnostne tipke, številke, barvne tipke, haptični odziv\n• Spreminjajte glasnost televizorja z gumbi za glasnost na iPhonu\n• Več televizorjev, temen neonski dizajn z gladkimi animacijami\n• Brezplačno: brez oglasov, brez naročnin\n\nDeluje prek lokalnega Wi-Fi: iPhone in televizor morata biti v istem omrežju. Za Samsung Smart TV s Tizenom (2016 in novejši).\nSamsung in Tizen sta blagovni znamki svojih lastnikov. Aplikacija ni povezana s Samsung Electronics."
+    },
+    {
+      "language": "Bangla",
+      "codes": [
+        "bn-BD",
+        "bn",
+        "bn-IN"
+      ],
+      "subtitle": "Wi-Fi দিয়ে টিভি রিমোট",
+      "keywords": "টেলিভিশন,নিয়ন্ত্রণ,টাচপ্যাড,কীবোর্ড,মাউস,ভলিউম,চ্যানেল,ফ্রি,স্মার্ট,স্যামসাং",
+      "promotionalText": "iPhone থেকে Samsung টিভি চালান: নিয়ন ডি-প্যাড, টাচপ্যাড, কীবোর্ড আর এক ট্যাপে অ্যাপ। ফ্রি, বিজ্ঞাপন ও সাবস্ক্রিপশন ছাড়া। টিভিতে একবার অনুমতি দিন।",
+      "description": "আপনার iPhone-কে Tizen চালিত Samsung Smart TV-র জন্য দ্রুত ও সুন্দর রিমোটে পরিণত করুন।\n\n• আপনার Wi-Fi-তে টিভি নিজে থেকেই খুঁজে নেয়\n• একবার সংযোগ: শুধু টিভিতে অনুমতি দিন চাপুন\n• ডি-প্যাড, OK, পিছনে, হোম, পাওয়ার, ভলিউম, মিউট, চ্যানেল\n• সংবেদনশীলতা বদলানো যায় এমন টাচপ্যাড: সরাতে সোয়াইপ, OK-র জন্য ট্যাপ\n• কীবোর্ড: ফোন থেকে টিভিতে সার্চ লিখুন\n• এক ট্যাপে YouTube, Netflix, Prime Video, Disney+ ও আরও অনেক কিছু খুলুন\n• মিডিয়া বোতাম, নম্বর প্যাড, রঙিন বোতাম, হ্যাপটিক ফিডব্যাক\n• iPhone-এর ভলিউম বোতাম দিয়ে টিভির ভলিউম বদলান\n• একাধিক টিভি, মসৃণ অ্যানিমেশনসহ গাঢ় নিয়ন ডিজাইন\n• ফ্রি: কোনো বিজ্ঞাপন নেই, কোনো সাবস্ক্রিপশন নেই\n\nস্থানীয় Wi-Fi-তে কাজ করে: iPhone ও টিভি একই নেটওয়ার্কে থাকতে হবে। Tizen চালিত Samsung Smart TV (2016 ও পরবর্তী) এর জন্য।\nSamsung ও Tizen তাদের মালিকদের ট্রেডমার্ক। এই অ্যাপটি Samsung Electronics-এর সাথে যুক্ত নয়।"
+    },
+    {
+      "language": "Gujarati",
+      "codes": [
+        "gu-IN",
+        "gu"
+      ],
+      "subtitle": "Wi-Fi થી ટીવી રિમોટ અને ટચપેડ",
+      "keywords": "ટેલિવિઝન,નિયંત્રણ,કીબોર્ડ,માઉસ,અવાજ,ચેનલ,મફત,સ્માર્ટ,સેમસંગ",
+      "promotionalText": "iPhone થી Samsung ટીવી ચલાવો: નિયોન ડી-પેડ, ટચપેડ, કીબોર્ડ અને એક ટેપમાં એપ્સ. મફત, જાહેરાતો અને સબ્સ્ક્રિપ્શન વિના. ટીવી પર એકવાર મંજૂરી આપો.",
+      "description": "તમારા iPhone ને Tizen વાળા Samsung Smart TV માટે ઝડપી અને સુંદર રિમોટ બનાવો.\n\n• તમારા Wi-Fi પર ટીવી આપમેળે શોધે છે\n• એકવાર કનેક્ટ કરો: ફક્ત ટીવી પર મંજૂરી આપો દબાવો\n• ડી-પેડ, OK, પાછળ, હોમ, પાવર, અવાજ, મ્યૂટ, ચેનલ\n• સંવેદનશીલતા બદલી શકાય તેવું ટચપેડ: ખસેડવા સ્વાઇપ, OK માટે ટેપ\n• કીબોર્ડ: ફોનથી ટીવી પર શોધ લખો\n• એક ટેપમાં YouTube, Netflix, Prime Video, Disney+ અને વધુ ખોલો\n• મીડિયા બટન, નંબર પેડ, રંગીન બટન, હેપ્ટિક પ્રતિસાદ\n• iPhone ના વોલ્યુમ બટનથી ટીવીનો અવાજ બદલો\n• ઘણા ટીવી, સરળ એનિમેશન સાથે ઘેરી નિયોન ડિઝાઇન\n• મફત: કોઈ જાહેરાત નહીં, કોઈ સબ્સ્ક્રિપ્શન નહીં\n\nસ્થાનિક Wi-Fi પર કામ કરે છે: iPhone અને ટીવી એક જ નેટવર્ક પર હોવા જોઈએ. Tizen વાળા Samsung Smart TV (2016 અને નવા) માટે.\nSamsung અને Tizen તેમના માલિકોના ટ્રેડમાર્ક છે. આ એપ Samsung Electronics સાથે સંકળાયેલ નથી."
+    },
+    {
+      "language": "Kannada",
+      "codes": [
+        "kn-IN",
+        "kn"
+      ],
+      "subtitle": "Wi-Fi ಮೂಲಕ ಟಿವಿ ರಿಮೋಟ್",
+      "keywords": "ದೂರದರ್ಶನ,ನಿಯಂತ್ರಣ,ಟಚ್‌ಪ್ಯಾಡ್,ಕೀಬೋರ್ಡ್,ಮೌಸ್,ಧ್ವನಿ,ಚಾನೆಲ್,ಉಚಿತ,ಸ್ಮಾರ್ಟ್,ಸ್ಯಾಮ್‌ಸಂಗ್",
+      "promotionalText": "iPhone ನಿಂದ Samsung ಟಿವಿ ನಿಯಂತ್ರಿಸಿ: ನಿಯಾನ್ ಡಿ-ಪ್ಯಾಡ್, ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್ ಮತ್ತು ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಆ್ಯಪ್‌ಗಳು. ಉಚಿತ, ಜಾಹೀರಾತು ಮತ್ತು ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ.",
+      "description": "ನಿಮ್ಮ iPhone ಅನ್ನು Tizen ಇರುವ Samsung Smart TV ಗಾಗಿ ವೇಗದ ಮತ್ತು ಸುಂದರ ರಿಮೋಟ್ ಆಗಿ ಮಾಡಿ.\n\n• ನಿಮ್ಮ Wi-Fi ನಲ್ಲಿ ಟಿವಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹುಡುಕುತ್ತದೆ\n• ಒಮ್ಮೆ ಸಂಪರ್ಕಿಸಿ: ಟಿವಿಯಲ್ಲಿ ಅನುಮತಿಸಿ ಒತ್ತಿ\n• ಡಿ-ಪ್ಯಾಡ್, OK, ಹಿಂದೆ, ಹೋಮ್, ಪವರ್, ಧ್ವನಿ, ಮ್ಯೂಟ್, ಚಾನೆಲ್‌ಗಳು\n• ಸಂವೇದನೆ ಹೊಂದಿಸಬಹುದಾದ ಟಚ್‌ಪ್ಯಾಡ್: ಚಲಿಸಲು ಸ್ವೈಪ್, OK ಗೆ ಟ್ಯಾಪ್\n• ಕೀಬೋರ್ಡ್: ಫೋನ್‌ನಿಂದ ಟಿವಿಯಲ್ಲಿ ಹುಡುಕಾಟ ಟೈಪ್ ಮಾಡಿ\n• ಒಂದು ಟ್ಯಾಪ್‌ನಲ್ಲಿ YouTube, Netflix, Prime Video, Disney+ ಮತ್ತು ಇನ್ನಷ್ಟು ತೆರೆಯಿರಿ\n• ಮೀಡಿಯಾ ಬಟನ್‌ಗಳು, ಸಂಖ್ಯೆ ಪ್ಯಾಡ್, ಬಣ್ಣದ ಬಟನ್‌ಗಳು, ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ\n• iPhone ನ ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿಂದ ಟಿವಿ ಧ್ವನಿ ಬದಲಿಸಿ\n• ಹಲವು ಟಿವಿಗಳು, ಸುಗಮ ಅನಿಮೇಷನ್‌ನ ಗಾಢ ನಿಯಾನ್ ವಿನ್ಯಾಸ\n• ಉಚಿತ: ಜಾಹೀರಾತು ಇಲ್ಲ, ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ\n\nಸ್ಥಳೀಯ Wi-Fi ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತದೆ: iPhone ಮತ್ತು ಟಿವಿ ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರಬೇಕು. Tizen ಇರುವ Samsung Smart TV (2016 ಮತ್ತು ನಂತರ) ಗಾಗಿ.\nSamsung ಮತ್ತು Tizen ಅವುಗಳ ಮಾಲೀಕರ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳು. ಈ ಆ್ಯಪ್ Samsung Electronics ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
+    },
+    {
+      "language": "Malayalam",
+      "codes": [
+        "ml-IN",
+        "ml"
+      ],
+      "subtitle": "Wi-Fi വഴി ടിവി റിമോട്ട്",
+      "keywords": "ടെലിവിഷൻ,നിയന്ത്രണം,ടച്ച്പാഡ്,കീബോർഡ്,മൗസ്,ശബ്ദം,ചാനൽ,സൗജന്യം,സ്മാർട്ട്,സാംസങ്",
+      "promotionalText": "iPhone-ൽ നിന്ന് Samsung ടിവി നിയന്ത്രിക്കൂ: നിയോൺ ഡി-പാഡ്, ടച്ച്പാഡ്, കീബോർഡ്, ഒറ്റ ടാപ്പിൽ ആപ്പുകൾ. സൗജന്യം, പരസ്യങ്ങളും സബ്സ്ക്രിപ്ഷനും ഇല്ല.",
+      "description": "നിങ്ങളുടെ iPhone-നെ Tizen ഉള്ള Samsung Smart TV-ക്കുള്ള വേഗതയേറിയതും മനോഹരവുമായ റിമോട്ടാക്കൂ.\n\n• നിങ്ങളുടെ Wi-Fi-ൽ ടിവി സ്വയം കണ്ടെത്തുന്നു\n• ഒരിക്കൽ കണക്റ്റ് ചെയ്യൂ: ടിവിയിൽ അനുവദിക്കുക അമർത്തിയാൽ മതി\n• ഡി-പാഡ്, OK, പിന്നോട്ട്, ഹോം, പവർ, ശബ്ദം, മ്യൂട്ട്, ചാനലുകൾ\n• സംവേദനക്ഷമത ക്രമീകരിക്കാവുന്ന ടച്ച്പാഡ്: നീക്കാൻ സ്വൈപ്പ്, OK-ക്ക് ടാപ്പ്\n• കീബോർഡ്: ഫോണിൽ നിന്ന് ടിവിയിൽ തിരയൽ ടൈപ്പ് ചെയ്യൂ\n• ഒറ്റ ടാപ്പിൽ YouTube, Netflix, Prime Video, Disney+ എന്നിവയും മറ്റും തുറക്കൂ\n• മീഡിയ ബട്ടണുകൾ, നമ്പർ പാഡ്, നിറ ബട്ടണുകൾ, ഹാപ്റ്റിക് ഫീഡ്ബാക്ക്\n• iPhone-ന്റെ വോളിയം ബട്ടണുകൾ കൊണ്ട് ടിവിയുടെ ശബ്ദം മാറ്റൂ\n• ഒന്നിലധികം ടിവികൾ, സുഗമമായ ആനിമേഷനുള്ള ഇരുണ്ട നിയോൺ ഡിസൈൻ\n• സൗജന്യം: പരസ്യങ്ങളില്ല, സബ്സ്ക്രിപ്ഷനില്ല\n\nപ്രാദേശിക Wi-Fi വഴി പ്രവർത്തിക്കുന്നു: iPhone-ഉം ടിവിയും ഒരേ നെറ്റ്‌വർക്കിൽ ആയിരിക്കണം. Tizen ഉള്ള Samsung Smart TV-ക്ക് (2016-ഉം പുതിയതും).\nSamsung, Tizen എന്നിവ അവയുടെ ഉടമകളുടെ വ്യാപാരമുദ്രകളാണ്. ഈ ആപ്പിന് Samsung Electronics-മായി ബന്ധമില്ല."
+    },
+    {
+      "language": "Marathi",
+      "codes": [
+        "mr-IN",
+        "mr"
+      ],
+      "subtitle": "Wi-Fi ने टीव्ही रिमोट",
+      "keywords": "टेलिव्हिजन,नियंत्रण,टचपॅड,कीबोर्ड,माउस,आवाज,चॅनेल,मोफत,स्मार्ट,सॅमसंग",
+      "promotionalText": "iPhone वरून Samsung टीव्ही चालवा: निऑन डी-पॅड, टचपॅड, कीबोर्ड आणि एका टॅपमध्ये अ‍ॅप्स. मोफत, जाहिराती आणि सदस्यत्वाशिवाय. टीव्हीवर एकदा परवानगी द्या.",
+      "description": "तुमचा iPhone Tizen असलेल्या Samsung Smart TV साठी वेगवान आणि सुंदर रिमोट बनवा.\n\n• तुमच्या Wi-Fi वर टीव्ही आपोआप शोधतो\n• एकदाच कनेक्ट करा: फक्त टीव्हीवर परवानगी द्या दाबा\n• डी-पॅड, OK, मागे, होम, पॉवर, आवाज, म्यूट, चॅनेल\n• संवेदनशीलता बदलता येणारा टचपॅड: हलवण्यासाठी स्वाइप, OK साठी टॅप\n• कीबोर्ड: फोनवरून टीव्हीवर शोध टाइप करा\n• एका टॅपमध्ये YouTube, Netflix, Prime Video, Disney+ आणि बरेच काही उघडा\n• मीडिया बटणे, नंबर पॅड, रंगीत बटणे, हॅप्टिक फीडबॅक\n• iPhone च्या व्हॉल्यूम बटणांनी टीव्हीचा आवाज बदला\n• अनेक टीव्ही, सहज अ‍ॅनिमेशनसह गडद निऑन डिझाइन\n• मोफत: जाहिराती नाहीत, सदस्यत्व नाही\n\nस्थानिक Wi-Fi वर चालते: iPhone आणि टीव्ही एकाच नेटवर्कवर असावेत. Tizen असलेल्या Samsung Smart TV (2016 आणि नवीन) साठी.\nSamsung आणि Tizen हे त्यांच्या मालकांचे ट्रेडमार्क आहेत. हे अ‍ॅप Samsung Electronics शी संबंधित नाही."
+    },
+    {
+      "language": "Odia",
+      "codes": [
+        "or-IN",
+        "or"
+      ],
+      "subtitle": "Wi-Fi ରେ ଟିଭି ରିମୋଟ ଓ ଟଚପ୍ୟାଡ",
+      "keywords": "ଟେଲିଭିଜନ,ନିୟନ୍ତ୍ରଣ,କୀବୋର୍ଡ,ମାଉସ,ଶବ୍ଦ,ଚ୍ୟାନେଲ,ମାଗଣା,ସ୍ମାର୍ଟ,ସାମସଙ୍ଗ",
+      "promotionalText": "iPhone ରୁ Samsung ଟିଭି ଚଳାନ୍ତୁ: ନିୟନ ଡି-ପ୍ୟାଡ, ଟଚପ୍ୟାଡ, କୀବୋର୍ଡ ଓ ଗୋଟିଏ ଟ୍ୟାପରେ ଆପ। ମାଗଣା, ବିଜ୍ଞାପନ ଓ ସଦସ୍ୟତା ବିନା। ଟିଭିରେ ଥରେ ଅନୁମତି ଦିଅନ୍ତୁ।",
+      "description": "ଆପଣଙ୍କ iPhone କୁ Tizen ଥିବା Samsung Smart TV ପାଇଁ ଦ୍ରୁତ ଓ ସୁନ୍ଦର ରିମୋଟରେ ପରିଣତ କରନ୍ତୁ।\n\n• ଆପଣଙ୍କ Wi-Fi ରେ ଟିଭି ନିଜେ ଖୋଜିଦିଏ\n• ଥରେ ସଂଯୋଗ କରନ୍ତୁ: କେବଳ ଟିଭିରେ ଅନୁମତି ଦବାନ୍ତୁ\n• ଡି-ପ୍ୟାଡ, OK, ପଛକୁ, ହୋମ, ପାୱାର, ଶବ୍ଦ, ମ୍ୟୁଟ, ଚ୍ୟାନେଲ\n• ସମ୍ବେଦନଶୀଳତା ବଦଳାଯାଇପାରୁଥିବା ଟଚପ୍ୟାଡ: ଘୁଞ୍ଚାଇବାକୁ ସ୍ୱାଇପ, OK ପାଇଁ ଟ୍ୟାପ\n• କୀବୋର୍ଡ: ଫୋନରୁ ଟିଭିରେ ସନ୍ଧାନ ଟାଇପ କରନ୍ତୁ\n• ଗୋଟିଏ ଟ୍ୟାପରେ YouTube, Netflix, Prime Video, Disney+ ଓ ଅଧିକ ଖୋଲନ୍ତୁ\n• ମିଡିଆ ବଟନ, ନମ୍ବର ପ୍ୟାଡ, ରଙ୍ଗୀନ ବଟନ, ହାପ୍ଟିକ ଫିଡବ୍ୟାକ\n• iPhone ର ଭଲ୍ୟୁମ ବଟନରେ ଟିଭିର ଶବ୍ଦ ବଦଳାନ୍ତୁ\n• ଏକାଧିକ ଟିଭି, ସୁଗମ ଆନିମେସନ ସହ ଗାଢ଼ ନିୟନ ଡିଜାଇନ\n• ମାଗଣା: ବିଜ୍ଞାପନ ନାହିଁ, ସଦସ୍ୟତା ନାହିଁ\n\nସ୍ଥାନୀୟ Wi-Fi ରେ କାମ କରେ: iPhone ଓ ଟିଭି ଗୋଟିଏ ନେଟୱାର୍କରେ ରହିବା ଆବଶ୍ୟକ। Tizen ଥିବା Samsung Smart TV (2016 ଓ ନୂଆ) ପାଇଁ।\nSamsung ଓ Tizen ସେମାନଙ୍କ ମାଲିକଙ୍କ ଟ୍ରେଡମାର୍କ। ଏହି ଆପ Samsung Electronics ସହ ସମ୍ପୃକ୍ତ ନୁହେଁ।"
+    },
+    {
+      "language": "Punjabi",
+      "codes": [
+        "pa-IN",
+        "pa"
+      ],
+      "subtitle": "Wi-Fi ਨਾਲ ਟੀਵੀ ਰਿਮੋਟ ਤੇ ਟੱਚਪੈਡ",
+      "keywords": "ਟੈਲੀਵਿਜ਼ਨ,ਕੰਟਰੋਲ,ਕੀਬੋਰਡ,ਮਾਊਸ,ਆਵਾਜ਼,ਚੈਨਲ,ਮੁਫ਼ਤ,ਸਮਾਰਟ,ਸੈਮਸੰਗ",
+      "promotionalText": "iPhone ਤੋਂ Samsung ਟੀਵੀ ਚਲਾਓ: ਨਿਓਨ ਡੀ-ਪੈਡ, ਟੱਚਪੈਡ, ਕੀਬੋਰਡ ਅਤੇ ਇੱਕ ਟੈਪ ਵਿੱਚ ਐਪਾਂ। ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਗਾਹਕੀ ਦੇ। ਟੀਵੀ 'ਤੇ ਇੱਕ ਵਾਰ ਇਜਾਜ਼ਤ ਦਿਓ।",
+      "description": "ਆਪਣੇ iPhone ਨੂੰ Tizen ਵਾਲੇ Samsung Smart TV ਲਈ ਤੇਜ਼ ਅਤੇ ਸੋਹਣਾ ਰਿਮੋਟ ਬਣਾਓ।\n\n• ਤੁਹਾਡੇ Wi-Fi 'ਤੇ ਟੀਵੀ ਆਪਣੇ ਆਪ ਲੱਭਦਾ ਹੈ\n• ਇੱਕ ਵਾਰ ਕਨੈਕਟ ਕਰੋ: ਬੱਸ ਟੀਵੀ 'ਤੇ ਇਜਾਜ਼ਤ ਦਿਓ ਦਬਾਓ\n• ਡੀ-ਪੈਡ, OK, ਪਿੱਛੇ, ਹੋਮ, ਪਾਵਰ, ਆਵਾਜ਼, ਮਿਊਟ, ਚੈਨਲ\n• ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਬਦਲਣ ਵਾਲਾ ਟੱਚਪੈਡ: ਹਿਲਾਉਣ ਲਈ ਸਵਾਈਪ, OK ਲਈ ਟੈਪ\n• ਕੀਬੋਰਡ: ਫ਼ੋਨ ਤੋਂ ਟੀਵੀ 'ਤੇ ਖੋਜ ਲਿਖੋ\n• ਇੱਕ ਟੈਪ ਵਿੱਚ YouTube, Netflix, Prime Video, Disney+ ਅਤੇ ਹੋਰ ਖੋਲ੍ਹੋ\n• ਮੀਡੀਆ ਬਟਨ, ਨੰਬਰ ਪੈਡ, ਰੰਗੀਨ ਬਟਨ, ਹੈਪਟਿਕ ਫੀਡਬੈਕ\n• iPhone ਦੇ ਵੌਲਯੂਮ ਬਟਨਾਂ ਨਾਲ ਟੀਵੀ ਦੀ ਆਵਾਜ਼ ਬਦਲੋ\n• ਕਈ ਟੀਵੀ, ਸੁਚੱਜੀਆਂ ਐਨੀਮੇਸ਼ਨਾਂ ਨਾਲ ਗੂੜ੍ਹਾ ਨਿਓਨ ਡਿਜ਼ਾਈਨ\n• ਮੁਫ਼ਤ: ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ, ਕੋਈ ਗਾਹਕੀ ਨਹੀਂ\n\nਸਥਾਨਕ Wi-Fi 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ: iPhone ਅਤੇ ਟੀਵੀ ਇੱਕੋ ਨੈੱਟਵਰਕ 'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ। Tizen ਵਾਲੇ Samsung Smart TV (2016 ਅਤੇ ਨਵੇਂ) ਲਈ।\nSamsung ਅਤੇ Tizen ਆਪਣੇ ਮਾਲਕਾਂ ਦੇ ਟ੍ਰੇਡਮਾਰਕ ਹਨ। ਇਹ ਐਪ Samsung Electronics ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।"
+    },
+    {
+      "language": "Tamil",
+      "codes": [
+        "ta-IN",
+        "ta"
+      ],
+      "subtitle": "Wi-Fi மூலம் டிவி ரிமோட்",
+      "keywords": "தொலைக்காட்சி,கட்டுப்பாடு,டச்பேட்,கீபோர்டு,மவுஸ்,ஒலி,சேனல்,இலவசம்,ஸ்மார்ட்,சாம்சங்",
+      "promotionalText": "iPhone-இலிருந்து Samsung டிவியை இயக்குங்கள்: நியான் டி-பேட், டச்பேட், கீபோர்டு, ஒரே தட்டில் ஆப்ஸ். இலவசம், விளம்பரமும் சந்தாவும் இல்லை.",
+      "description": "உங்கள் iPhone-ஐ Tizen கொண்ட Samsung Smart TV-க்கான வேகமான, அழகான ரிமோட்டாக மாற்றுங்கள்.\n\n• உங்கள் Wi-Fi-இல் டிவியைத் தானாகக் கண்டறியும்\n• ஒருமுறை இணைக்கவும்: டிவியில் அனுமதி என்பதை அழுத்தினால் போதும்\n• டி-பேட், OK, பின், முகப்பு, பவர், ஒலி, ஒலியடக்கு, சேனல்கள்\n• உணர்திறனை மாற்றக்கூடிய டச்பேட்: நகர்த்த ஸ்வைப், OK-க்குத் தட்டவும்\n• கீபோர்டு: போனிலிருந்து டிவியில் தேடலைத் தட்டச்சு செய்யுங்கள்\n• ஒரே தட்டில் YouTube, Netflix, Prime Video, Disney+ மற்றும் பலவற்றைத் திறக்கவும்\n• மீடியா பொத்தான்கள், எண் பேட், வண்ணப் பொத்தான்கள், ஹேப்டிக் பின்னூட்டம்\n• iPhone-இன் ஒலி பொத்தான்களால் டிவி ஒலியை மாற்றுங்கள்\n• பல டிவிகள், மென்மையான அனிமேஷனுடன் இருண்ட நியான் வடிவமைப்பு\n• இலவசம்: விளம்பரம் இல்லை, சந்தா இல்லை\n\nஉள்ளூர் Wi-Fi மூலம் இயங்கும்: iPhone-உம் டிவியும் ஒரே நெட்வொர்க்கில் இருக்க வேண்டும். Tizen கொண்ட Samsung Smart TV-க்கு (2016 மற்றும் புதியவை).\nSamsung மற்றும் Tizen அவற்றின் உரிமையாளர்களின் வர்த்தக முத்திரைகள். இந்த ஆப் Samsung Electronics உடன் தொடர்புடையது அல்ல."
+    },
+    {
+      "language": "Telugu",
+      "codes": [
+        "te-IN",
+        "te"
+      ],
+      "subtitle": "Wi-Fi ద్వారా టీవీ రిమోట్",
+      "keywords": "టెలివిజన్,నియంత్రణ,టచ్‌ప్యాడ్,కీబోర్డ్,మౌస్,శబ్దం,ఛానెల్,ఉచితం,స్మార్ట్,శామ్‌సంగ్",
+      "promotionalText": "iPhone నుండి Samsung టీవీని నడపండి: నియాన్ డి-ప్యాడ్, టచ్‌ప్యాడ్, కీబోర్డ్, ఒక్క ట్యాప్‌తో యాప్‌లు. ఉచితం, ప్రకటనలు మరియు సభ్యత్వాలు లేవు.",
+      "description": "మీ iPhone ను Tizen ఉన్న Samsung Smart TV కోసం వేగవంతమైన, అందమైన రిమోట్‌గా మార్చండి.\n\n• మీ Wi-Fi లో టీవీని ఆటోమేటిక్‌గా కనుగొంటుంది\n• ఒకసారి కనెక్ట్ చేయండి: టీవీలో అనుమతించు నొక్కితే చాలు\n• డి-ప్యాడ్, OK, వెనుకకు, హోమ్, పవర్, శబ్దం, మ్యూట్, ఛానెల్‌లు\n• సున్నితత్వం మార్చగల టచ్‌ప్యాడ్: కదలడానికి స్వైప్, OK కోసం ట్యాప్\n• కీబోర్డ్: ఫోన్ నుండి టీవీలో శోధన టైప్ చేయండి\n• ఒక్క ట్యాప్‌తో YouTube, Netflix, Prime Video, Disney+ మరియు మరిన్ని తెరవండి\n• మీడియా బటన్లు, నంబర్ ప్యాడ్, రంగు బటన్లు, హాప్టిక్ ఫీడ్‌బ్యాక్\n• iPhone వాల్యూమ్ బటన్లతో టీవీ శబ్దాన్ని మార్చండి\n• అనేక టీవీలు, మృదువైన యానిమేషన్లతో ముదురు నియాన్ డిజైన్\n• ఉచితం: ప్రకటనలు లేవు, సభ్యత్వాలు లేవు\n\nస్థానిక Wi-Fi ద్వారా పనిచేస్తుంది: iPhone మరియు టీవీ ఒకే నెట్‌వర్క్‌లో ఉండాలి. Tizen ఉన్న Samsung Smart TV (2016 మరియు కొత్తవి) కోసం.\nSamsung మరియు Tizen వాటి యజమానుల ట్రేడ్‌మార్క్‌లు. ఈ యాప్‌కు Samsung Electronics తో సంబంధం లేదు."
+    },
+    {
+      "language": "Urdu",
+      "codes": [
+        "ur-PK",
+        "ur",
+        "ur-IN"
+      ],
+      "subtitle": "Wi-Fi سے ٹی وی ریموٹ",
+      "keywords": "ٹیلی ویژن,کنٹرول,ٹچ پیڈ,کی بورڈ,ماؤس,آواز,چینل,مفت,اسمارٹ,سام سنگ",
+      "promotionalText": "iPhone سے Samsung ٹی وی چلائیں: نیون ڈی پیڈ، ٹچ پیڈ، کی بورڈ اور ایک ٹیپ میں ایپس۔ مفت، بغیر اشتہارات اور سبسکرپشن کے۔ ٹی وی پر ایک بار اجازت دیں۔",
+      "description": "اپنے iPhone کو Tizen والے Samsung Smart TV کے لیے تیز اور خوبصورت ریموٹ بنائیں۔\n\n• آپ کے Wi-Fi پر ٹی وی خود بخود ڈھونڈ لیتا ہے\n• ایک بار کنیکٹ کریں: بس ٹی وی پر اجازت دیں دبائیں\n• ڈی پیڈ، OK، پیچھے، ہوم، پاور، آواز، میوٹ، چینلز\n• حساسیت بدلنے والا ٹچ پیڈ: حرکت کے لیے سوائپ، OK کے لیے ٹیپ\n• کی بورڈ: فون سے ٹی وی پر تلاش لکھیں\n• ایک ٹیپ میں YouTube, Netflix, Prime Video, Disney+ اور مزید کھولیں\n• میڈیا بٹن، نمبر پیڈ، رنگین بٹن، ہیپٹک فیڈبیک\n• iPhone کے والیوم بٹنوں سے ٹی وی کی آواز بدلیں\n• کئی ٹی وی، ہموار اینیمیشن کے ساتھ گہرا نیون ڈیزائن\n• مفت: کوئی اشتہار نہیں، کوئی سبسکرپشن نہیں\n\nمقامی Wi-Fi پر کام کرتا ہے: iPhone اور ٹی وی ایک ہی نیٹ ورک پر ہونے چاہئیں۔ Tizen والے Samsung Smart TV (2016 اور نئے) کے لیے۔\nSamsung اور Tizen اپنے مالکان کے ٹریڈ مارکس ہیں۔ یہ ایپ Samsung Electronics سے وابستہ نہیں ہے۔"
+    }
+  ]
+}
