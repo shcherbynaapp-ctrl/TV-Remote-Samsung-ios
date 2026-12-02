@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Puts the promo pictures on the App Store page: the product page header
 (appstore/promo/header.png, 3840x1646, one picture for every language) and
-the search results picture (appstore/promo/search/<locale>.png, 3840x2560).
+the search results picture (appstore/promo/search/<locale>.png or .jpg, 3840x2560).
 
 Steps (App Store Connect asset library):
   1. upload each picture to the app's asset library,
@@ -79,11 +79,14 @@ def main():
     versions = every(f"/apps/{app}/appStoreVersions?filter[platform]=IOS&limit=20")
     version = next((v for v in versions if v["attributes"]["appStoreState"] in EDITABLE), versions[0])
     log(f"Версия {version['attributes']['versionString']}: {version['attributes']['appStoreState']}")
+    search_dir = os.path.join(ROOT, "search")
     locs = {l["attributes"]["locale"]: l["id"] for l in
             every(f"/appStoreVersions/{version['id']}/appStoreVersionLocalizations?limit=200")}
-    search_dir = os.path.join(ROOT, "search")
-    searchable = sorted(f[:-4] for f in os.listdir(search_dir) if f.endswith(".png")) if os.path.isdir(search_dir) else []
-    codes = searchable if wanted == "all" else [c.strip() for c in wanted.split(",") if c.strip()]
+    searchable = sorted(f[:-4] for f in os.listdir(search_dir) if f.endswith((".png", ".jpg"))) if os.path.isdir(search_dir) else []
+    # "all": every language of the version that has a picture (a language can have
+    # several codes, e.g. ar-SA / ar; only the one the version uses is taken).
+    codes = [c for c in searchable if c in locs] if wanted == "all" else \
+        [c.strip() for c in wanted.split(",") if c.strip()]
 
     library = api("GET", f"/apps/{app}/assetLibrary")["data"]
     problems = []
@@ -100,9 +103,10 @@ def main():
                 place(locs[code], HEADER, header_id)
                 log(f"- ✓ {code}: header")
             if what in ("both", "search"):
-                path = os.path.join(search_dir, f"{code}.png")
-                if not os.path.exists(path):
-                    problems.append(f"{code}: нет файла search/{code}.png")
+                path = next((os.path.join(search_dir, f"{code}{ext}") for ext in (".png", ".jpg")
+                             if os.path.exists(os.path.join(search_dir, f"{code}{ext}"))), None)
+                if not path:
+                    problems.append(f"{code}: нет файла search/{code}.png или .jpg")
                     continue
                 place(locs[code], SEARCH, upload(library, path))
                 log(f"- ✓ {code}: search results")
