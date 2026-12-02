@@ -1,0 +1,726 @@
+{
+ "_comment": "Screenshot headlines per App Store language. codes: App Store Connect locale codes; ui: app language shown in the phone; font: script; titles: one per scene (remote, touchpad, apps, more, devices), '|' breaks the line.",
+ "scenes": [
+  "remote",
+  "touchpad",
+  "apps",
+  "more",
+  "devices"
+ ],
+ "sets": [
+  {
+   "codes": [
+    "en-US"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Your TV Remote|on iPhone",
+    "Swipe to|Navigate",
+    "Your Apps|in One Tap",
+    "Type on TV|Instantly",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "en-GB"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Your TV Remote|on iPhone",
+    "Swipe to|Navigate",
+    "Your Apps|in One Tap",
+    "Type on TV|Instantly",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "en-AU"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Your TV Remote|on iPhone",
+    "Swipe to|Navigate",
+    "Your Apps|in One Tap",
+    "Type on TV|Instantly",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "en-CA"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Your TV Remote|on iPhone",
+    "Swipe to|Navigate",
+    "Your Apps|in One Tap",
+    "Type on TV|Instantly",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "es-MX"
+   ],
+   "ui": "es",
+   "font": "latin",
+   "titles": [
+    "Tu control de TV|en el iPhone",
+    "Desliza para|navegar",
+    "Tus apps|en un toque",
+    "Escribe en la TV|al instante",
+    "Todas tus TV|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "es-ES"
+   ],
+   "ui": "es",
+   "font": "latin",
+   "titles": [
+    "Tu control de TV|en el iPhone",
+    "Desliza para|navegar",
+    "Tus apps|en un toque",
+    "Escribe en la TV|al instante",
+    "Todas tus TV|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "fr-FR"
+   ],
+   "ui": "fr",
+   "font": "latin",
+   "titles": [
+    "Votre télécommande|sur iPhone",
+    "Glissez pour|naviguer",
+    "Vos apps|en un geste",
+    "Écrivez sur la TV|instantanément",
+    "Toutes vos TV|dans une app"
+   ]
+  },
+  {
+   "codes": [
+    "fr-CA"
+   ],
+   "ui": "fr",
+   "font": "latin",
+   "titles": [
+    "Votre télécommande|sur iPhone",
+    "Glissez pour|naviguer",
+    "Vos apps|en un geste",
+    "Écrivez sur la TV|instantanément",
+    "Toutes vos TV|dans une app"
+   ]
+  },
+  {
+   "codes": [
+    "de-DE"
+   ],
+   "ui": "de",
+   "font": "latin",
+   "titles": [
+    "Deine Fernbedienung|auf dem iPhone",
+    "Wischen zum|Navigieren",
+    "Deine Apps|mit einem Tipp",
+    "Auf dem TV|sofort tippen",
+    "Alle Fernseher|in einer App"
+   ]
+  },
+  {
+   "codes": [
+    "it"
+   ],
+   "ui": "it",
+   "font": "latin",
+   "titles": [
+    "Il telecomando|sull'iPhone",
+    "Scorri per|navigare",
+    "Le tue app|con un tocco",
+    "Scrivi sulla TV|all'istante",
+    "Tutte le TV|in un'app"
+   ]
+  },
+  {
+   "codes": [
+    "pt-BR"
+   ],
+   "ui": "pt-BR",
+   "font": "latin",
+   "titles": [
+    "Seu controle|no iPhone",
+    "Deslize para|navegar",
+    "Seus apps|em um toque",
+    "Digite na TV|na hora",
+    "Todas as TVs|em um app"
+   ]
+  },
+  {
+   "codes": [
+    "pt-PT"
+   ],
+   "ui": "pt-PT",
+   "font": "latin",
+   "titles": [
+    "O seu comando|no iPhone",
+    "Deslize para|navegar",
+    "As suas apps|num toque",
+    "Escreva na TV|num instante",
+    "Todas as TV|numa app"
+   ]
+  },
+  {
+   "codes": [
+    "ru"
+   ],
+   "ui": "ru",
+   "font": "latin",
+   "titles": [
+    "Пульт от ТВ|в вашем iPhone",
+    "Свайп для|навигации",
+    "Приложения|в одно касание",
+    "Печатайте|на телевизоре",
+    "Все телевизоры|в одном месте"
+   ]
+  },
+  {
+   "codes": [
+    "uk"
+   ],
+   "ui": "uk",
+   "font": "latin",
+   "titles": [
+    "Пульт від ТВ|у вашому iPhone",
+    "Свайп для|навігації",
+    "Застосунки|в один дотик",
+    "Друкуйте|на телевізорі",
+    "Усі телевізори|в одному місці"
+   ]
+  },
+  {
+   "codes": [
+    "tr"
+   ],
+   "ui": "tr",
+   "font": "latin",
+   "titles": [
+    "TV kumandanız|iPhone'da",
+    "Kaydırarak|gezinin",
+    "Uygulamalar|tek dokunuşla",
+    "TV'ye anında|yazın",
+    "Tüm TV'leriniz|tek uygulamada"
+   ]
+  },
+  {
+   "codes": [
+    "nl-NL"
+   ],
+   "ui": "nl",
+   "font": "latin",
+   "titles": [
+    "Je tv-afstands-|bediening op iPhone",
+    "Veeg om te|navigeren",
+    "Je apps|met één tik",
+    "Typ direct|op je tv",
+    "Al je tv's|in één app"
+   ]
+  },
+  {
+   "codes": [
+    "pl"
+   ],
+   "ui": "pl",
+   "font": "latin",
+   "titles": [
+    "Pilot do TV|w Twoim iPhonie",
+    "Przesuń, by|nawigować",
+    "Aplikacje|jednym dotknięciem",
+    "Pisz na TV|od razu",
+    "Wszystkie TV|w jednej aplikacji"
+   ]
+  },
+  {
+   "codes": [
+    "sv"
+   ],
+   "ui": "sv",
+   "font": "latin",
+   "titles": [
+    "Din fjärrkontroll|i iPhone",
+    "Svep för att|navigera",
+    "Dina appar|med ett tryck",
+    "Skriv på tv:n|direkt",
+    "Alla dina tv|i en app"
+   ]
+  },
+  {
+   "codes": [
+    "da"
+   ],
+   "ui": "da",
+   "font": "latin",
+   "titles": [
+    "Din fjernbetjening|på iPhone",
+    "Stryg for at|navigere",
+    "Dine apps|med ét tryk",
+    "Skriv på tv'et|med det samme",
+    "Alle dine tv|i én app"
+   ]
+  },
+  {
+   "codes": [
+    "no"
+   ],
+   "ui": "nb",
+   "font": "latin",
+   "titles": [
+    "Fjernkontrollen|på iPhone",
+    "Sveip for å|navigere",
+    "Appene dine|med ett trykk",
+    "Skriv på TV-en|med en gang",
+    "Alle TV-ene|i én app"
+   ]
+  },
+  {
+   "codes": [
+    "fi"
+   ],
+   "ui": "fi",
+   "font": "latin",
+   "titles": [
+    "Kaukosäädin|iPhonessa",
+    "Pyyhkäise ja|selaa",
+    "Sovellukset|yhdellä napautuksella",
+    "Kirjoita televisioon|heti",
+    "Kaikki televisiot|yhdessä sovelluksessa"
+   ]
+  },
+  {
+   "codes": [
+    "cs"
+   ],
+   "ui": "cs",
+   "font": "latin",
+   "titles": [
+    "Ovladač k TV|ve vašem iPhonu",
+    "Tažením|navigujte",
+    "Aplikace|jedním klepnutím",
+    "Pište na TV|okamžitě",
+    "Všechny televize|v jedné aplikaci"
+   ]
+  },
+  {
+   "codes": [
+    "sk"
+   ],
+   "ui": "sk",
+   "font": "latin",
+   "titles": [
+    "Ovládač k TV|vo vašom iPhone",
+    "Potiahnutím|navigujte",
+    "Aplikácie|jedným ťuknutím",
+    "Píšte na TV|okamžite",
+    "Všetky televízory|v jednej aplikácii"
+   ]
+  },
+  {
+   "codes": [
+    "ro"
+   ],
+   "ui": "ro",
+   "font": "latin",
+   "titles": [
+    "Telecomanda TV|pe iPhone",
+    "Glisează pentru|navigare",
+    "Aplicațiile tale|dintr-o atingere",
+    "Scrie pe TV|instant",
+    "Toate televizoarele|într-o aplicație"
+   ]
+  },
+  {
+   "codes": [
+    "hu"
+   ],
+   "ui": "hu",
+   "font": "latin",
+   "titles": [
+    "Tévé-távirányító|az iPhone-on",
+    "Húzással|navigálhatsz",
+    "Appjaid|egy érintéssel",
+    "Írj a tévére|azonnal",
+    "Minden tévéd|egy appban"
+   ]
+  },
+  {
+   "codes": [
+    "hr"
+   ],
+   "ui": "hr",
+   "font": "latin",
+   "titles": [
+    "Daljinski za TV|na iPhoneu",
+    "Povucite za|navigaciju",
+    "Vaše aplikacije|jednim dodirom",
+    "Pišite na TV|odmah",
+    "Svi televizori|u jednoj aplikaciji"
+   ]
+  },
+  {
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Daljinec za TV|na iPhonu",
+    "Povlecite za|navigacijo",
+    "Vaše aplikacije|z enim dotikom",
+    "Pišite na TV|takoj",
+    "Vsi televizorji|v eni aplikaciji"
+   ]
+  },
+  {
+   "codes": [
+    "ca"
+   ],
+   "ui": "ca",
+   "font": "latin",
+   "titles": [
+    "El teu comandament|a l'iPhone",
+    "Llisca per|navegar",
+    "Les teves apps|amb un toc",
+    "Escriu a la TV|a l'instant",
+    "Tots els televisors|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "el"
+   ],
+   "ui": "el",
+   "font": "latin",
+   "titles": [
+    "Το τηλεχειριστήριο|στο iPhone σας",
+    "Σύρετε για|πλοήγηση",
+    "Οι εφαρμογές σας|με ένα άγγιγμα",
+    "Γράψτε στην TV|αμέσως",
+    "Όλες οι TV σας|σε μία εφαρμογή"
+   ]
+  },
+  {
+   "codes": [
+    "vi"
+   ],
+   "ui": "vi",
+   "font": "latin",
+   "titles": [
+    "Điều khiển tivi|trên iPhone",
+    "Vuốt để|điều hướng",
+    "Ứng dụng|chỉ một chạm",
+    "Gõ chữ trên tivi|tức thì",
+    "Mọi tivi|trong một ứng dụng"
+   ]
+  },
+  {
+   "codes": [
+    "id"
+   ],
+   "ui": "id",
+   "font": "latin",
+   "titles": [
+    "Remot TV Anda|di iPhone",
+    "Geser untuk|navigasi",
+    "Aplikasi Anda|sekali ketuk",
+    "Ketik di TV|seketika",
+    "Semua TV Anda|dalam satu aplikasi"
+   ]
+  },
+  {
+   "codes": [
+    "ms"
+   ],
+   "ui": "ms",
+   "font": "latin",
+   "titles": [
+    "Alat kawalan TV|di iPhone",
+    "Leret untuk|navigasi",
+    "Apl anda|sekali ketik",
+    "Taip pada TV|serta-merta",
+    "Semua TV anda|dalam satu apl"
+   ]
+  },
+  {
+   "codes": [
+    "ja"
+   ],
+   "ui": "ja",
+   "font": "cjk-jp",
+   "titles": [
+    "テレビのリモコンが|iPhoneに",
+    "スワイプで|かんたん操作",
+    "アプリを|ワンタップで",
+    "テレビに|すぐ文字入力",
+    "すべてのテレビを|ひとつのアプリで"
+   ]
+  },
+  {
+   "codes": [
+    "ko"
+   ],
+   "ui": "ko",
+   "font": "cjk-kr",
+   "titles": [
+    "iPhone이|TV 리모컨으로",
+    "스와이프로|간편 조작",
+    "앱을|한 번에 실행",
+    "TV에|바로 입력",
+    "모든 TV를|하나의 앱으로"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hans"
+   ],
+   "ui": "zh-Hans",
+   "font": "cjk-sc",
+   "titles": [
+    "iPhone 就是|电视遥控器",
+    "滑动即可|轻松操控",
+    "一键打开|常用应用",
+    "在电视上|即刻输入",
+    "所有电视|一个应用搞定"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hant"
+   ],
+   "ui": "zh-Hant",
+   "font": "cjk-tc",
+   "titles": [
+    "iPhone 就是|電視遙控器",
+    "滑動即可|輕鬆操控",
+    "一鍵開啟|常用 App",
+    "在電視上|即刻輸入",
+    "所有電視|一個 App 搞定"
+   ]
+  },
+  {
+   "codes": [
+    "th"
+   ],
+   "ui": "th",
+   "font": "thai",
+   "titles": [
+    "รีโมททีวี|บน iPhone",
+    "ปัดเพื่อ|ควบคุม",
+    "เปิดแอป|ในแตะเดียว",
+    "พิมพ์บนทีวี|ได้ทันที",
+    "ทีวีทุกเครื่อง|ในแอปเดียว"
+   ]
+  },
+  {
+   "codes": [
+    "hi"
+   ],
+   "ui": "hi",
+   "font": "devanagari",
+   "titles": [
+    "आपका टीवी रिमोट|iPhone पर",
+    "स्वाइप करके|चलाएँ",
+    "ऐप्स|एक टैप में",
+    "टीवी पर|तुरंत टाइप करें",
+    "सभी टीवी|एक ऐप में"
+   ]
+  },
+  {
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "ui": "en",
+   "font": "devanagari",
+   "titles": [
+    "तुमचा टीव्ही रिमोट|iPhone वर",
+    "स्वाइप करून|चालवा",
+    "अ‍ॅप्स|एका टॅपमध्ये",
+    "टीव्हीवर|लगेच टाइप करा",
+    "सर्व टीव्ही|एका अ‍ॅपमध्ये"
+   ]
+  },
+  {
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "ui": "ar",
+   "font": "arabic",
+   "titles": [
+    "ريموت التلفاز|على iPhone",
+    "اسحب|للتنقل",
+    "تطبيقاتك|بلمسة واحدة",
+    "اكتب على التلفاز|فورًا",
+    "كل أجهزة التلفاز|في تطبيق واحد"
+   ]
+  },
+  {
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "ui": "en",
+   "font": "arabic",
+   "titles": [
+    "ٹی وی ریموٹ|iPhone پر",
+    "سوائپ کر کے|چلائیں",
+    "ایپس|ایک ٹیپ میں",
+    "ٹی وی پر|فوراً لکھیں",
+    "سب ٹی وی|ایک ایپ میں"
+   ]
+  },
+  {
+   "codes": [
+    "he"
+   ],
+   "ui": "he",
+   "font": "hebrew",
+   "titles": [
+    "השלט לטלוויזיה|ב-iPhone",
+    "החליקו|לניווט",
+    "האפליקציות|בהקשה אחת",
+    "הקלידו בטלוויזיה|מיד",
+    "כל הטלוויזיות|באפליקציה אחת"
+   ]
+  },
+  {
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "ui": "en",
+   "font": "bengali",
+   "titles": [
+    "টিভি রিমোট|আপনার iPhone-এ",
+    "সোয়াইপ করে|চালান",
+    "অ্যাপ|এক ট্যাপে",
+    "টিভিতে|সাথে সাথে লিখুন",
+    "সব টিভি|একটি অ্যাপে"
+   ]
+  },
+  {
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "ui": "en",
+   "font": "gujarati",
+   "titles": [
+    "ટીવી રિમોટ|તમારા iPhone પર",
+    "સ્વાઇપ કરીને|ચલાવો",
+    "એપ્સ|એક ટેપમાં",
+    "ટીવી પર|તરત લખો",
+    "બધા ટીવી|એક એપમાં"
+   ]
+  },
+  {
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "ui": "en",
+   "font": "kannada",
+   "titles": [
+    "ಟಿವಿ ರಿಮೋಟ್|ನಿಮ್ಮ iPhone ನಲ್ಲಿ",
+    "ಸ್ವೈಪ್ ಮಾಡಿ|ನಿಯಂತ್ರಿಸಿ",
+    "ಆ್ಯಪ್‌ಗಳು|ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ",
+    "ಟಿವಿಯಲ್ಲಿ|ತಕ್ಷಣ ಟೈಪ್ ಮಾಡಿ",
+    "ಎಲ್ಲಾ ಟಿವಿಗಳು|ಒಂದೇ ಆ್ಯಪ್‌ನಲ್ಲಿ"
+   ]
+  },
+  {
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "ui": "en",
+   "font": "malayalam",
+   "titles": [
+    "ടിവി റിമോട്ട്|നിങ്ങളുടെ iPhone-ൽ",
+    "സ്വൈപ്പ് ചെയ്ത്|നിയന്ത്രിക്കൂ",
+    "ആപ്പുകൾ|ഒറ്റ ടാപ്പിൽ",
+    "ടിവിയിൽ|ഉടൻ ടൈപ്പ് ചെയ്യൂ",
+    "എല്ലാ ടിവികളും|ഒരു ആപ്പിൽ"
+   ]
+  },
+  {
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "ui": "en",
+   "font": "oriya",
+   "titles": [
+    "ଟିଭି ରିମୋଟ|ଆପଣଙ୍କ iPhone ରେ",
+    "ସ୍ୱାଇପ କରି|ଚଳାନ୍ତୁ",
+    "ଆପ|ଗୋଟିଏ ଟ୍ୟାପରେ",
+    "ଟିଭିରେ|ତୁରନ୍ତ ଲେଖନ୍ତୁ",
+    "ସବୁ ଟିଭି|ଗୋଟିଏ ଆପରେ"
+   ]
+  },
+  {
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "ui": "en",
+   "font": "gurmukhi",
+   "titles": [
+    "ਟੀਵੀ ਰਿਮੋਟ|ਤੁਹਾਡੇ iPhone 'ਤੇ",
+    "ਸਵਾਈਪ ਕਰਕੇ|ਚਲਾਓ",
+    "ਐਪਾਂ|ਇੱਕ ਟੈਪ ਵਿੱਚ",
+    "ਟੀਵੀ 'ਤੇ|ਤੁਰੰਤ ਲਿਖੋ",
+    "ਸਾਰੇ ਟੀਵੀ|ਇੱਕ ਐਪ ਵਿੱਚ"
+   ]
+  },
+  {
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "ui": "en",
+   "font": "tamil",
+   "titles": [
+    "டிவி ரிமோட்|உங்கள் iPhone-இல்",
+    "ஸ்வைப் செய்து|இயக்குங்கள்",
+    "ஆப்ஸ்|ஒரே தட்டில்",
+    "டிவியில்|உடனே தட்டச்சு",
+    "எல்லா டிவிகளும்|ஒரே ஆப்பில்"
+   ]
+  },
+  {
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "ui": "en",
+   "font": "telugu",
+   "titles": [
+    "టీవీ రిమోట్|మీ iPhone లో",
+    "స్వైప్ చేసి|నడపండి",
+    "యాప్‌లు|ఒక్క ట్యాప్‌తో",
+    "టీవీలో|వెంటనే టైప్ చేయండి",
+    "అన్ని టీవీలు|ఒకే యాప్‌లో"
+   ]
+  }
+ ]
+}
