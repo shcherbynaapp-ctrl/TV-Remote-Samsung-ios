@@ -34,6 +34,12 @@
             "value": "TV Remote"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -41,6 +47,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote"
+          }
+        },
+        "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote"
@@ -87,6 +99,12 @@
             "value": "TV Remote ha bisogno di accedere alla rete locale per trovare la tua TV Samsung e inviarle comandi."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Samsung TVを見つけて操作するために、TV Remoteはローカルネットワークへのアクセスが必要です。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -97,6 +115,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote нужен доступ к локальной сети, чтобы найти телевизор Samsung и отправлять ему команды."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote, Samsung TV’nizi bulmak ve komut göndermek için yerel ağa erişmelidir."
           }
         },
         "uk": {

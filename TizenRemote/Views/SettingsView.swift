@@ -8,6 +8,10 @@ struct SettingsView: View {
     @Environment(\.requestReview) private var requestReview
     @AppStorage("hapticStrength") private var hapticStrength = 1
     @AppStorage("reduceMotion") private var reduceMotion = false
+    @AppStorage("accent") private var accent = Accent.cyan.rawValue
+    @AppStorage("keepAwake") private var keepAwake = true
+    @AppStorage("phoneVolume") private var phoneVolume = true
+    @AppStorage("startTab") private var startTab = RemoteTab.remote.rawValue
 
     var body: some View {
         ZStack {
@@ -29,7 +33,30 @@ struct SettingsView: View {
                         .accessibilityLabel(Text("Close"))
                     }
 
+                    group("Appearance") {
+                        AccentPicker(selection: $accent)
+                        Toggle(isOn: $reduceMotion) {
+                            caption("Reduce motion", "Calmer background and fewer animations, saves battery")
+                        }
+                        .tint(Neon.cyan)
+                    }
+
                     group("Controls") {
+                        Toggle(isOn: $phoneVolume) {
+                            caption("iPhone volume buttons", "The side buttons change the TV volume while the remote is open")
+                        }
+                        .tint(Neon.cyan)
+                        Toggle(isOn: $keepAwake) {
+                            caption("Keep screen on", "The iPhone screen stays on while the remote is open")
+                        }
+                        .tint(Neon.cyan)
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text("Start tab")
+                            Picker(selection: $startTab) {
+                                ForEach(RemoteTab.allCases) { tab in Text(tab.title).tag(tab.rawValue) }
+                            } label: { Text("Start tab") }
+                            .pickerStyle(.segmented)
+                        }
                         Toggle(isOn: $model.hapticsOn) { Text("Haptics") }
                             .tint(Neon.cyan)
                         if model.hapticsOn {
@@ -41,8 +68,6 @@ struct SettingsView: View {
                             .pickerStyle(.segmented)
                             .onChange(of: hapticStrength) { _ in Haptics.tap() }
                         }
-                        Toggle(isOn: $reduceMotion) { Text("Reduce motion") }
-                            .tint(Neon.cyan)
                     }
 
                     group("Touchpad") {
@@ -62,6 +87,12 @@ struct SettingsView: View {
                     }
 
                     group("About") {
+                        linkRow("Replay the tutorial", icon: "sparkles") {
+                            dismiss()
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) {
+                                withAnimation { model.onboarded = false }
+                            }
+                        }
                         linkRow("Rate the app", icon: "star") {
                             ReviewPolicy.finish()
                             requestReview()
@@ -84,6 +115,17 @@ struct SettingsView: View {
                 .foregroundStyle(Neon.ink)
             }
             .scrollIndicators(.hidden)
+        }
+        .id(accent)
+    }
+
+    private func caption(_ title: LocalizedStringKey, _ detail: LocalizedStringKey) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(title)
+            Text(detail)
+                .font(.system(size: 12))
+                .foregroundStyle(Neon.muted)
+                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
@@ -113,5 +155,39 @@ struct SettingsView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
+    }
+}
+
+/// Four neon swatches.
+private struct AccentPicker: View {
+    @Binding var selection: String
+
+    var body: some View {
+        HStack(spacing: 10) {
+            ForEach(Accent.allCases) { accent in
+                let selected = selection == accent.rawValue
+                Button {
+                    Haptics.tick()
+                    withAnimation(.easeInOut(duration: 0.3)) { selection = accent.rawValue }
+                } label: {
+                    VStack(spacing: 6) {
+                        Circle()
+                            .fill(RadialGradient(colors: [accent.color, accent.color.opacity(0.45)],
+                                                 center: .topLeading, startRadius: 0, endRadius: 34))
+                            .frame(width: 38, height: 38)
+                            .overlay(Circle().stroke(Color.white.opacity(selected ? 0.9 : 0), lineWidth: 2))
+                            .shadow(color: accent.color.opacity(selected ? 0.9 : 0.3), radius: selected ? 12 : 4)
+                            .scaleEffect(selected ? 1.08 : 1)
+                        Text(accent.title)
+                            .font(.system(size: 12, weight: .medium))
+                            .foregroundStyle(selected ? Neon.ink : Neon.muted)
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 60)
+                    .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(selected ? .isSelected : [])
+            }
+        }
     }
 }

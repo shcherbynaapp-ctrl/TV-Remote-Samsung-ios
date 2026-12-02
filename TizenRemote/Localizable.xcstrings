@@ -27,6 +27,12 @@
             "value": "%lld stelle"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "星%lld個"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -37,6 +43,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Звёзд: %lld"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld yıldız"
           }
         },
         "uk": {
@@ -73,6 +85,12 @@
             "value": "Un telecomando veloce per Samsung Smart TV con Tizen. Tasti, touchpad, app e digitazione."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tizen搭載Samsung Smart TV用の高速リモコン。ボタン、タッチパッド、アプリ、文字入力。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -83,6 +101,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Быстрый пульт для Samsung Smart TV на Tizen. Кнопки, тачпад, приложения и ввод текста."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tizen’li Samsung Smart TV’ler için hızlı kumanda. Tuşlar, touchpad, uygulamalar ve yazma."
           }
         },
         "uk": {
@@ -119,6 +143,12 @@
             "value": "Una valutazione veloce aiuta un piccolo team a migliorare l’app."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "評価していただくと、小さなチームの改善の励みになります。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -129,6 +159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ваша оценка помогает небольшой команде делать приложение лучше."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kısa bir puan, küçük ekibimizin uygulamayı geliştirmesine yardım eder."
           }
         },
         "uk": {
@@ -165,6 +201,12 @@
             "value": "Sul televisore appare una richiesta di “TV Remote”. Seleziona Consenti con il telecomando della TV. Basta farlo una volta."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビ画面に「TV Remote」からの要求が表示されています。テレビのリモコンで「許可」を選んでください。最初の1回だけです。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -175,6 +217,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "На экране телевизора появился запрос от «TV Remote». Выберите «Разрешить» пультом от телевизора. Это нужно сделать только один раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV ekranında “TV Remote” isteği var. TV’nin kumandasıyla İzin Ver’i seçin. Bunu yalnızca bir kez yapmanız gerekir."
           }
         },
         "uk": {
@@ -211,6 +259,12 @@
             "value": "Info"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "情報"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -221,6 +275,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "О приложении"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hakkında"
           }
         },
         "uk": {
@@ -257,6 +317,12 @@
             "value": "Accesso negato dalla TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで拒否されました"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -267,6 +333,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Телевизор запретил доступ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV erişimi reddetti"
           }
         },
         "uk": {
@@ -303,6 +375,12 @@
             "value": "Consenti sulla TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで許可してください"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -313,6 +391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Разрешите на телевизоре"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de izin verin"
           }
         },
         "uk": {
@@ -349,6 +433,12 @@
             "value": "Consenti una volta sulla TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで一度だけ許可"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -361,10 +451,74 @@
             "value": "Разрешите один раз на ТВ"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de bir kez izin verin"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Дозвольте один раз на ТВ"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darstellung"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apariencia"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apparence"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aspetto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外観"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparência"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оформление"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görünüm"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оформлення"
           }
         }
       }
@@ -395,6 +549,12 @@
             "value": "App"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -407,10 +567,74 @@
             "value": "Приложения"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamalar"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Застосунки"
+          }
+        }
+      }
+    },
+    "Arrows, OK, back, home, volume and channels. Hold volume to change it fast. On the touchpad, swipe to move and tap for OK. The slider sets the speed.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pfeile, OK, Zurück, Home, Lautstärke und Sender. Halte die Lautstärke gedrückt, um sie schnell zu ändern. Auf dem Touchpad wischen zum Bewegen, tippen für OK. Der Regler bestimmt das Tempo."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flechas, OK, atrás, inicio, volumen y canales. Mantén pulsado el volumen para cambiarlo rápido. En el touchpad desliza para moverte y toca para OK. El control ajusta la velocidad."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flèches, OK, retour, accueil, volume et chaînes. Maintenez le volume pour le changer vite. Sur le pavé tactile, glissez pour naviguer et touchez pour OK. Le curseur règle la vitesse."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frecce, OK, indietro, home, volume e canali. Tieni premuto il volume per cambiarlo in fretta. Sul touchpad scorri per muoverti e tocca per OK. Il cursore regola la velocità."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "矢印、決定、戻る、ホーム、音量、チャンネル。音量は長押しで素早く変更できます。タッチパッドではスワイプで移動、タップで決定。スライダーで速さを調整します。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setas, OK, voltar, início, volume e canais. Segure o volume para mudar rápido. No touchpad, deslize para mover e toque para OK. O controle deslizante define a velocidade."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стрелки, OK, назад, домой, громкость и каналы. Удерживайте громкость, чтобы менять её быстро. На тачпаде проводите пальцем для перемещения и касайтесь для OK. Ползунок задаёт скорость."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklar, OK, geri, ana ekran, ses ve kanallar. Hızlı değiştirmek için sesi basılı tutun. Touchpad’de hareket için kaydırın, OK için dokunun. Kaydırıcı hızı ayarlar."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стрілки, OK, назад, додому, гучність і канали. Утримуйте гучність, щоб змінювати її швидко. На тачпаді проводьте пальцем для переміщення й торкайтеся для OK. Повзунок задає швидкість."
           }
         }
       }
@@ -441,6 +665,12 @@
             "value": "Indietro"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "戻る"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -451,6 +681,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Назад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri"
           }
         },
         "uk": {
@@ -487,6 +723,12 @@
             "value": "Blu"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "青"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -499,10 +741,132 @@
             "value": "Синяя"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mavi"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Синя"
+          }
+        }
+      }
+    },
+    "Buttons and touchpad": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasten und Touchpad"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botones y touchpad"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touches et pavé tactile"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasti e touchpad"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボタンとタッチパッド"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botões e touchpad"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопки и тачпад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuşlar ve touchpad"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Кнопки й тачпад"
+          }
+        }
+      }
+    },
+    "Calmer background and fewer animations, saves battery": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruhigerer Hintergrund und weniger Animationen, spart Akku"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fondo más tranquilo y menos animaciones, ahorra batería"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fond plus calme et moins d’animations, économise la batterie"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sfondo più calmo e meno animazioni, risparmia batteria"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "背景を落ち着かせ、アニメーションを減らしてバッテリーを節約"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fundo mais calmo e menos animações, economiza bateria"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спокойный фон и меньше движения, экономит батарею"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daha sakin arka plan ve daha az animasyon, pil tasarrufu"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спокійний фон і менше руху, економить батарею"
           }
         }
       }
@@ -533,6 +897,12 @@
             "value": "Cambia TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビを変更"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -543,6 +913,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сменить телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’yi değiştir"
           }
         },
         "uk": {
@@ -579,6 +955,12 @@
             "value": "Elenco canali"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チャンネル一覧"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -589,6 +971,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Список каналов"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanal listesi"
           }
         },
         "uk": {
@@ -625,6 +1013,12 @@
             "value": "Scegli una TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビを選択"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -635,6 +1029,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Выберите телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV seçin"
           }
         },
         "uk": {
@@ -671,6 +1071,12 @@
             "value": "Scegli un’altra TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "別のテレビを選ぶ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -681,6 +1087,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Выбрать другой телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka TV seç"
           }
         },
         "uk": {
@@ -717,6 +1129,12 @@
             "value": "Chiudi"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -727,6 +1145,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Закрыть"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapat"
           }
         },
         "uk": {
@@ -763,6 +1187,12 @@
             "value": "Connetti"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -773,6 +1203,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Подключить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlan"
           }
         },
         "uk": {
@@ -809,6 +1245,12 @@
             "value": "Collega l’iPhone alla stessa Wi-Fi della TV e cerca di nuovo."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneをテレビと同じWi-Fiに接続して、もう一度検索してください。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -819,6 +1261,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Подключите iPhone к той же сети Wi-Fi, что и телевизор, и повторите поиск."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone’u TV ile aynı Wi-Fi’ye bağlayın ve tekrar arayın."
           }
         },
         "uk": {
@@ -855,6 +1303,12 @@
             "value": "Connesso"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続済み"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -865,6 +1319,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Подключено"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlandı"
           }
         },
         "uk": {
@@ -901,6 +1361,12 @@
             "value": "Connessione…"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続中…"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -911,6 +1377,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Подключение…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlanıyor…"
           }
         },
         "uk": {
@@ -947,6 +1419,12 @@
             "value": "Continua"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "続ける"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -957,6 +1435,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Продолжить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devam"
           }
         },
         "uk": {
@@ -993,6 +1477,12 @@
             "value": "Controlli"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1005,10 +1495,74 @@
             "value": "Управление"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontroller"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Керування"
+          }
+        }
+      }
+    },
+    "Cyan": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cyan"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cian"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cyan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciano"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "シアン"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ciano"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Циан"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camgöbeği"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блакитний"
           }
         }
       }
@@ -1039,6 +1593,12 @@
             "value": "Giù"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1049,6 +1609,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вниз"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aşağı"
           }
         },
         "uk": {
@@ -1085,6 +1651,12 @@
             "value": "Ti piace TV Remote?"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remoteは気に入りましたか？"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1095,6 +1667,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Нравится TV Remote?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote’u beğendiniz mi?"
           }
         },
         "uk": {
@@ -1131,6 +1709,12 @@
             "value": "Inserisci l’IP della TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビのIPアドレスを入力"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1141,6 +1725,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ввести IP-адрес телевизора"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’nin IP adresini girin"
           }
         },
         "uk": {
@@ -1177,6 +1767,12 @@
             "value": "Esci"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1187,6 +1783,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Выход"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çıkış"
           }
         },
         "uk": {
@@ -1223,6 +1825,12 @@
             "value": "Avanti veloce"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "早送り"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1233,6 +1841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вперёд"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İleri sar"
           }
         },
         "uk": {
@@ -1269,6 +1883,12 @@
             "value": "Trova la mia TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビを探す"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1279,6 +1899,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Найти телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’mi bul"
           }
         },
         "uk": {
@@ -1315,6 +1941,12 @@
             "value": "Dimentica questa TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このテレビを削除"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1325,6 +1957,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Забыть этот телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu TV’yi unut"
           }
         },
         "uk": {
@@ -1361,6 +1999,12 @@
             "value": "Trovate nella tua rete"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネットワーク上で見つかったテレビ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1373,10 +2017,74 @@
             "value": "Найдено в вашей сети"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ağınızda bulunanlar"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Знайдено у вашій мережі"
+          }
+        }
+      }
+    },
+    "Gold": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oro"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ゴールド"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouro"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Золото"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altın"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Золото"
           }
         }
       }
@@ -1407,6 +2115,12 @@
             "value": "Verde"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "緑"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1417,6 +2131,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Зелёная"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeşil"
           }
         },
         "uk": {
@@ -1453,6 +2173,12 @@
             "value": "Guida"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "番組表"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1463,6 +2189,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Гид"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rehber"
           }
         },
         "uk": {
@@ -1499,6 +2231,12 @@
             "value": "Vibrazione"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触覚フィードバック"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1509,6 +2247,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вибрация"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titreşim"
           }
         },
         "uk": {
@@ -1545,6 +2289,12 @@
             "value": "Aiuto e supporto"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプとサポート"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1555,6 +2305,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Помощь и поддержка"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yardım ve destek"
           }
         },
         "uk": {
@@ -1591,6 +2347,12 @@
             "value": "Home"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホーム"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1601,6 +2363,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Домой"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ana ekran"
           }
         },
         "uk": {
@@ -1637,6 +2405,12 @@
             "value": "Indirizzo IP"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IPアドレス"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1647,6 +2421,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "IP-адрес"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP adresi"
           }
         },
         "uk": {
@@ -1683,6 +2463,12 @@
             "value": "Info"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "情報"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1695,10 +2481,74 @@
             "value": "Инфо"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilgi"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Інфо"
+          }
+        }
+      }
+    },
+    "Keep screen on": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bildschirm anlassen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantener la pantalla encendida"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garder l’écran allumé"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantieni lo schermo acceso"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面をオンのままにする"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manter a tela ligada"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не гасить экран"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ekranı açık tut"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вимикати екран"
           }
         }
       }
@@ -1729,6 +2579,12 @@
             "value": "Tieni iPhone e TV sulla stessa Wi-Fi. L’app trova la TV da sola. Consenti l’accesso alla rete locale quando iOS lo chiede."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneとテレビを同じWi-Fiに接続してください。アプリが自動でテレビを見つけます。iOSに聞かれたらローカルネットワークへのアクセスを許可してください。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1739,6 +2595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iPhone и телевизор должны быть в одной сети Wi-Fi. Приложение само найдёт телевизор. Разрешите доступ к локальной сети, когда iOS спросит."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ve TV aynı Wi-Fi’de olsun. Uygulama TV’yi kendisi bulur. iOS sorduğunda yerel ağ erişimine izin verin."
           }
         },
         "uk": {
@@ -1775,6 +2637,12 @@
             "value": "Sinistra"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1785,6 +2653,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Влево"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sol"
           }
         },
         "uk": {
@@ -1821,6 +2695,12 @@
             "value": "Media"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1831,6 +2711,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Средняя"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orta"
           }
         },
         "uk": {
@@ -1867,6 +2753,12 @@
             "value": "Menu"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1879,10 +2771,74 @@
             "value": "Меню"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menü"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Меню"
+          }
+        }
+      }
+    },
+    "Mint": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mint"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menthe"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menta"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ミント"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menta"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мята"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nane"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "М’ята"
           }
         }
       }
@@ -1913,6 +2869,12 @@
             "value": "Altro"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1923,6 +2885,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ещё"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diğer"
           }
         },
         "uk": {
@@ -1959,6 +2927,12 @@
             "value": "Muto"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消音"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -1969,6 +2943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Без звука"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessiz"
           }
         },
         "uk": {
@@ -2005,6 +2985,12 @@
             "value": "Nessuna nuova TV trovata."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいテレビは見つかりませんでした。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2015,6 +3001,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Новых телевизоров не найдено."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeni TV bulunamadı."
           }
         },
         "uk": {
@@ -2051,6 +3043,12 @@
             "value": "Non connesso"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未接続"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2061,6 +3059,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не подключено"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlı değil"
           }
         },
         "uk": {
@@ -2097,6 +3101,12 @@
             "value": "Non ora"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今はしない"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2107,6 +3117,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Не сейчас"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdi değil"
           }
         },
         "uk": {
@@ -2143,6 +3159,12 @@
             "value": "Numeri"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数字"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2153,6 +3175,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Цифры"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rakamlar"
           }
         },
         "uk": {
@@ -2189,6 +3217,12 @@
             "value": "OK"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2196,6 +3230,12 @@
           }
         },
         "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "tr": {
           "stringUnit": {
             "state": "translated",
             "value": "OK"
@@ -2235,6 +3275,12 @@
             "value": "Sulla TV apri Impostazioni › Generali › Gestione dispositivi esterni › Gestione connessione dispositivi › Elenco dispositivi, consenti “TV Remote” e riprova."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで 設定 › 一般 › 外部機器マネージャー › 機器接続マネージャー › 機器リスト を開き、「TV Remote」を許可してからもう一度お試しください。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2245,6 +3291,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "На телевизоре откройте Настройки › Общие › Диспетчер внешних устройств › Диспетчер подключения устройств › Список устройств, разрешите «TV Remote» и попробуйте снова."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de Ayarlar › Genel › Harici Cihaz Yöneticisi › Cihaz Bağlantı Yöneticisi › Cihaz Listesi’ni açın, “TV Remote”a izin verin ve tekrar deneyin."
           }
         },
         "uk": {
@@ -2281,6 +3333,12 @@
             "value": "Sulla TV: Impostazioni › Generali › Rete › Stato rete › Impostazioni IP."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで：設定 › 一般 › ネットワーク › ネットワーク状態 › IP設定。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2291,6 +3349,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "На телевизоре: Настройки › Общие › Сеть › Состояние сети › Настройки IP."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de: Ayarlar › Genel › Ağ › Ağ Durumu › IP Ayarları."
           }
         },
         "uk": {
@@ -2327,6 +3391,12 @@
             "value": "Sulla tua TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビのアプリ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2337,6 +3407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "На вашем телевизоре"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’nizde"
           }
         },
         "uk": {
@@ -2373,6 +3449,12 @@
             "value": "Apri prima un campo di ricerca sulla TV, poi scrivi qui."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先にテレビで検索欄を開いてから、ここに入力してください。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2385,10 +3467,74 @@
             "value": "Сначала откройте поле поиска на телевизоре, потом печатайте здесь."
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önce TV’de bir arama alanı açın, sonra buraya yazın."
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Спершу відкрийте поле пошуку на телевізорі, потім друкуйте тут."
+          }
+        }
+      }
+    },
+    "Open search on the TV, type on your iPhone and send. TV apps open with one tap. The gear opens Settings: neon colour, haptics, iPhone volume buttons and this tutorial.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die Suche am TV, tippe auf dem iPhone und sende. TV-Apps starten mit einem Tipp. Das Zahnrad öffnet die Einstellungen: Neonfarbe, Haptik, Lautstärketasten und diese Einführung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la búsqueda en el TV, escribe en el iPhone y envía. Las apps del TV se abren con un toque. El engranaje abre Ajustes: color neón, vibración, botones de volumen y este tutorial."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez la recherche sur la TV, tapez sur l’iPhone et envoyez. Les apps de la TV s’ouvrent d’un toucher. La roue dentée ouvre les réglages : couleur néon, vibrations, boutons de volume et ce tutoriel."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la ricerca sulla TV, scrivi sull’iPhone e invia. Le app della TV si aprono con un tocco. L’ingranaggio apre le impostazioni: colore neon, vibrazione, tasti volume e questo tutorial."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで検索を開き、iPhoneで入力して送信。テレビのアプリはワンタップで起動。歯車から設定を開けます：ネオンの色、触覚、音量ボタン、このチュートリアル。"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra a busca na TV, digite no iPhone e envie. Os apps da TV abrem com um toque. A engrenagem abre os ajustes: cor neon, vibração, botões de volume e este tutorial."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откройте поиск на ТВ, напишите текст на iPhone и отправьте. Приложения ТВ запускаются одним касанием. Шестерёнка открывает настройки: цвет неона, вибрация, громкость кнопками iPhone и это обучение."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de aramayı açın, iPhone’da yazıp gönderin. TV uygulamaları tek dokunuşla açılır. Dişli simgesi ayarları açar: neon rengi, titreşim, ses tuşları ve bu eğitim."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте пошук на ТВ, напишіть текст на iPhone і надішліть. Застосунки ТВ запускаються одним дотиком. Шестірня відкриває налаштування: колір неону, вібрація, гучність кнопками iPhone і це навчання."
           }
         }
       }
@@ -2419,6 +3565,12 @@
             "value": "Pausa"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時停止"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2429,6 +3581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Пауза"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duraklat"
           }
         },
         "uk": {
@@ -2465,6 +3623,12 @@
             "value": "Scegli una TV da collegare"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続するテレビを選んでください"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2475,6 +3639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Выберите телевизор для подключения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlanmak için bir TV seçin"
           }
         },
         "uk": {
@@ -2511,6 +3681,12 @@
             "value": "Riproduci"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再生"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2521,6 +3697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Воспроизведение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oynat"
           }
         },
         "uk": {
@@ -2557,6 +3739,12 @@
             "value": "Riproduzione"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再生"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2567,6 +3755,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Воспроизведение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oynatma"
           }
         },
         "uk": {
@@ -2603,6 +3797,12 @@
             "value": "App popolari"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人気のアプリ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2613,6 +3813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Популярные приложения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Popüler uygulamalar"
           }
         },
         "uk": {
@@ -2649,6 +3855,12 @@
             "value": "Accensione"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "電源"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2659,6 +3871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Питание"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güç"
           }
         },
         "uk": {
@@ -2695,6 +3913,12 @@
             "value": "Canale precedente"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前のチャンネル"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2705,6 +3929,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Предыдущий канал"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Önceki kanal"
           }
         },
         "uk": {
@@ -2741,6 +3971,12 @@
             "value": "Privacy"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プライバシーポリシー"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2751,6 +3987,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Политика конфиденциальности"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gizlilik politikası"
           }
         },
         "uk": {
@@ -2787,6 +4029,12 @@
             "value": "Valuta l’app"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを評価"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2797,6 +4045,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Оценить приложение"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamayı puanla"
           }
         },
         "uk": {
@@ -2833,6 +4087,12 @@
             "value": "Riconnetti"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再接続"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2843,6 +4103,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Переподключить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden bağlan"
           }
         },
         "uk": {
@@ -2879,6 +4145,12 @@
             "value": "Rosso"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "赤"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2889,6 +4161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Красная"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kırmızı"
           }
         },
         "uk": {
@@ -2925,6 +4203,12 @@
             "value": "Riduci movimento"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動きを減らす"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2935,6 +4219,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Меньше анимации"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hareketi azalt"
           }
         },
         "uk": {
@@ -2971,6 +4261,12 @@
             "value": "Aggiorna"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -2981,6 +4277,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Обновить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenile"
           }
         },
         "uk": {
@@ -3017,6 +4319,12 @@
             "value": "Telecomando"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモコン"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3029,10 +4337,74 @@
             "value": "Пульт"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumanda"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Пульт"
+          }
+        }
+      }
+    },
+    "Replay the tutorial": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einführung wiederholen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repetir el tutorial"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoir le tutoriel"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rivedi il tutorial"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "チュートリアルをもう一度見る"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rever o tutorial"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пройти обучение заново"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eğitimi tekrar izle"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пройти навчання знову"
           }
         }
       }
@@ -3063,6 +4435,12 @@
             "value": "Riavvolgi"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巻き戻し"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3073,6 +4451,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Назад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geri sar"
           }
         },
         "uk": {
@@ -3109,6 +4493,12 @@
             "value": "Destra"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3119,6 +4509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Вправо"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sağ"
           }
         },
         "uk": {
@@ -3155,6 +4551,12 @@
             "value": "Stessa Wi-Fi, niente configurazione"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同じWi-Fiで設定不要"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3165,6 +4567,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Одна сеть Wi-Fi, без настроек"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aynı Wi-Fi, kurulum yok"
           }
         },
         "uk": {
@@ -3201,6 +4609,12 @@
             "value": "TV salvate"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存したテレビ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3211,6 +4625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сохранённые телевизоры"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kayıtlı TV’ler"
           }
         },
         "uk": {
@@ -3247,6 +4667,12 @@
             "value": "Cerca di nuovo"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再検索"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3257,6 +4683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Искать снова"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekrar ara"
           }
         },
         "uk": {
@@ -3293,6 +4725,12 @@
             "value": "Cerca o testo…"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索または文字…"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3303,6 +4741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Поиск или текст…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arama veya metin…"
           }
         },
         "uk": {
@@ -3339,6 +4783,12 @@
             "value": "Ricerca…"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索中…"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3349,6 +4799,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Поиск…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aranıyor…"
           }
         },
         "uk": {
@@ -3385,6 +4841,12 @@
             "value": "Invia"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "送信"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3395,6 +4857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Отправить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gönder"
           }
         },
         "uk": {
@@ -3431,6 +4899,12 @@
             "value": "Sensibilità"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "感度"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3441,6 +4915,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Чувствительность"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hassasiyet"
           }
         },
         "uk": {
@@ -3477,6 +4957,12 @@
             "value": "Impostazioni"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3487,6 +4973,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Настройки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar"
           }
         },
         "uk": {
@@ -3523,6 +5015,12 @@
             "value": "Salta"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スキップ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3533,6 +5031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Пропустить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atla"
           }
         },
         "uk": {
@@ -3569,6 +5073,12 @@
             "value": "Leggera"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "弱"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3579,6 +5089,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Мягкая"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yumuşak"
           }
         },
         "uk": {
@@ -3615,6 +5131,12 @@
             "value": "Sorgente"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力切替"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3627,10 +5149,74 @@
             "value": "Источник"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaynak"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Джерело"
+          }
+        }
+      }
+    },
+    "Start tab": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start-Tab"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pestaña inicial"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onglet de démarrage"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scheda iniziale"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動時のタブ"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aba inicial"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вкладка при запуске"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlangıç sekmesi"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вкладка під час запуску"
           }
         }
       }
@@ -3661,6 +5247,12 @@
             "value": "Stop"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3671,6 +5263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Стоп"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durdur"
           }
         },
         "uk": {
@@ -3707,6 +5305,12 @@
             "value": "Intensità"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "強さ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3717,6 +5321,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сила"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güç"
           }
         },
         "uk": {
@@ -3753,6 +5363,12 @@
             "value": "Forte"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "強"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3763,6 +5379,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Сильная"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güçlü"
           }
         },
         "uk": {
@@ -3799,6 +5421,12 @@
             "value": "Sottotitoli"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字幕"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3809,6 +5437,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Субтитры"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altyazı"
           }
         },
         "uk": {
@@ -3845,6 +5479,12 @@
             "value": "Scorri per muoverti, tocca per OK"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スワイプで移動、タップで決定"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3855,6 +5495,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Проведите для перемещения, коснитесь для OK"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hareket için kaydırın, OK için dokunun"
           }
         },
         "uk": {
@@ -3891,6 +5537,12 @@
             "value": "TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3901,6 +5553,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV"
           }
         },
         "uk": {
@@ -3937,6 +5595,12 @@
             "value": "TV Remote è un’app indipendente e non è affiliata a Samsung Electronics. Samsung e Tizen sono marchi dei rispettivi proprietari."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remoteは独立したアプリであり、Samsung Electronicsとは提携していません。SamsungおよびTizenは各所有者の商標です。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3947,6 +5611,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote — независимое приложение, не связанное с Samsung Electronics. Samsung и Tizen — товарные знаки их владельцев."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote bağımsız bir uygulamadır ve Samsung Electronics ile bağlantılı değildir. Samsung ve Tizen, sahiplerinin ticari markalarıdır."
           }
         },
         "uk": {
@@ -3983,6 +5653,12 @@
             "value": "Tocca per scegliere una TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タップしてテレビを選択"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -3993,6 +5669,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Нажмите, чтобы выбрать телевизор"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV seçmek için dokunun"
           }
         },
         "uk": {
@@ -4029,6 +5711,12 @@
             "value": "Testo da inviare"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "送信する文字"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4039,6 +5727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Текст для отправки"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gönderilecek metin"
           }
         },
         "uk": {
@@ -4075,6 +5769,12 @@
             "value": "La TV ha bloccato questo telefono"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビがこのiPhoneをブロックしました"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4085,6 +5785,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Телевизор заблокировал этот телефон"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV bu telefonu engelledi"
           }
         },
         "uk": {
@@ -4121,6 +5827,12 @@
             "value": "La tastiera della TV è aperta. Il testo va direttamente lì."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビのキーボードが開いています。文字はそのまま入力されます。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4131,6 +5843,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Клавиатура на телевизоре открыта. Текст сразу попадёт туда."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV klavyesi açık. Metin doğrudan oraya gider."
           }
         },
         "uk": {
@@ -4167,6 +5885,12 @@
             "value": "La prima volta la TV chiede se consentire “TV Remote”. Seleziona Consenti con il telecomando della TV ed è fatta."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "初回はテレビが「TV Remote」を許可するか確認します。テレビのリモコンで「許可」を選べば完了です。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4179,10 +5903,132 @@
             "value": "В первый раз телевизор спросит, разрешить ли «TV Remote». Выберите «Разрешить» пультом от телевизора, и всё готово."
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk seferde TV, “TV Remote”a izin verilip verilmeyeceğini sorar. TV’nin kumandasıyla İzin Ver’i seçin, hepsi bu."
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Першого разу телевізор запитає, чи дозволити «TV Remote». Виберіть «Дозволити» пультом від телевізора, і все готово."
+          }
+        }
+      }
+    },
+    "The iPhone screen stays on while the remote is open": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der iPhone-Bildschirm bleibt an, solange die Fernbedienung offen ist"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La pantalla del iPhone no se apaga con el mando abierto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’écran de l’iPhone reste allumé tant que la télécommande est ouverte"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lo schermo dell’iPhone resta acceso mentre il telecomando è aperto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモコン画面を開いている間、iPhoneの画面を消灯しません"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A tela do iPhone fica ligada com o controle aberto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пока пульт открыт, экран iPhone не выключается"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumanda açıkken iPhone ekranı kapanmaz"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поки пульт відкритий, екран iPhone не вимикається"
+          }
+        }
+      }
+    },
+    "The side buttons change the TV volume while the remote is open": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Seitentasten ändern die TV-Lautstärke, solange die Fernbedienung offen ist"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los botones laterales cambian el volumen del TV con el mando abierto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les boutons latéraux règlent le volume de la TV tant que la télécommande est ouverte"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tasti laterali cambiano il volume della TV mentre il telecomando è aperto"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リモコン画面を開いている間、側面のボタンでテレビの音量を変更"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os botões laterais mudam o volume da TV com o controle aberto"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Боковые кнопки меняют громкость ТВ, пока пульт открыт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kumanda açıkken yan tuşlar TV’nin sesini değiştirir"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бічні кнопки змінюють гучність ТВ, поки пульт відкритий"
           }
         }
       }
@@ -4213,6 +6059,12 @@
             "value": "Strumenti"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ツール"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4223,6 +6075,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Инструменты"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Araçlar"
           }
         },
         "uk": {
@@ -4259,6 +6117,12 @@
             "value": "Touchpad"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タッチパッド"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4269,6 +6133,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Тачпад"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchpad"
           }
         },
         "uk": {
@@ -4305,6 +6175,12 @@
             "value": "Riprova"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再試行"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4315,6 +6191,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Попробовать снова"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tekrar dene"
           }
         },
         "uk": {
@@ -4351,6 +6233,12 @@
             "value": "Scrivi sulla TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビに入力"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4363,10 +6251,74 @@
             "value": "Ввод текста на ТВ"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de yaz"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Введення тексту на ТВ"
+          }
+        }
+      }
+    },
+    "Typing, apps, your style": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippen, Apps, dein Stil"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto, apps, a tu estilo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisie, apps, votre style"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testo, app, il tuo stile"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字入力、アプリ、好みの設定"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Texto, apps, do seu jeito"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст, приложения, ваш стиль"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yazma, uygulamalar, sizin tarzınız"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Текст, застосунки, ваш стиль"
           }
         }
       }
@@ -4397,6 +6349,12 @@
             "value": "Su"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4409,10 +6367,74 @@
             "value": "Вверх"
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yukarı"
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Вгору"
+          }
+        }
+      }
+    },
+    "Violet": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violett"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violeta"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violet"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viola"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バイオレット"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violeta"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фиолетовый"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mor"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фіолетовий"
           }
         }
       }
@@ -4443,6 +6465,12 @@
             "value": "Volume giù"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音量を下げる"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4453,6 +6481,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Тише"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesi azalt"
           }
         },
         "uk": {
@@ -4489,6 +6523,12 @@
             "value": "Volume su"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音量を上げる"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4499,6 +6539,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Громче"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sesi artır"
           }
         },
         "uk": {
@@ -4535,6 +6581,12 @@
             "value": "In attesa di conferma sulla TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビでの許可を待っています"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4545,6 +6597,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ждём подтверждения на ТВ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’de onay bekleniyor"
           }
         },
         "uk": {
@@ -4581,6 +6639,12 @@
             "value": "Funziona con Samsung Smart TV con Tizen (dal 2016). La TV deve essere accesa e sulla stessa Wi-Fi."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tizen搭載のSamsung Smart TV（2016年以降）に対応。テレビの電源が入っていて、同じWi-Fiに接続されている必要があります。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4591,6 +6655,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Работает с Samsung Smart TV на Tizen (2016 года и новее). Телевизор должен быть включён и подключён к той же сети Wi-Fi."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tizen’li Samsung Smart TV’lerle çalışır (2016 ve sonrası). TV açık ve aynı Wi-Fi’ye bağlı olmalıdır."
           }
         },
         "uk": {
@@ -4627,6 +6697,12 @@
             "value": "Giallo"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黄"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4637,6 +6713,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Жёлтая"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sarı"
           }
         },
         "uk": {
@@ -4673,6 +6755,12 @@
             "value": "La tua TV in tasca"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビをポケットに"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4683,6 +6771,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Телевизор у вас в кармане"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’niz cebinizde"
           }
         },
         "uk": {
@@ -4719,6 +6813,12 @@
             "value": "Le tue TV"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビ"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4729,6 +6829,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ваши телевизоры"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV’leriniz"
           }
         },
         "uk": {
@@ -4765,6 +6871,12 @@
             "value": "Dopo la connessione qui compaiono le app della tua TV."
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続すると、テレビのアプリがここに表示されます。"
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
@@ -4777,10 +6889,74 @@
             "value": "После подключения здесь появятся приложения с вашего телевизора."
           }
         },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlandıktan sonra TV’nizin uygulamaları burada görünür."
+          }
+        },
         "uk": {
           "stringUnit": {
             "state": "translated",
             "value": "Після підключення тут з’являться застосунки з вашого телевізора."
+          }
+        }
+      }
+    },
+    "iPhone volume buttons": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone-Lautstärketasten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botones de volumen del iPhone"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boutons de volume de l’iPhone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasti volume dell’iPhone"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhoneの音量ボタン"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botões de volume do iPhone"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Громкость кнопками iPhone"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone ses tuşları"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гучність кнопками iPhone"
           }
         }
       }
