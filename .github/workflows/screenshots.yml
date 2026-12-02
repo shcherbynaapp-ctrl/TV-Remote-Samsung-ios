@@ -5,12 +5,12 @@ name: Screenshots
 #
 # 1. capture (macOS): runs the app in the iOS Simulator in screenshot mode
 #    (Debug only, no TV needed: a demo TV is shown as connected) and takes
-#    5 screens (remote, touchpad, apps, more, devices) in each of the app's
-#    34 languages.
+#    5 screens (remote, touchpad, apps, more, devices) of the English app
+#    (other app languages on request, input ui_langs).
 # 2. compose (Linux): puts each screen into the neon phone template without
 #    stretching and writes the headline in the store language
-#    (appstore/screenshots/headlines.json). Languages the app is not
-#    translated to show the English app with a headline in their own language.
+#    (appstore/screenshots/headlines.json). A store language whose app
+#    language was not captured shows the English app.
 #    Small previews go to the screenshots-preview branch for a quick look.
 # 3. upload: replaces the iPhone 6.9" screenshots of the version being
 #    prepared, language by language. Uses ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
@@ -26,6 +26,10 @@ on:
         description: "Only these App Store languages (codes, comma-separated, e.g. de-DE,ja). Empty = all 50"
         required: false
         default: ""
+      ui_langs:
+        description: "App languages to show inside the phone (space-separated). Default: English app in every store language"
+        required: false
+        default: "en"
   pull_request:
     paths: ["appstore/screenshots/**", ".github/scripts/compose_screenshots.py", ".github/workflows/screenshots.yml"]
 
@@ -62,9 +66,11 @@ jobs:
   capture:
     if: github.event_name == 'workflow_dispatch'
     runs-on: macos-15-intel
-    timeout-minutes: 150
+    timeout-minutes: 90
     env:
-      UI_LANGS: "en ru uk es de fr it pt-BR pt-PT tr ja ko zh-Hans zh-Hant pl nl sv da nb fi cs sk hu ro hr ca el vi id ms th hi ar he"
+      # The app is shown in English for every store language (headlines are still
+      # translated). Put e.g. "en ru uk de" into ui_langs to show more app languages.
+      UI_LANGS: ${{ inputs.ui_langs || 'en' }}
     steps:
       - uses: actions/checkout@v4
 
