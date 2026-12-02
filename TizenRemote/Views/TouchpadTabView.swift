@@ -8,6 +8,7 @@ struct TouchpadTabView: View {
     var body: some View {
         VStack(spacing: 14) {
             Touchpad()
+                .environment(\.layoutDirection, .leftToRight)
 
             GlassCard {
                 HStack(spacing: 12) {

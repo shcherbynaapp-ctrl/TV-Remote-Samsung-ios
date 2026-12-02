@@ -27,7 +27,7 @@ SwiftUI, тёмный неон, iOS 17+, только iPhone.
 | `TizenRemote/AppModel.swift` | Состояние приложения и все команды на ТВ |
 | `TizenRemote/Analytics.swift` | Firebase Analytics и Crashlytics (включаются, только если при сборке есть конфиг) |
 | `TizenRemote/PhoneVolumeButtons.swift` | Боковые кнопки iPhone меняют громкость ТВ |
-| `TizenRemote/Localizable.xcstrings` | Переводы интерфейса: en, ru, uk, es, de, fr, it, pt-BR, tr, ja |
+| `TizenRemote/Localizable.xcstrings` | Переводы интерфейса: 34 языка (en, ru, uk, es, de, fr, it, pt-BR, pt-PT, tr, ja, ko, zh-Hans, zh-Hant, pl, nl, sv, da, nb, fi, cs, sk, hu, ro, hr, el, he, ar, hi, id, ms, th, vi, ca) |
 | `TizenRemote/PrivacyInfo.xcprivacy` | Манифест приватности для Apple |
 | `Config/Info.plist` | Доступ к локальной сети, тёмная тема, шифрование «нет» |
 

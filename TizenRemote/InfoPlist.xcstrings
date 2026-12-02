@@ -4,64 +4,208 @@
     "CFBundleDisplayName": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote"
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote for Samsung Tizen"
           }
         }
       }
@@ -69,10 +213,40 @@
     "NSLocalNetworkUsageDescription": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج TV Remote إلى الوصول إلى الشبكة المحلية للعثور على تلفزيون Samsung وإرسال الأوامر إليه."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote necessita accés a la xarxa local per trobar el teu televisor Samsung i enviar-li ordres."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote potřebuje přístup k místní síti, aby našel vaši televizi Samsung a mohl jí posílat příkazy."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote skal have adgang til dit lokale netværk for at finde dit Samsung-tv og sende kommandoer."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote benötigt Zugriff auf das lokale Netzwerk, um deinen Samsung TV zu finden und zu steuern."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το TV Remote χρειάζεται πρόσβαση στο τοπικό δίκτυο για να βρει την τηλεόραση Samsung και να της στέλνει εντολές."
           }
         },
         "en": {
@@ -87,10 +261,46 @@
             "value": "TV Remote necesita acceso a la red local para encontrar tu TV Samsung y enviarle órdenes."
           }
         },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote tarvitsee lähiverkon käyttöoikeuden löytääkseen Samsung-televisiosi ja lähettääkseen sille komentoja."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote a besoin d’accéder au réseau local pour trouver votre TV Samsung et lui envoyer des commandes."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote צריכה גישה לרשת המקומית כדי למצוא את טלוויזיית ה-Samsung שלכם ולשלוח אליה פקודות."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके Samsung टीवी को ढूँढने और कमांड भेजने के लिए TV Remote को लोकल नेटवर्क की पहुँच चाहिए।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote treba pristup lokalnoj mreži kako bi pronašao vaš Samsung televizor i slao mu naredbe."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A TV Remote-nak hozzá kell férnie a helyi hálózathoz, hogy megtalálja a Samsung tévét, és parancsokat küldjön neki."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote memerlukan akses ke jaringan lokal untuk menemukan TV Samsung Anda dan mengirim perintah."
           }
         },
         "it": {
@@ -105,16 +315,76 @@
             "value": "Samsung TVを見つけて操作するために、TV Remoteはローカルネットワークへのアクセスが必要です。"
           }
         },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote가 삼성 TV를 찾고 명령을 보내려면 로컬 네트워크 접근 권한이 필요합니다."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote memerlukan akses rangkaian setempat untuk mencari TV Samsung anda dan menghantar arahan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote trenger tilgang til det lokale nettverket for å finne Samsung-TV-en din og sende kommandoer."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote heeft toegang tot je lokale netwerk nodig om je Samsung-tv te vinden en te bedienen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote potrzebuje dostępu do sieci lokalnej, aby znaleźć telewizor Samsung i wysyłać do niego polecenia."
+          }
+        },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
             "value": "O TV Remote precisa acessar a rede local para encontrar sua TV Samsung e enviar comandos."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O TV Remote precisa de acesso à rede local para encontrar o seu televisor Samsung e enviar-lhe comandos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote are nevoie de acces la rețeaua locală ca să găsească televizorul Samsung și să-i trimită comenzi."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote нужен доступ к локальной сети, чтобы найти телевизор Samsung и отправлять ему команды."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote potrebuje prístup k lokálnej sieti, aby našiel váš televízor Samsung a mohol mu posielať príkazy."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote behöver åtkomst till ditt lokala nätverk för att hitta din Samsung-tv och skicka kommandon."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote ต้องเข้าถึงเครือข่ายเฉพาะที่เพื่อค้นหาทีวี Samsung และส่งคำสั่ง"
           }
         },
         "tr": {
@@ -127,6 +397,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "TV Remote потрібен доступ до локальної мережі, щоб знайти телевізор Samsung і надсилати йому команди."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote cần truy cập mạng cục bộ để tìm TV Samsung và gửi lệnh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote 需要访问本地网络，以找到你的三星电视并发送指令。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV Remote 需要存取區域網路，才能找到你的三星電視並傳送指令。"
           }
         }
       }
