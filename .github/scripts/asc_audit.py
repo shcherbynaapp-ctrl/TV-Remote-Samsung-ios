@@ -96,6 +96,9 @@ def main():
     age = safe(lambda: api("GET", f"/appInfos/{info['id']}/ageRatingDeclaration").get("data"))
     answered = bool(age) and any(v is not None for k, v in age.get("attributes", {}).items())
     check(answered, "возрастной рейтинг заполнен", "App Information → Age Rating")
+    rights = safe(lambda: api("GET", f"/apps/{app_id}")["data"]["attributes"].get("contentRightsDeclaration"))
+    check(bool(rights), "права на контент (Content Rights)" + (f": {rights}" if rights else ""),
+          "App Information → Content Rights → «Нет, не содержит стороннего контента»")
 
     lines.append("")
     lines.append("### Цена и страны")
