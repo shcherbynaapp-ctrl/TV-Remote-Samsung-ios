@@ -5,7 +5,7 @@ SwiftUI, тёмный неон, iOS 17+, только iPhone.
 
 - App Store: «TV Remote for Samsung Tizen»
 - Bundle ID: `com.sams.tizenremote`, SKU `TIZENREMOTE001`, Team `K2D223J9QH`
-- Имя сборки (CFBundleName): `TizenRemote`, имя под иконкой: «TV Remote»
+- Имя сборки (CFBundleName): `TVRemoteSamsungTizen`, имя под иконкой совпадает с именем в App Store (короткие имена вроде «TV Remote» Apple отклоняет как занятые, ITMS-90129)
 
 ## Как это работает
 
