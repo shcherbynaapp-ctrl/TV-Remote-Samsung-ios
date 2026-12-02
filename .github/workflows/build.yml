@@ -1,0 +1,38 @@
+name: Build
+
+# Check on every push and pull request: the project compiles for the iOS
+# Simulator (no signing, no secrets). A red cross here means the code is broken.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate plists and string catalogs
+        run: |
+          python3 -c "import plistlib; [plistlib.load(open(f,'rb')) for f in ['Config/Info.plist','TizenRemote/PrivacyInfo.xcprivacy']]; print('plists OK')"
+          python3 -c "import json; [json.load(open(f)) for f in ['TizenRemote/Localizable.xcstrings','TizenRemote/InfoPlist.xcstrings']]; print('string catalogs OK')"
+
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select newest Xcode
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v -i beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest"
+          xcodebuild -version
+      - name: Build for iOS Simulator
+        run: |
+          set +e
+          xcodebuild -project TizenRemote.xcodeproj -scheme TizenRemote \
+            -destination 'generic/platform=iOS Simulator' -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO build > build.log 2>&1
+          grep -E "error:|warning: .*TizenRemote/|BUILD (SUCCEEDED|FAILED)" build.log | head -150
+          grep -q "BUILD SUCCEEDED" build.log
