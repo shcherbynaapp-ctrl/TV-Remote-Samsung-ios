@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "B20000000000000000000040"
-               BuildableName = "TizenRemote.app"
+               BuildableName = "TVRemoteSamsungTizen.app"
                BlueprintName = "TizenRemote"
                ReferencedContainer = "container:TizenRemote.xcodeproj">
             </BuildableReference>
@@ -43,7 +43,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "B20000000000000000000040"
-            BuildableName = "TizenRemote.app"
+            BuildableName = "TVRemoteSamsungTizen.app"
             BlueprintName = "TizenRemote"
             ReferencedContainer = "container:TizenRemote.xcodeproj">
          </BuildableReference>
