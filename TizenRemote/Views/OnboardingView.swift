@@ -9,6 +9,7 @@ struct OnboardingView: View {
         let icon: String
         let title: LocalizedStringKey
         let text: LocalizedStringKey
+        var art: PageArt = .icon
     }
 
     private let pages: [Page] = [
@@ -20,7 +21,15 @@ struct OnboardingView: View {
              text: "Keep your iPhone and TV on the same Wi-Fi. The app finds the TV by itself. Allow local network access when iOS asks."),
         Page(icon: "checkmark.shield",
              title: "Allow once on the TV",
-             text: "The first time, your TV asks whether to allow “TV Remote”. Select Allow with the TV’s remote and you’re set.")
+             text: "The first time, your TV asks whether to allow “TV Remote”. Select Allow with the TV’s remote and you’re set."),
+        Page(icon: "hand.draw",
+             title: "Buttons and touchpad",
+             text: "Arrows, OK, back, home, volume and channels. Hold volume to change it fast. On the touchpad, swipe to move and tap for OK. The slider sets the speed.",
+             art: .touchpad),
+        Page(icon: "keyboard",
+             title: "Typing, apps, your style",
+             text: "Open search on the TV, type on your iPhone and send. TV apps open with one tap. The gear opens Settings: neon colour, haptics, iPhone volume buttons and this tutorial.",
+             art: .typing)
     ]
 
     var body: some View {
@@ -40,7 +49,7 @@ struct OnboardingView: View {
             TabView(selection: $page) {
                 ForEach(pages.indices, id: \.self) { index in
                     PageView(icon: pages[index].icon, title: pages[index].title, text: pages[index].text,
-                             active: page == index)
+                             art: pages[index].art, active: page == index)
                         .tag(index)
                 }
             }
@@ -80,10 +89,13 @@ struct OnboardingView: View {
     }
 }
 
+enum PageArt { case icon, touchpad, typing }
+
 private struct PageView: View {
     let icon: String
     let title: LocalizedStringKey
     let text: LocalizedStringKey
+    let art: PageArt
     let active: Bool
     @State private var float = false
 
@@ -102,10 +114,17 @@ private struct PageView: View {
                     .overlay(RoundedRectangle(cornerRadius: 40, style: .continuous).stroke(Neon.gradient, lineWidth: 1.5))
                     .frame(width: 140, height: 140)
                     .shadow(color: Neon.cyan.opacity(0.4), radius: 30)
-                Image(systemName: icon)
-                    .font(.system(size: 60, weight: .light))
-                    .foregroundStyle(Neon.gradient)
-                    .symbolEffect(.pulse, options: .repeating, isActive: active && !Motion.reduced)
+                switch art {
+                case .icon:
+                    Image(systemName: icon)
+                        .font(.system(size: 60, weight: .light))
+                        .foregroundStyle(Neon.gradient)
+                        .symbolEffect(.pulse, options: .repeating, isActive: active && !Motion.reduced)
+                case .touchpad:
+                    MiniTouchpad(active: active)
+                case .typing:
+                    MiniTyping(active: active)
+                }
             }
             .offset(y: float ? -8 : 8)
             .scaleEffect(active ? 1 : 0.85)
@@ -134,6 +153,62 @@ private struct PageView: View {
         .onAppear {
             guard !Motion.reduced else { return }
             withAnimation(.easeInOut(duration: 3).repeatForever(autoreverses: true)) { float = true }
+        }
+    }
+}
+
+/// A finger gliding over a small pad, with arrows lighting up as it moves.
+private struct MiniTouchpad: View {
+    let active: Bool
+    @State private var phase = 0
+
+    private let path: [CGPoint] = [CGPoint(x: -30, y: 0), CGPoint(x: 30, y: 0), CGPoint(x: 30, y: 30), CGPoint(x: 0, y: -25)]
+
+    var body: some View {
+        ZStack {
+            RoundedRectangle(cornerRadius: 18, style: .continuous)
+                .stroke(Neon.line)
+                .frame(width: 110, height: 110)
+            Circle()
+                .fill(RadialGradient(colors: [Neon.cyan.opacity(0.8), Neon.magenta.opacity(0)], center: .center, startRadius: 0, endRadius: 22))
+                .frame(width: 44, height: 44)
+                .offset(x: path[phase].x, y: path[phase].y)
+        }
+        .onReceive(Timer.publish(every: 0.9, on: .main, in: .common).autoconnect()) { _ in
+            guard active, !Motion.reduced else { return }
+            withAnimation(.spring(response: 0.6, dampingFraction: 0.8)) { phase = (phase + 1) % path.count }
+        }
+    }
+}
+
+/// Letters appearing one by one, like typing a search on the TV.
+private struct MiniTyping: View {
+    let active: Bool
+    @State private var count = 0
+    private let word = Array("Search")
+
+    var body: some View {
+        VStack(spacing: 12) {
+            HStack(spacing: 0) {
+                Text(String(word.prefix(count)))
+                Rectangle().fill(Neon.cyan).frame(width: 2, height: 20).opacity(count % 2 == 0 ? 1 : 0.3)
+            }
+            .font(.system(size: 20, weight: .semibold, design: .rounded))
+            .foregroundStyle(Neon.ink)
+            .frame(width: 112, height: 38, alignment: .leading)
+            .padding(.horizontal, 6)
+            .background(RoundedRectangle(cornerRadius: 10).stroke(Neon.cyan.opacity(0.6)))
+            HStack(spacing: 8) {
+                ForEach(0..<3) { i in
+                    RoundedRectangle(cornerRadius: 8, style: .continuous)
+                        .fill(i == 1 ? AnyShapeStyle(Neon.gradient) : AnyShapeStyle(Neon.glass))
+                        .frame(width: 30, height: 30)
+                }
+            }
+        }
+        .onReceive(Timer.publish(every: 0.3, on: .main, in: .common).autoconnect()) { _ in
+            guard active, !Motion.reduced else { count = word.count; return }
+            count = count >= word.count + 4 ? 0 : count + 1
         }
     }
 }

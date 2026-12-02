@@ -98,6 +98,8 @@ struct DPad: View {
             .accessibilityLabel(Text("OK"))
         }
         .frame(width: size, height: size)
+        // Arrows match the TV, not the reading direction (Arabic, Hebrew).
+        .environment(\.layoutDirection, .leftToRight)
     }
 
     private func arrowKey(_ key: SamsungKey, _ icon: String, _ side: CGFloat) -> some View {

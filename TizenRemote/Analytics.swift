@@ -5,8 +5,11 @@ import FirebaseCore
 #if canImport(FirebaseAnalytics)
 import FirebaseAnalytics
 #endif
+#if canImport(FirebaseCrashlytics)
+import FirebaseCrashlytics
+#endif
 
-/// Firebase Analytics, started only when GoogleService-Info.plist is in the app.
+/// Firebase Analytics and Crashlytics (crash reports), started only when GoogleService-Info.plist is in the app.
 /// The TestFlight workflow downloads that file at build time, so it is never
 /// stored in the public repository, and local builds simply run without analytics.
 enum AppAnalytics {
@@ -17,6 +20,9 @@ enum AppAnalytics {
         guard !ScreenshotMode.isOn,
               Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist") != nil else { return }
         FirebaseApp.configure()
+        #if canImport(FirebaseCrashlytics)
+        Crashlytics.crashlytics().setCrashlyticsCollectionEnabled(true)
+        #endif
         isEnabled = true
         #endif
     }

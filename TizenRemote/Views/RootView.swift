@@ -43,12 +43,64 @@ struct RootView: View {
 
 struct MainView: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.scenePhase) private var scenePhase
+    @AppStorage("accent") private var accent = Accent.cyan.rawValue
+    @AppStorage("keepAwake") private var keepAwake = true
+    @AppStorage("phoneVolume") private var phoneVolume = true
     @State private var tab: RemoteTab = {
         if let scene = ScreenshotMode.scene, let tab = RemoteTab(rawValue: scene) { return tab }
-        return .remote
+        return RemoteTab(rawValue: UserDefaults.standard.string(forKey: "startTab") ?? "") ?? .remote
     }()
 
     var body: some View {
+        content
+            .id(accent) // rebuild with the new neon colour
+            .overlay { ConnectionOverlay() }
+            .overlay {
+                if model.showReview {
+                    ReviewPromptView()
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
+                }
+            }
+            .sheet(isPresented: $model.showDevices) {
+                DevicesView()
+                    .environmentObject(model)
+                    .presentationDetents([.large])
+                    .presentationBackground(Neon.base)
+            }
+            .sheet(isPresented: $model.showSettings) {
+                SettingsView()
+                    .environmentObject(model)
+                    .presentationBackground(Neon.base)
+            }
+            .background(PhoneVolumeHost().frame(width: 1, height: 1))
+            .onAppear {
+                if model.current == nil { model.showDevices = true } else { model.reconnectIfNeeded() }
+                UIApplication.shared.isIdleTimerDisabled = keepAwake
+                PhoneVolumeButtons.shared.onUp = { model.press(.volumeUp) }
+                PhoneVolumeButtons.shared.onDown = { model.press(.volumeDown) }
+                updatePhoneVolume()
+            }
+            .onDisappear {
+                UIApplication.shared.isIdleTimerDisabled = false
+                PhoneVolumeButtons.shared.stop()
+            }
+            .onChange(of: keepAwake) { UIApplication.shared.isIdleTimerDisabled = $0 }
+            .onChange(of: phoneVolume) { _ in updatePhoneVolume() }
+            .onChange(of: model.connection) { _ in updatePhoneVolume() }
+            .onChange(of: scenePhase) { _ in updatePhoneVolume() }
+    }
+
+    /// Side buttons drive the TV only while connected and the app is in front.
+    private func updatePhoneVolume() {
+        if phoneVolume && model.isConnected && scenePhase == .active && !ScreenshotMode.isOn {
+            PhoneVolumeButtons.shared.start()
+        } else {
+            PhoneVolumeButtons.shared.stop()
+        }
+    }
+
+    private var content: some View {
         VStack(spacing: 0) {
             HeaderView()
                 .padding(.horizontal, 18)
@@ -68,27 +120,6 @@ struct MainView: View {
             TabBar(tab: $tab)
                 .padding(.horizontal, 18)
                 .padding(.bottom, 4)
-        }
-        .overlay { ConnectionOverlay() }
-        .overlay {
-            if model.showReview {
-                ReviewPromptView()
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
-            }
-        }
-        .sheet(isPresented: $model.showDevices) {
-            DevicesView()
-                .environmentObject(model)
-                .presentationDetents([.large])
-                .presentationBackground(Neon.base)
-        }
-        .sheet(isPresented: $model.showSettings) {
-            SettingsView()
-                .environmentObject(model)
-                .presentationBackground(Neon.base)
-        }
-        .onAppear {
-            if model.current == nil { model.showDevices = true } else { model.reconnectIfNeeded() }
         }
     }
 }

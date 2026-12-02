@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		B20000000000000000000081 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000091 /* FirebaseAnalytics */; };
+		B20000000000000000000082 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000092 /* FirebaseCrashlytics */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,6 +30,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B20000000000000000000081 /* FirebaseAnalytics in Frameworks */,
+				B20000000000000000000082 /* FirebaseCrashlytics in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -70,6 +72,7 @@
 				B20000000000000000000041 /* Sources */,
 				B20000000000000000000020 /* Frameworks */,
 				B20000000000000000000042 /* Resources */,
+				B20000000000000000000043 /* Upload dSYMs to Crashlytics */,
 			);
 			buildRules = (
 			);
@@ -81,6 +84,7 @@
 			name = TizenRemote;
 			packageProductDependencies = (
 				B20000000000000000000091 /* FirebaseAnalytics */,
+				B20000000000000000000092 /* FirebaseCrashlytics */,
 			);
 			productName = TizenRemote;
 			productReference = B20000000000000000000001 /* TVRemoteSamsungTizen.app */;
@@ -114,6 +118,32 @@
 				fr,
 				it,
 				"pt-BR",
+				tr,
+				ja,
+				pl,
+				nl,
+				ko,
+				"zh-Hans",
+				"zh-Hant",
+				id,
+				th,
+				vi,
+				sv,
+				da,
+				nb,
+				fi,
+				cs,
+				hu,
+				ro,
+				el,
+				he,
+				ar,
+				hi,
+				ms,
+				sk,
+				hr,
+				ca,
+				"pt-PT",
 			);
 			mainGroup = B20000000000000000000030;
 			minimizedProjectReferenceProxies = 1;
@@ -139,6 +169,33 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B20000000000000000000043 /* Upload dSYMs to Crashlytics */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+			);
+			name = "Upload dSYMs to Crashlytics";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Only release builds that have the Firebase config (TestFlight) upload symbols.\nif [ \"${CONFIGURATION}\" = \"Release\" ] && [ -f \"${SRCROOT}/TizenRemote/GoogleService-Info.plist\" ]; then\n  \"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\" || echo \"warning: Crashlytics dSYM upload failed\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		B20000000000000000000041 /* Sources */ = {
@@ -313,6 +370,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = B20000000000000000000090 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAnalytics;
+		};
+		B20000000000000000000092 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B20000000000000000000090 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

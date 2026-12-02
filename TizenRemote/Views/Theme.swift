@@ -1,9 +1,38 @@
 import SwiftUI
 
+/// Neon colour chosen in Settings. The main screen is rebuilt when it changes.
+enum Accent: String, CaseIterable, Identifiable {
+    case cyan, mint, violet, gold
+    var id: String { rawValue }
+
+    static var current: Accent {
+        Accent(rawValue: UserDefaults.standard.string(forKey: "accent") ?? "") ?? .cyan
+    }
+
+    var color: Color {
+        switch self {
+        case .cyan: return Color(red: 0.0, green: 0.9, blue: 1.0)        // #00E5FF
+        case .mint: return Color(red: 0.2, green: 1.0, blue: 0.62)
+        case .violet: return Color(red: 0.6, green: 0.45, blue: 1.0)
+        case .gold: return Color(red: 1.0, green: 0.8, blue: 0.3)
+        }
+    }
+
+    var title: LocalizedStringKey {
+        switch self {
+        case .cyan: return "Cyan"
+        case .mint: return "Mint"
+        case .violet: return "Violet"
+        case .gold: return "Gold"
+        }
+    }
+}
+
 /// Dark neon palette. The same colours are used for the App Store screenshots.
 enum Neon {
     static let base = Color(red: 0.02, green: 0.024, blue: 0.04)          // #05060A
-    static let cyan = Color(red: 0.0, green: 0.9, blue: 1.0)             // #00E5FF
+    /// Main accent; cyan by default, can be changed in Settings.
+    static var cyan: Color { Accent.current.color }
     static let magenta = Color(red: 1.0, green: 0.17, blue: 0.84)        // #FF2BD6
     static let violet = Color(red: 0.5, green: 0.34, blue: 1.0)
     static let ink = Color(red: 0.94, green: 0.96, blue: 1.0)
@@ -14,7 +43,9 @@ enum Neon {
     static let danger = Color(red: 1.0, green: 0.3, blue: 0.4)
     static let ok = Color(red: 0.25, green: 1.0, blue: 0.6)
 
-    static let gradient = LinearGradient(colors: [cyan, magenta], startPoint: .topLeading, endPoint: .bottomTrailing)
+    static var gradient: LinearGradient {
+        LinearGradient(colors: [cyan, magenta], startPoint: .topLeading, endPoint: .bottomTrailing)
+    }
 }
 
 /// Reduced motion: the switch in Settings or the system accessibility setting.

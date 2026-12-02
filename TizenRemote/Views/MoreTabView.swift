@@ -100,6 +100,7 @@ struct MoreTabView: View {
                 HoldKey(key: .fastForward, height: 48) { Image(systemName: "forward.fill") }
                     .accessibilityLabel(Text("Fast forward"))
             }
+            .environment(\.layoutDirection, .leftToRight)
         }
     }
 
