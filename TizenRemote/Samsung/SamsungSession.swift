@@ -27,6 +27,8 @@ final class SamsungSession: NSObject, URLSessionWebSocketDelegate {
     var onApps: (([TVApp]) -> Void)?
     /// True while the TV has a text field open and accepts typed text.
     var onKeyboard: ((Bool) -> Void)?
+    /// Text that is already in the TV's open text field (sent as base64 by the TV).
+    var onKeyboardText: ((String) -> Void)?
 
     let host: String
     private var token: String?
@@ -165,6 +167,10 @@ final class SamsungSession: NSObject, URLSessionWebSocketDelegate {
             finish(.disconnected("timeout"))
         case "ms.remote.imeStart":
             onKeyboard?(true)
+        case "ms.remote.imeUpdate":
+            if let encoded = data as? String, let raw = Data(base64Encoded: encoded) {
+                onKeyboardText?(String(decoding: raw, as: UTF8.self))
+            }
         case "ms.remote.imeEnd", "ms.remote.imeDone":
             onKeyboard?(false)
         case "ed.installedApp.get":
@@ -200,7 +206,8 @@ final class SamsungSession: NSObject, URLSessionWebSocketDelegate {
         ])
     }
 
-    /// Types text into the TV's open text field.
+    /// Types text into the TV's open text field and confirms it, like pressing
+    /// Done on the TV keyboard (the TV then starts the search).
     func sendText(_ text: String) {
         send([
             "method": "ms.remote.control",

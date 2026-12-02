@@ -1,5 +1,12 @@
 import SwiftUI
 
+/// A short note shown at the top of the screen for a moment.
+struct Toast: Equatable, Identifiable {
+    let id = UUID()
+    let icon: String
+    let text: String
+}
+
 struct SavedTV: Codable, Identifiable, Hashable {
     var id: String { host }
     var name: String
@@ -24,6 +31,20 @@ final class AppModel: ObservableObject {
     @Published var apps: [TVApp] = TVApp.popular
     @Published var appsFromTV = false
     @Published var keyboardOpenOnTV = false
+    /// Text already in the TV's open text field, when the TV reports it.
+    @Published var textOnTV = ""
+    /// The phone keyboard sheet; it opens by itself when a text field opens on the TV.
+    @Published var showKeyboard = false
+    /// Short message at the top of the screen ("Opening YouTube", "Muted").
+    @Published var toast: Toast?
+    /// Goes up by one on the first successful connection to a TV: a little neon burst.
+    @Published var celebrate = 0
+    /// The "can't reach the TV" card; it can be closed without changing the state.
+    @Published var showFailure = false
+    /// Texts sent before, newest first, for one-tap reuse.
+    @Published var recentTexts: [String] { didSet { defaults.set(recentTexts, forKey: "recentTexts") } }
+    /// Apps pinned to the top of the Apps tab (by app ID).
+    @Published var pinnedApps: [String] { didSet { defaults.set(pinnedApps, forKey: "pinnedApps") } }
 
     @Published var showDevices = false
     @Published var showSettings = false
@@ -43,6 +64,8 @@ final class AppModel: ObservableObject {
         onboarded = defaults.bool(forKey: "onboarded")
         sensitivity = defaults.object(forKey: "sensitivity") as? Double ?? 0.5
         hapticsOn = defaults.object(forKey: "haptics") as? Bool ?? true
+        recentTexts = defaults.stringArray(forKey: "recentTexts") ?? []
+        pinnedApps = defaults.stringArray(forKey: "pinnedApps") ?? []
         if let data = defaults.data(forKey: "savedTVs"),
            let list = try? JSONDecoder().decode([SavedTV].self, from: data) {
             savedTVs = list
@@ -76,6 +99,14 @@ final class AppModel: ObservableObject {
         persist()
     }
 
+    func rename(_ tv: SavedTV, to name: String) {
+        let clean = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !clean.isEmpty, let index = savedTVs.firstIndex(where: { $0.host == tv.host }) else { return }
+        savedTVs[index].name = clean
+        if current?.host == tv.host { current?.name = clean }
+        persist()
+    }
+
     private func persist() {
         if let data = try? JSONEncoder().encode(savedTVs) { defaults.set(data, forKey: "savedTVs") }
         defaults.set(current?.host, forKey: "currentHost")
@@ -96,11 +127,12 @@ final class AppModel: ObservableObject {
         session.onApps = { [weak self] apps in
             guard let self else { return }
             withAnimation(.spring()) {
-                self.apps = Self.sorted(apps)
+                self.apps = self.sorted(apps)
                 self.appsFromTV = true
             }
         }
-        session.onKeyboard = { [weak self] open in self?.keyboardOpenOnTV = open }
+        session.onKeyboard = { [weak self] open in self?.keyboardChanged(open) }
+        session.onKeyboardText = { [weak self] text in self?.textOnTV = text }
         self.session = session
         session.start()
     }
@@ -127,8 +159,13 @@ final class AppModel: ObservableObject {
             AppAnalytics.log("tv_approval_shown")
         case .connected:
             retries = 0
+            showFailure = false
             withAnimation(.spring()) { connection = .connected }
             Haptics.success()
+            if let host = current?.host, !defaults.bool(forKey: "celebrated.\(host)") {
+                defaults.set(true, forKey: "celebrated.\(host)")
+                celebrate += 1
+            }
             AppAnalytics.log("tv_connected")
             scheduleReviewPrompt()
         case .denied:
@@ -140,15 +177,23 @@ final class AppModel: ObservableObject {
                 retries += 1
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1) { [weak self] in self?.connect() }
             } else {
-                withAnimation(.spring()) { connection = .failed }
+                withAnimation(.spring()) {
+                    connection = .failed
+                    showFailure = true
+                }
+                Haptics.error()
+                AppAnalytics.log("tv_unreachable")
             }
         }
     }
 
-    /// Popular apps first, then the rest alphabetically.
-    private static func sorted(_ apps: [TVApp]) -> [TVApp] {
+    /// Pinned apps first, then popular ones, then the rest alphabetically.
+    func sorted(_ apps: [TVApp]) -> [TVApp] {
         let order = TVApp.popular.map(\.name)
+        let pinned = pinnedApps
         return apps.sorted { a, b in
+            let pa = pinned.contains(a.id), pb = pinned.contains(b.id)
+            if pa != pb { return pa }
             let ia = order.firstIndex(of: a.name) ?? Int.max
             let ib = order.firstIndex(of: b.name) ?? Int.max
             return ia != ib ? ia < ib : a.name.localizedCaseInsensitiveCompare(b.name) == .orderedAscending
@@ -178,16 +223,64 @@ final class AppModel: ObservableObject {
     }
 
     func sendText(_ text: String) {
-        guard !text.isEmpty else { return }
-        if hapticsOn { Haptics.tap() }
-        session?.sendText(text)
+        let clean = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !clean.isEmpty else { return }
+        if hapticsOn { Haptics.success() }
+        session?.sendText(clean)
+        recentTexts.removeAll { $0 == clean }
+        recentTexts.insert(clean, at: 0)
+        if recentTexts.count > 8 { recentTexts.removeLast(recentTexts.count - 8) }
+        show(Toast(icon: "paperplane.fill", text: String(localized: "Sent to TV")))
         AppAnalytics.log("text_sent")
     }
+
+    func clearRecentTexts() { recentTexts = [] }
 
     func open(_ app: TVApp) {
         if hapticsOn { Haptics.tap() }
         session?.launch(app)
+        show(Toast(icon: "play.tv", text: String(format: String(localized: "Opening %@"), app.name)))
         AppAnalytics.log("app_opened", ["app": app.name])
+    }
+
+    func togglePin(_ app: TVApp) {
+        if let index = pinnedApps.firstIndex(of: app.id) {
+            pinnedApps.remove(at: index)
+        } else {
+            pinnedApps.insert(app.id, at: 0)
+        }
+        Haptics.tick()
+        withAnimation(.spring(response: 0.45, dampingFraction: 0.8)) { apps = sorted(apps) }
+    }
+
+    /// The TV opened or closed its on-screen keyboard.
+    private func keyboardChanged(_ open: Bool) {
+        withAnimation(.spring()) { keyboardOpenOnTV = open }
+        if open {
+            textOnTV = ""
+            if defaults.object(forKey: "autoKeyboard") as? Bool ?? true, !showDevices, !showSettings {
+                showKeyboard = true
+                Haptics.tick()
+            }
+        } else if showKeyboard {
+            showKeyboard = false
+        }
+    }
+
+    /// Shake the iPhone to mute or unmute the TV (if turned on in Settings).
+    func shook() {
+        guard isConnected, defaults.bool(forKey: "shakeToMute") else { return }
+        press(.mute)
+        show(Toast(icon: "speaker.slash.fill", text: String(localized: "Mute")))
+    }
+
+    func show(_ toast: Toast) {
+        withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { self.toast = toast }
+        let id = toast.id
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.8) { [weak self] in
+            guard self?.toast?.id == id else { return }
+            withAnimation(.easeOut(duration: 0.3)) { self?.toast = nil }
+        }
     }
 
     func refreshApps() {

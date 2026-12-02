@@ -52,6 +52,8 @@ private struct Touchpad: View {
     @State private var finger: CGPoint?
     @State private var ripples: [Ripple] = []
     @State private var lastStep: SamsungKey?
+    /// Recent finger positions: a fading neon trail behind the finger.
+    @State private var trail: [CGPoint] = []
 
     struct Ripple: Identifiable {
         let id = UUID()
@@ -85,6 +87,8 @@ private struct Touchpad: View {
                         Text("Swipe to move, tap for OK")
                             .font(.system(size: 15, weight: .medium))
                             .foregroundStyle(Neon.muted)
+                            .multilineTextAlignment(.center)
+                            .padding(.horizontal, 20)
                     }
                     .transition(.opacity)
                 }
@@ -97,6 +101,16 @@ private struct Touchpad: View {
                         .opacity(ripple.grown ? 0 : 0.9)
                         .position(ripple.point)
                 }
+
+                Canvas { ctx, _ in
+                    for (i, p) in trail.enumerated() {
+                        let k = CGFloat(i + 1) / CGFloat(max(trail.count, 1))
+                        let r = 4 + 10 * k
+                        ctx.fill(Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2)),
+                                 with: .color((i % 2 == 0 ? Neon.cyan : Neon.magenta).opacity(0.35 * k)))
+                    }
+                }
+                .allowsHitTesting(false)
 
                 if let finger {
                     Circle()
@@ -132,6 +146,10 @@ private struct Touchpad: View {
     private func moved(to point: CGPoint) {
         if origin == nil { origin = point }
         finger = point
+        if !Motion.reduced {
+            trail.append(point)
+            if trail.count > 14 { trail.removeFirst(trail.count - 14) }
+        }
         guard let start = origin else { return }
         let dx = point.x - start.x
         let dy = point.y - start.y
@@ -155,6 +173,7 @@ private struct Touchpad: View {
         withAnimation(.easeOut(duration: 0.25)) {
             finger = nil
             lastStep = nil
+            trail = []
         }
         origin = nil
     }

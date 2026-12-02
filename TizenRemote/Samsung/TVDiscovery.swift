@@ -23,6 +23,17 @@ final class TVDiscovery: ObservableObject {
     @Published private(set) var hasWiFi = true
 
     private var scan: Task<Void, Never>?
+    private var retried = false
+
+    /// One session for the whole scan instead of one per address.
+    nonisolated private static let session: URLSession = {
+        let config = URLSessionConfiguration.ephemeral
+        config.timeoutIntervalForRequest = 1.5
+        config.timeoutIntervalForResource = 2
+        config.httpMaximumConnectionsPerHost = 1
+        config.waitsForConnectivity = false
+        return URLSession(configuration: config)
+    }()
 
     func start() {
         scan?.cancel()
@@ -48,7 +59,16 @@ final class TVDiscovery: ObservableObject {
                     }
                 }
             }
-            self?.isScanning = false
+            guard let self, !Task.isCancelled else { return }
+            // The very first scan runs while iOS still shows the Local Network
+            // question, so every request fails. Scan once more after it.
+            if self.found.isEmpty && !self.retried {
+                self.retried = true
+                try? await Task.sleep(nanoseconds: 1_500_000_000)
+                if !Task.isCancelled { self.start() }
+                return
+            }
+            self.isScanning = false
         }
     }
 
@@ -59,6 +79,7 @@ final class TVDiscovery: ObservableObject {
 
     private func add(_ tv: FoundTV) {
         guard !found.contains(where: { $0.host == tv.host }) else { return }
+        Haptics.tick()
         found.append(tv)
         found.sort { $0.name < $1.name }
     }
@@ -68,11 +89,6 @@ final class TVDiscovery: ObservableObject {
         guard let url = URL(string: "http://\(host):8001/api/v2/") else { return nil }
         var request = URLRequest(url: url)
         request.timeoutInterval = timeout
-        let config = URLSessionConfiguration.ephemeral
-        config.timeoutIntervalForRequest = timeout
-        config.timeoutIntervalForResource = timeout + 0.5
-        let session = URLSession(configuration: config)
-        defer { session.finishTasksAndInvalidate() }
         guard let (data, response) = try? await session.data(for: request),
               (response as? HTTPURLResponse)?.statusCode == 200,
               let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
