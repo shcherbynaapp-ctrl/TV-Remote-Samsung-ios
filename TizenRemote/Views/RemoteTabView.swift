@@ -73,8 +73,12 @@ struct DPad: View {
             Circle()
                 .fill(Neon.panel)
                 .overlay(Circle().fill(Neon.glass))
-                .overlay(Circle().stroke(Neon.gradient.opacity(0.5), lineWidth: 1.2))
-                .shadow(color: Neon.cyan.opacity(0.18), radius: 24)
+                .overlay(SpinningBorder(shape: Circle(), lineWidth: 1.4, period: 8).opacity(0.75))
+                .shadow(color: Neon.cyan.opacity(0.2), radius: 26)
+            // Faint inner ring that gives the pad some depth.
+            Circle()
+                .stroke(Neon.line, lineWidth: 1)
+                .frame(width: size * 0.62, height: size * 0.62)
 
             arrowKey(.up, "chevron.up", arrow).offset(y: -size * 0.34)
             arrowKey(.down, "chevron.down", arrow).offset(y: size * 0.34)
@@ -82,7 +86,7 @@ struct DPad: View {
             arrowKey(.right, "chevron.right", arrow).offset(x: size * 0.34)
 
             Button { model.press(.enter) } label: {
-                Text("OK")
+                Text(verbatim: "OK")
                     .font(.system(size: size * 0.1, weight: .bold, design: .rounded))
                     .foregroundStyle(Neon.ink)
                     .frame(width: size * 0.36, height: size * 0.36)

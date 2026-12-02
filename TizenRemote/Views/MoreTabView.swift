@@ -3,8 +3,6 @@ import SwiftUI
 /// Typing, number pad, media controls and the coloured keys.
 struct MoreTabView: View {
     @EnvironmentObject var model: AppModel
-    @State private var text = ""
-    @FocusState private var typing: Bool
 
     var body: some View {
         ScrollView {
@@ -19,35 +17,37 @@ struct MoreTabView: View {
             .padding(.vertical, 12)
         }
         .scrollIndicators(.hidden)
-        .scrollDismissesKeyboard(.interactively)
     }
 
     private var keyboard: some View {
         VStack(spacing: 8) {
             SectionLabel(text: "Type on TV")
-            HStack(spacing: 10) {
-                TextField(text: $text, prompt: Text("Search or text…").foregroundStyle(Neon.muted)) {
-                    Text("Text to send")
+            Button { model.showKeyboard = true } label: {
+                HStack(spacing: 12) {
+                    Image(systemName: "keyboard")
+                        .font(.system(size: 18, weight: .medium))
+                        .foregroundStyle(Neon.cyan)
+                    Text("Search or text…")
+                        .font(.system(size: 16))
+                        .foregroundStyle(Neon.muted)
+                        .lineLimit(1)
+                    Spacer()
+                    Image(systemName: "paperplane.fill")
+                        .foregroundStyle(Neon.gradient)
                 }
-                .focused($typing)
-                .submitLabel(.send)
-                .onSubmit(send)
-                .foregroundStyle(Neon.ink)
-                .padding(.horizontal, 14)
-                .frame(minHeight: 48)
-                .background(GlassSurface(pressed: typing, cornerRadius: 16))
-
-                Button(action: send) { Image(systemName: "paperplane.fill") }
-                    .buttonStyle(GlassKeyStyle(height: 48))
-                    .frame(width: 56)
-                    .disabled(text.isEmpty)
-                    .accessibilityLabel(Text("Send"))
+                .padding(.horizontal, 16)
+                .frame(minHeight: 50)
+                .background(GlassSurface(pressed: model.keyboardOpenOnTV, glow: Neon.ok, cornerRadius: 16))
+                .contentShape(Rectangle())
             }
+            .buttonStyle(SqueezeStyle())
+            .accessibilityLabel(Text("Type on TV"))
             Text(model.keyboardOpenOnTV ? LocalizedStringKey("The TV keyboard is open. Text goes straight to it.")
                                          : LocalizedStringKey("Open a search field on the TV first, then type here."))
                 .font(.system(size: 12))
                 .foregroundStyle(model.keyboardOpenOnTV ? Neon.ok : Neon.muted)
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .fixedSize(horizontal: false, vertical: true)
                 .animation(.easeInOut, value: model.keyboardOpenOnTV)
         }
     }
@@ -86,7 +86,8 @@ struct MoreTabView: View {
         VStack(spacing: 8) {
             SectionLabel(text: "Playback")
             HStack(spacing: 10) {
-                HoldKey(key: .rewind, height: 48) { Image(systemName: "backward.fill") }
+                Button { model.press(.rewind) } label: { Image(systemName: "backward.fill") }
+                    .buttonStyle(GlassKeyStyle(height: 48))
                     .accessibilityLabel(Text("Rewind"))
                 Button { model.press(.play) } label: { Image(systemName: "play.fill") }
                     .buttonStyle(GlassKeyStyle(height: 48))
@@ -97,7 +98,8 @@ struct MoreTabView: View {
                 Button { model.press(.stop) } label: { Image(systemName: "stop.fill") }
                     .buttonStyle(GlassKeyStyle(height: 48))
                     .accessibilityLabel(Text("Stop"))
-                HoldKey(key: .fastForward, height: 48) { Image(systemName: "forward.fill") }
+                Button { model.press(.fastForward) } label: { Image(systemName: "forward.fill") }
+                    .buttonStyle(GlassKeyStyle(height: 48))
                     .accessibilityLabel(Text("Fast forward"))
             }
             .environment(\.layoutDirection, .leftToRight)
@@ -138,10 +140,5 @@ struct MoreTabView: View {
             }
         }
         .buttonStyle(GlassKeyStyle(height: 60))
-    }
-
-    private func send() {
-        model.sendText(text)
-        text = ""
     }
 }

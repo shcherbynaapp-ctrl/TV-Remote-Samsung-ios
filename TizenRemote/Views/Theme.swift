@@ -48,41 +48,71 @@ enum Neon {
     }
 }
 
-/// Reduced motion: the switch in Settings or the system accessibility setting.
+/// Reduced motion: the "Reduce motion" switch in Settings (off by default).
+/// The system setting is not used here, so the app keeps its animations unless
+/// the person turns them down in the app itself.
 enum Motion {
-    static var reduced: Bool {
-        UserDefaults.standard.bool(forKey: "reduceMotion") || UIAccessibility.isReduceMotionEnabled
-    }
+    static var reduced: Bool { UserDefaults.standard.bool(forKey: "reduceMotion") }
 }
 
-/// Night background with two slowly drifting neon glows.
+/// Seconds since the app started, for animations drawn from a TimelineView.
+/// Looping animations are computed from the clock instead of `repeatForever`,
+/// which SwiftUI sometimes drops inside sheets and page views.
+enum Clock {
+    static let start = Date()
+    static func t(_ date: Date) -> Double { date.timeIntervalSince(start) }
+}
+
+/// Night background with three slowly drifting neon glows and faint stars.
 /// Radial gradients instead of blurred shapes keep it cheap to draw.
 struct NeonBackground: View {
-    @State private var drift = false
-
     var body: some View {
-        Neon.base
-            .overlay {
-                ZStack {
-                    glow(Neon.magenta.opacity(0.28), size: 720)
-                        .offset(x: drift ? -130 : -70, y: drift ? -330 : -270)
-                    glow(Neon.cyan.opacity(0.22), size: 680)
-                        .offset(x: drift ? 150 : 90, y: drift ? 280 : 340)
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: Motion.reduced)) { context in
+            let t = Motion.reduced ? 0 : Clock.t(context.date)
+            Neon.base
+                .overlay {
+                    ZStack {
+                        glow(Neon.magenta.opacity(0.30), size: 720)
+                            .offset(x: -100 + 60 * sin(t / 6), y: -300 + 50 * cos(t / 7))
+                        glow(Neon.cyan.opacity(0.24), size: 680)
+                            .offset(x: 120 + 60 * cos(t / 5.5), y: 310 + 45 * sin(t / 6.5))
+                        glow(Neon.violet.opacity(0.16), size: 520)
+                            .offset(x: 160 * sin(t / 9), y: 40 * cos(t / 8))
+                        Stars(t: t)
+                    }
                 }
-            }
-            .clipped()
-            .ignoresSafeArea()
-            .allowsHitTesting(false)
-            .onAppear {
-                guard !Motion.reduced else { return }
-                withAnimation(.easeInOut(duration: 10).repeatForever(autoreverses: true)) { drift = true }
-            }
+                .clipped()
+        }
+        .ignoresSafeArea()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 
     private func glow(_ color: Color, size: CGFloat) -> some View {
         Circle()
             .fill(RadialGradient(colors: [color, color.opacity(0)], center: .center, startRadius: 0, endRadius: size / 2))
             .frame(width: size, height: size)
+    }
+}
+
+/// A few twinkling dots, placed the same way on every launch.
+private struct Stars: View {
+    let t: Double
+    private static let points: [(x: CGFloat, y: CGFloat, phase: Double, size: CGFloat)] = (0..<26).map { i in
+        let a = Double(i) * 12.9898, b = Double(i) * 78.233
+        let x = CGFloat((sin(a) * 43758.5453).truncatingRemainder(dividingBy: 1)).magnitude
+        let y = CGFloat((sin(b) * 12345.6789).truncatingRemainder(dividingBy: 1)).magnitude
+        return (x, y, Double(i) * 0.7, i % 5 == 0 ? 2.2 : 1.4)
+    }
+
+    var body: some View {
+        Canvas { ctx, size in
+            for p in Self.points {
+                let alpha = 0.15 + 0.35 * (0.5 + 0.5 * sin(t * 1.3 + p.phase))
+                let rect = CGRect(x: p.x * size.width, y: p.y * size.height, width: p.size, height: p.size)
+                ctx.fill(Path(ellipseIn: rect), with: .color(.white.opacity(alpha)))
+            }
+        }
     }
 }
 
@@ -116,6 +146,9 @@ struct GlassKeyStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.system(size: 19, weight: .medium))
+            .lineLimit(1)
+            .minimumScaleFactor(0.5)
+            .padding(.horizontal, 6)
             .foregroundStyle(configuration.isPressed ? glow : Neon.ink)
             .frame(maxWidth: .infinity, minHeight: max(44, height))
             .background(GlassSurface(pressed: configuration.isPressed, glow: glow, cornerRadius: cornerRadius))
@@ -129,9 +162,13 @@ struct NeonButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.system(size: 17, weight: .semibold, design: .rounded))
+            .lineLimit(1)
+            .minimumScaleFactor(0.6)
+            .padding(.horizontal, 16)
             .foregroundStyle(Neon.base)
             .frame(maxWidth: .infinity, minHeight: 54)
             .background(Capsule().fill(Neon.gradient))
+            .overlay(Shine().clipShape(Capsule()).allowsHitTesting(false))
             .shadow(color: Neon.cyan.opacity(configuration.isPressed ? 0.2 : 0.45), radius: 18)
             .scaleEffect(configuration.isPressed ? 0.96 : 1)
             .animation(.spring(response: 0.3, dampingFraction: 0.6), value: configuration.isPressed)
@@ -202,19 +239,59 @@ struct HoldKey<Content: View>: View {
 /// Pulsing status dot.
 struct PulseDot: View {
     var color: Color
-    @State private var pulse = false
 
     var body: some View {
-        Circle()
-            .fill(color)
-            .frame(width: 9, height: 9)
-            .shadow(color: color, radius: 6)
-            .scaleEffect(pulse ? 0.75 : 1)
-            .opacity(pulse ? 0.45 : 1)
-            .onAppear {
-                guard !Motion.reduced else { return }
-                withAnimation(.easeInOut(duration: 1).repeatForever(autoreverses: true)) { pulse = true }
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: Motion.reduced)) { context in
+            let wave = Motion.reduced ? 0 : (Clock.t(context.date).truncatingRemainder(dividingBy: 1.6)) / 1.6
+            ZStack {
+                Circle()
+                    .stroke(color.opacity(0.7 * (1 - wave)), lineWidth: 1.5)
+                    .frame(width: 9, height: 9)
+                    .scaleEffect(1 + wave * 1.6)
+                Circle()
+                    .fill(color)
+                    .frame(width: 9, height: 9)
+                    .shadow(color: color, radius: 6)
             }
+        }
+        .frame(width: 24, height: 24)
+        .animation(.easeInOut(duration: 0.4), value: color)
+    }
+}
+
+/// A soft light band that sweeps across a surface every few seconds.
+struct Shine: View {
+    var period: Double = 3.5
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: Motion.reduced)) { context in
+            let p = Motion.reduced ? -1 : (Clock.t(context.date).truncatingRemainder(dividingBy: period)) / period
+            GeometryReader { geo in
+                LinearGradient(colors: [.white.opacity(0), .white.opacity(0.35), .white.opacity(0)],
+                               startPoint: .leading, endPoint: .trailing)
+                    .frame(width: geo.size.width * 0.35)
+                    .rotationEffect(.degrees(20))
+                    .offset(x: -geo.size.width * 0.5 + p * geo.size.width * 2.2)
+            }
+        }
+    }
+}
+
+/// A neon ring whose gradient slowly turns around the shape.
+struct SpinningBorder<S: InsettableShape>: View {
+    let shape: S
+    var lineWidth: CGFloat = 1.5
+    var period: Double = 6
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1 / 30, paused: Motion.reduced)) { context in
+            let angle = Motion.reduced ? 0 : Clock.t(context.date) / period * 360
+            shape
+                .strokeBorder(
+                    AngularGradient(colors: [Neon.cyan, Neon.magenta, Neon.violet, Neon.cyan],
+                                    center: .center, angle: .degrees(angle)),
+                    lineWidth: lineWidth)
+        }
     }
 }
 
@@ -224,6 +301,8 @@ struct SectionLabel: View {
         Text(text)
             .font(.system(size: 13, weight: .semibold))
             .textCase(.uppercase)
+            .lineLimit(1)
+            .minimumScaleFactor(0.7)
             .foregroundStyle(Neon.muted)
             .frame(maxWidth: .infinity, alignment: .leading)
     }

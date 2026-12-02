@@ -6,6 +6,9 @@ struct DevicesView: View {
     @StateObject private var discovery = TVDiscovery()
     @State private var manualAddress = ""
     @State private var showManual = false
+    @State private var probing = false
+    @State private var renaming: SavedTV?
+    @State private var newName = ""
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -14,7 +17,7 @@ struct DevicesView: View {
             ScrollView {
                 VStack(spacing: 20) {
                     header
-                    Radar(active: discovery.isScanning)
+                    Radar(active: discovery.isScanning, blips: discovery.found.count)
                         .frame(height: 150)
 
                     if !discovery.hasWiFi {
@@ -23,14 +26,26 @@ struct DevicesView: View {
 
                     if !model.savedTVs.isEmpty {
                         section("Saved TVs") {
+                            Text("Touch and hold a TV to rename or forget it.")
+                                .font(.system(size: 12))
+                                .foregroundStyle(Neon.muted)
+                                .frame(maxWidth: .infinity, alignment: .leading)
                             ForEach(model.savedTVs) { tv in
                                 row(name: tv.name, detail: tv.model.isEmpty ? tv.host : "\(tv.model) · \(tv.host)",
                                     selected: tv.host == model.current?.host) { model.select(tv) }
                                 .contextMenu {
-                                    Button(role: .destructive) { model.forget(tv) } label: {
+                                    Button {
+                                        newName = tv.name
+                                        renaming = tv
+                                    } label: {
+                                        Label("Rename", systemImage: "pencil")
+                                    }
+                                    Button(role: .destructive) { withAnimation(.spring()) { model.forget(tv) } } label: {
                                         Label("Forget this TV", systemImage: "trash")
                                     }
                                 }
+                                .transition(.asymmetric(insertion: .scale(scale: 0.9).combined(with: .opacity),
+                                                        removal: .move(edge: .leading).combined(with: .opacity)))
                             }
                         }
                     }
@@ -68,6 +83,14 @@ struct DevicesView: View {
             AppAnalytics.log("tv_search_started")
         }
         .onDisappear { discovery.stop() }
+        .alert(Text("Rename TV"), isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
+            TextField(text: $newName) { Text("Name") }
+            Button("Save") {
+                if let tv = renaming { model.rename(tv, to: newName) }
+                renaming = nil
+            }
+            Button("Cancel", role: .cancel) { renaming = nil }
+        }
     }
 
     private var header: some View {
@@ -111,6 +134,8 @@ struct DevicesView: View {
                 HStack {
                     Image(systemName: "keyboard")
                     Text("Enter the TV’s IP address")
+                        .lineLimit(2)
+                        .multilineTextAlignment(.leading)
                     Spacer()
                     Image(systemName: showManual ? "chevron.up" : "chevron.down")
                 }
@@ -132,10 +157,17 @@ struct DevicesView: View {
                     .frame(minHeight: 48)
                     .background(GlassSurface(pressed: false, cornerRadius: 16))
 
-                    Button(action: connectManual) { Text("Connect") }
-                        .buttonStyle(GlassKeyStyle(height: 48))
-                        .frame(width: 110)
-                        .disabled(!TVDiscovery.isValidAddress(manualAddress))
+                    Button(action: connectManual) {
+                        if probing {
+                            ProgressView().tint(Neon.cyan)
+                        } else {
+                            Text("Connect").font(.system(size: 16, weight: .semibold))
+                        }
+                    }
+                    .buttonStyle(GlassKeyStyle(height: 48))
+                    .fixedSize(horizontal: true, vertical: false)
+                    .frame(minWidth: 96)
+                    .disabled(!TVDiscovery.isValidAddress(manualAddress) || probing)
                 }
                 Text("On the TV: Settings › General › Network › Network Status › IP Settings.")
                     .font(.system(size: 12))
@@ -149,8 +181,10 @@ struct DevicesView: View {
 
     private func connectManual() {
         let host = manualAddress.trimmingCharacters(in: .whitespaces)
+        probing = true
         Task {
             let found = await TVDiscovery.probe(host, timeout: 3)
+            probing = false
             model.select(SavedTV(name: found?.name ?? "Samsung TV", host: host, model: found?.model ?? ""))
         }
     }
@@ -175,6 +209,7 @@ struct DevicesView: View {
                         .font(.system(size: 16, weight: .semibold))
                         .foregroundStyle(Neon.ink)
                         .lineLimit(1)
+                        .minimumScaleFactor(0.8)
                     Text(detail)
                         .font(.system(size: 12))
                         .foregroundStyle(Neon.muted)
@@ -203,47 +238,62 @@ struct DevicesView: View {
     }
 }
 
-/// Sweeping radar while the search runs.
+/// Sweeping radar while the search runs: a turning beam, rings that pulse
+/// outward and blips that light up as the beam passes them.
 private struct Radar: View {
     let active: Bool
-    @State private var angle: Double = 0
-    @State private var wave = false
+    let blips: Int
 
     var body: some View {
-        ZStack {
-            ForEach(0..<3) { i in
-                Circle()
-                    .stroke(Neon.cyan.opacity(0.15 + Double(i) * 0.05), lineWidth: 1)
-                    .frame(width: CGFloat(60 + i * 45), height: CGFloat(60 + i * 45))
+        TimelineView(.animation(minimumInterval: 1 / 60, paused: !active || Motion.reduced)) { context in
+            let t = Clock.t(context.date)
+            let angle = (t / 2.6).truncatingRemainder(dividingBy: 1) * 360
+            ZStack {
+                ForEach(0..<3) { i in
+                    Circle()
+                        .stroke(Neon.cyan.opacity(0.14 + Double(i) * 0.05), lineWidth: 1)
+                        .frame(width: CGFloat(60 + i * 45), height: CGFloat(60 + i * 45))
+                }
+                if active {
+                    // The beam: a thin bright edge with a fading tail behind it.
+                    Circle()
+                        .fill(AngularGradient(
+                            gradient: Gradient(stops: [
+                                .init(color: Neon.cyan.opacity(0), location: 0),
+                                .init(color: Neon.cyan.opacity(0), location: 0.72),
+                                .init(color: Neon.cyan.opacity(0.42), location: 0.995),
+                                .init(color: Neon.cyan.opacity(0), location: 1)
+                            ]),
+                            center: .center))
+                        .frame(width: 150, height: 150)
+                        .rotationEffect(.degrees(angle))
+                    ForEach(0..<2) { i in
+                        let phase = ((t + Double(i) * 0.9) / 1.8).truncatingRemainder(dividingBy: 1)
+                        Circle()
+                            .stroke(Neon.magenta.opacity(0.7 * (1 - phase)), lineWidth: 1.5)
+                            .frame(width: 60, height: 60)
+                            .scaleEffect(1 + phase * 1.5)
+                    }
+                    ForEach(0..<blips, id: \.self) { i in
+                        let a = Double(i) * 137.5 + 40
+                        let r = CGFloat(38 + (i * 17) % 30)
+                        let lit = max(0, 1 - ((angle - a).truncatingRemainder(dividingBy: 360) + 360)
+                            .truncatingRemainder(dividingBy: 360) / 180)
+                        Circle()
+                            .fill(Neon.ok)
+                            .frame(width: 7, height: 7)
+                            .shadow(color: Neon.ok, radius: 6)
+                            .opacity(0.35 + 0.65 * lit)
+                            .offset(x: r * cos(a * .pi / 180), y: r * sin(a * .pi / 180))
+                    }
+                }
+                Image(systemName: "tv")
+                    .font(.system(size: 26, weight: .medium))
+                    .foregroundStyle(Neon.gradient)
+                    .shadow(color: Neon.cyan.opacity(0.6), radius: 10)
+                    .scaleEffect(active ? 1 + 0.06 * sin(t * 3) : 1)
             }
-            if active {
-                Circle()
-                    .fill(AngularGradient(colors: [Neon.cyan.opacity(0), Neon.cyan.opacity(0.45)],
-                                          center: .center, startAngle: .degrees(0), endAngle: .degrees(90)))
-                    .frame(width: 150, height: 150)
-                    .rotationEffect(.degrees(angle))
-                    .mask(Circle().frame(width: 150, height: 150))
-                Circle()
-                    .stroke(Neon.magenta.opacity(0.6), lineWidth: 1.5)
-                    .frame(width: 60, height: 60)
-                    .scaleEffect(wave ? 2.5 : 1)
-                    .opacity(wave ? 0 : 0.8)
-            }
-            Image(systemName: "tv")
-                .font(.system(size: 26, weight: .medium))
-                .foregroundStyle(Neon.gradient)
-                .shadow(color: Neon.cyan.opacity(0.6), radius: 10)
         }
-        .onAppear(perform: animate)
-        .onChange(of: active) { _ in animate() }
         .accessibilityHidden(true)
-    }
-
-    private func animate() {
-        guard active, !Motion.reduced else { return }
-        angle = 0
-        wave = false
-        withAnimation(.linear(duration: 2.4).repeatForever(autoreverses: false)) { angle = 360 }
-        withAnimation(.easeOut(duration: 1.8).repeatForever(autoreverses: false)) { wave = true }
     }
 }
