@@ -19,7 +19,7 @@ jobs:
           python3 -c "import json; [json.load(open(f)) for f in ['TizenRemote/Localizable.xcstrings','TizenRemote/InfoPlist.xcstrings']]; print('string catalogs OK')"
 
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
