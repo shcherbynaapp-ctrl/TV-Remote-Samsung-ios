@@ -1,0 +1,38 @@
+name: Promo assets
+
+# Puts the promo pictures from appstore/promo on the App Store page of the
+# version being prepared: the product page header (header.png, one for every
+# language) and the search results picture (search/<locale>.png).
+# They are reviewed together with the version.
+#
+# Uses the TestFlight secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
+
+on:
+  workflow_dispatch:
+    inputs:
+      locales:
+        description: "App Store languages (codes, comma-separated) or 'all'"
+        required: false
+        default: "en-US"
+      what:
+        description: "both, header or search"
+        required: false
+        default: "both"
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      LOCALES: ${{ inputs.locales }}
+      WHAT: ${{ inputs.what }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Upload and place
+        run: |
+          export BUNDLE_ID=$(grep -m1 -o 'PRODUCT_BUNDLE_IDENTIFIER = [^;]*' TizenRemote.xcodeproj/project.pbxproj | sed 's/.*= //; s/"//g')
+          python3 .github/scripts/asc_promo.py

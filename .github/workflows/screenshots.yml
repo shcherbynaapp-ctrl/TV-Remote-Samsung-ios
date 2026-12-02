@@ -117,9 +117,10 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
-              # This runner can be slow to draw: wait until two shots in a row are the same size and not blank.
+              # This runner can be slow to draw: wait until two shots in a row are the same size and not blank
+              # (at most 8 tries: the screens are animated, so they may never be exactly the same).
               prev=0
-              for try in $(seq 1 20); do
+              for try in $(seq 1 8); do
                 sleep 4
                 xcrun simctl io "$UDID" screenshot "$file" >/dev/null 2>&1
                 size=$(stat -f%z "$file")
@@ -174,6 +175,8 @@ jobs:
         continue-on-error: true
         run: |
           python3 .github/scripts/preview_sheets.py "$RUNNER_TEMP/shots" "$RUNNER_TEMP/preview"
+          # Full-size English app screens too, for promo art (search results banner).
+          mkdir -p "$RUNNER_TEMP/preview/raw" && cp "$RUNNER_TEMP"/raw/en/*.png "$RUNNER_TEMP/preview/raw/" || true
           bash .github/scripts/push_previews.sh "$RUNNER_TEMP/preview"
         env:
           GH_TOKEN: ${{ github.token }}
