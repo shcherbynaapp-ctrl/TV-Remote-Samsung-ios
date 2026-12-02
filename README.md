@@ -6,3 +6,43 @@ SwiftUI, тёмный неон, iOS 17+, только iPhone.
 - App Store: «TV Remote for Samsung Tizen»
 - Bundle ID: `com.sams.tizenremote`, SKU `TIZENREMOTE001`, Team `K2D223J9QH`
 - Имя сборки (CFBundleName): `TizenRemote`, имя под иконкой: «TV Remote»
+
+## Как это работает
+
+Телевизор Samsung слушает WebSocket `wss://<ip>:8002/api/v2/channels/samsung.remote.control`.
+При первом подключении на экране ТВ появляется запрос «Разрешить / Запретить».
+После «Разрешить» телевизор присылает токен, приложение его запоминает и дальше
+подключается без вопросов. Старые модели без порта 8002 пробуются через `ws://<ip>:8001`.
+
+Поиск ТВ: приложение опрашивает адреса своей Wi-Fi-подсети (`http://<ip>:8001/api/v2/`).
+Нужно только разрешение «Локальная сеть», специальных прав Apple не требуется.
+Если ТВ не нашёлся, можно ввести IP вручную.
+
+## Структура
+
+| Папка / файл | Что внутри |
+|---|---|
+| `TizenRemote/Samsung/` | Протокол Tizen: подключение, клавиши, приложения ТВ, поиск в сети |
+| `TizenRemote/Views/` | Экраны: онбординг, пульт, тачпад, приложения, «Ещё», список ТВ, настройки, оценка |
+| `TizenRemote/AppModel.swift` | Состояние приложения и все команды на ТВ |
+| `TizenRemote/Analytics.swift` | Firebase Analytics (включается, только если при сборке есть конфиг) |
+| `TizenRemote/Localizable.xcstrings` | Переводы интерфейса: en, ru, uk, es, de, fr, it, pt-BR |
+| `TizenRemote/PrivacyInfo.xcprivacy` | Манифест приватности для Apple |
+| `Config/Info.plist` | Доступ к локальной сети, тёмная тема, шифрование «нет» |
+
+## Workflows (вкладка Actions)
+
+| Workflow | Когда | Что делает |
+|---|---|---|
+| **Build** | сам, на каждый PR и push | Проверяет, что проект собирается под симулятор. Секреты не нужны. |
+| **Firebase app** | вручную, один раз | Регистрирует приложение в общем Firebase-проекте и проверяет, что конфиг скачивается. |
+| **TestFlight** | вручную | Собирает приложение, подписывает облачным сертификатом через API-ключ и загружает в TestFlight. |
+
+Секреты репозитория: `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8`, `FIREBASE_SERVICE_ACCOUNT`.
+`GoogleService-Info.plist` в репозиторий не кладётся: TestFlight скачивает его при каждой сборке.
+
+## Скриншоты без телевизора
+
+Debug-сборка с аргументом запуска `-screenshotScene <scene>` показывает готовый экран
+с демо-данными: `remote`, `touchpad`, `apps`, `more`, `devices`, `approval`, `onboarding`, `settings`.
+В Release этот режим выключен.
