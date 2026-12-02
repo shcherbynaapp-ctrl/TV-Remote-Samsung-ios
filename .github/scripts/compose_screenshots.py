@@ -199,7 +199,7 @@ def main():
             if not os.path.exists(src):
                 src = os.path.join(raw, "en", f"{n}_{scene}.png")
             img = frame.compose(Image.open(src), title, s["font"])
-            img.save(os.path.join(dest, code, f"{n}.png"), optimize=True)
+            img.save(os.path.join(dest, code, f"{n}.png"))
             made += 1
         print(f"✓ {code}")
     print(f"{made} screenshots in {dest}")
