@@ -20,6 +20,10 @@ jobs:
       FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v4
+      - name: Diagnostics (projects, apps, Google Analytics)
+        run: |
+          bundle=$(grep -m1 -o 'PRODUCT_BUNDLE_IDENTIFIER = [^;]*' TizenRemote.xcodeproj/project.pbxproj | sed 's/.*= //; s/"//g')
+          python3 .github/scripts/firebase_config.py --bundle-id "$bundle" --diagnose
       - name: Register app and check its config
         run: |
           bundle=$(grep -m1 -o 'PRODUCT_BUNDLE_IDENTIFIER = [^;]*' TizenRemote.xcodeproj/project.pbxproj | sed 's/.*= //; s/"//g')
