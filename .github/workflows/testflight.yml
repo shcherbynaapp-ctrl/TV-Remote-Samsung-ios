@@ -76,6 +76,32 @@ jobs:
             | grep -E "error:|warning: .*TizenRemote/|ARCHIVE (SUCCEEDED|FAILED)" || true
           test -d "$RUNNER_TEMP/TizenRemote.xcarchive/Products/Applications"
 
+      - name: Check Firebase made it into the app
+        run: |
+          app=$(ls -d "$RUNNER_TEMP/TizenRemote.xcarchive"/Products/Applications/*.app)
+          plist="$app/GoogleService-Info.plist"
+          if [ ! -f "$plist" ]; then
+            if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+              echo "::error::GoogleService-Info.plist is missing from the app: Firebase would stay off"
+              exit 1
+            fi
+            echo "::warning::This build has no Firebase"
+            exit 0
+          fi
+          config_bundle=$(/usr/libexec/PlistBuddy -c "Print :BUNDLE_ID" "$plist")
+          app_bundle=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" "$app/Info.plist")
+          echo "Firebase config is for $config_bundle, app is $app_bundle"
+          if [ "$config_bundle" != "$app_bundle" ]; then
+            echo "::error::Firebase config bundle ID ($config_bundle) does not match the app ($app_bundle)"
+            exit 1
+          fi
+          exe=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$app/Info.plist")
+          if ! strings "$app/$exe" | grep -q "\[Firebase\] on:"; then
+            echo "::error::The app was compiled without the Firebase start-up code (FirebaseCore not importable)"
+            exit 1
+          fi
+          echo "Firebase: config and start-up code are in the app"
+
       - name: Ad-hoc sign the archive (export re-signs it for the App Store)
         run: |
           app=$(ls -d "$RUNNER_TEMP/TizenRemote.xcarchive"/Products/Applications/*.app)
