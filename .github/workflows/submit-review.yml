@@ -1,0 +1,44 @@
+name: Submit for review
+
+# Creates the App Store version (or reuses the draft), attaches the build,
+# fills "What's New" in every language and sends the version to App Review.
+# Uses the TestFlight secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, e.g. 1.0.1 (empty = MARKETING_VERSION from the project)"
+        required: false
+      build:
+        description: "Build number (empty = newest build of that version)"
+        required: false
+      dry_run:
+        description: "Prepare everything but do not submit"
+        type: boolean
+        default: false
+
+concurrency:
+  group: submit-review
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      BUILD: ${{ inputs.build }}
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Submit
+        run: |
+          export BUNDLE_ID=$(grep -m1 -o 'PRODUCT_BUNDLE_IDENTIFIER = [^;]*' TizenRemote.xcodeproj/project.pbxproj | sed 's/.*= //; s/"//g')
+          export VERSION="${{ inputs.version }}"
+          [ -z "$VERSION" ] && VERSION=$(grep -m1 -o 'MARKETING_VERSION = [^;]*' TizenRemote.xcodeproj/project.pbxproj | sed 's/.*= //')
+          echo "App $BUNDLE_ID, version $VERSION, build ${BUILD:-newest}"
+          python3 .github/scripts/asc_submit.py
