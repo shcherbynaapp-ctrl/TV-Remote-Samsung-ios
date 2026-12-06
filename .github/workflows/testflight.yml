@@ -96,7 +96,7 @@ jobs:
             exit 1
           fi
           exe=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$app/Info.plist")
-          if ! strings "$app/$exe" | grep -q "\[Firebase\] on:"; then
+          if ! strings "$app/$exe" | grep -c "\[Firebase\] on:" > /dev/null; then
             echo "::error::The app was compiled without the Firebase start-up code (FirebaseCore not importable)"
             exit 1
           fi
