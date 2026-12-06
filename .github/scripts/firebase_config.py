@@ -146,11 +146,58 @@ def register(token, project, bundle_id, name):
     die("Firebase took too long to register the app")
 
 
+def try_api(token, url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(
+                url, headers={"Authorization": f"Bearer {token}"}), timeout=60) as resp:
+            return json.load(resp), None
+    except urllib.error.HTTPError as err:
+        return None, err.code
+
+
+def diagnose(token, account, bundle_id):
+    """Print every Firebase project the service account sees, its iOS apps and Analytics link."""
+    lines = [f"Service account project: {account.get('project_id', '?')}",
+             f"FIREBASE_PROJECT_ID variable: {os.environ.get('FIREBASE_PROJECT_ID') or '(not set)'}", ""]
+    projects, code = try_api(token, f"{FIREBASE}/projects?pageSize=100")
+    if projects is None:
+        lines.append(f"Cannot list projects: HTTP {code}")
+        projects = {"results": [{"projectId": account.get("project_id")}]}
+    for proj in projects.get("results", []):
+        pid = proj.get("projectId")
+        lines.append(f"Project {pid} ({proj.get('displayName', '')})")
+        apps, code = try_api(token, f"{FIREBASE}/projects/{pid}/iosApps?pageSize=100")
+        app_ids = {}
+        for app in (apps or {}).get("apps", []):
+            app_ids[app["appId"]] = app.get("bundleId")
+            mark = "  <-- this app" if app.get("bundleId") == bundle_id else ""
+            lines.append(f"  iOS app {app.get('bundleId')}{mark}")
+        if apps is None:
+            lines.append(f"  cannot list iOS apps: HTTP {code}")
+        details, code = try_api(token, f"{FIREBASE}/projects/{pid}/analyticsDetails")
+        if details is None:
+            lines.append(f"  Google Analytics: {'NOT linked' if code == 404 else f'cannot read (HTTP {code})'}")
+        else:
+            prop = details.get("analyticsProperty", {})
+            lines.append(f"  Google Analytics property {prop.get('displayName')} ({prop.get('id')})")
+            for m in details.get("streamMappings", []):
+                lines.append(f"    stream {m.get('streamId')} for {app_ids.get(m.get('app', '').split('/')[-1], m.get('app'))}")
+        lines.append("")
+    text = "\n".join(lines)
+    print(text)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write("### Firebase diagnostics\n```\n" + text + "\n```\n")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--bundle-id", required=True)
     parser.add_argument("--display-name", default="")
     parser.add_argument("--out", default="")
+    parser.add_argument("--diagnose", action="store_true",
+                        help="only print projects, apps and Analytics links the account sees")
     args = parser.parse_args()
 
     account = load_account()
@@ -158,6 +205,9 @@ def main():
     if not project:
         die("Cannot tell which Firebase project to use")
     token = get_token(account)
+    if args.diagnose:
+        diagnose(token, account, args.bundle_id)
+        return
 
     app_id, count = existing_app(token, project, args.bundle_id)
     if app_id:
