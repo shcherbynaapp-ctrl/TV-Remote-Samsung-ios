@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		B20000000000000000000081 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000091 /* FirebaseAnalytics */; };
 		B20000000000000000000082 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000092 /* FirebaseCrashlytics */; };
+		B20000000000000000000083 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = B20000000000000000000093 /* FirebaseCore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +32,7 @@
 			files = (
 				B20000000000000000000081 /* FirebaseAnalytics in Frameworks */,
 				B20000000000000000000082 /* FirebaseCrashlytics in Frameworks */,
+				B20000000000000000000083 /* FirebaseCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -85,6 +87,7 @@
 			packageProductDependencies = (
 				B20000000000000000000091 /* FirebaseAnalytics */,
 				B20000000000000000000092 /* FirebaseCrashlytics */,
+				B20000000000000000000093 /* FirebaseCore */,
 			);
 			productName = TizenRemote;
 			productReference = B20000000000000000000001 /* TVRemoteSamsungTizen.app */;
@@ -375,6 +378,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = B20000000000000000000090 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseCrashlytics;
+		};
+		B20000000000000000000093 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B20000000000000000000090 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

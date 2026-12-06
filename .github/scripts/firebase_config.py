@@ -93,6 +93,28 @@ def api(token, method, url, body=None):
             f"{err.read().decode(errors='replace')[:500]}")
 
 
+def check_analytics(token, project, app_id):
+    """Warn when Google Analytics is not linked, because then events go nowhere."""
+    request = urllib.request.Request(f"{FIREBASE}/projects/{project}/analyticsDetails",
+                                     headers={"Authorization": f"Bearer {token}"})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as resp:
+            details = json.load(resp)
+    except urllib.error.HTTPError as err:
+        if err.code == 404:
+            print("::warning::Google Analytics is not linked to this Firebase project, so no events "
+                  "will show up. Firebase console -> Project settings -> Integrations -> Google Analytics -> Enable.")
+        else:
+            print(f"::warning::Could not check Google Analytics: HTTP {err.code}")
+        return
+    prop = details.get("analyticsProperty", {})
+    print(f"Firebase: Google Analytics property {prop.get('displayName', '?')} ({prop.get('id', '?')})")
+    streams = [m for m in details.get("streamMappings", []) if m.get("app", "").endswith(app_id)]
+    if not streams:
+        print("::warning::This app has no Google Analytics data stream yet. Open the app in the "
+              "Firebase console once (Project settings -> Integrations -> Google Analytics) to create it.")
+
+
 def existing_app(token, project, bundle_id):
     page_token = ""
     total = 0
@@ -146,6 +168,8 @@ def main():
             print(f"::warning::The shared Firebase project already has {count} iOS apps; the limit is 30.")
         app_id = register(token, project, args.bundle_id, args.display_name or args.bundle_id)
         print(f"Firebase: registered {args.bundle_id}")
+
+    check_analytics(token, project, app_id)
 
     if args.out:
         config = api(token, "GET", f"{FIREBASE}/projects/{project}/iosApps/{app_id}/config")

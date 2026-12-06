@@ -17,13 +17,19 @@ enum AppAnalytics {
 
     static func start() {
         #if canImport(FirebaseCore)
-        guard !ScreenshotMode.isOn,
-              Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist") != nil else { return }
+        guard !ScreenshotMode.isOn else { return }
+        guard Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist") != nil else {
+            print("[Firebase] off: GoogleService-Info.plist is not in the app (only TestFlight builds get it)")
+            return
+        }
         FirebaseApp.configure()
         #if canImport(FirebaseCrashlytics)
         Crashlytics.crashlytics().setCrashlyticsCollectionEnabled(true)
         #endif
         isEnabled = true
+        print("[Firebase] on: app id \(FirebaseApp.app()?.options.googleAppID ?? "?")")
+        #else
+        print("[Firebase] off: the Firebase SDK is not linked into this build")
         #endif
     }
 
