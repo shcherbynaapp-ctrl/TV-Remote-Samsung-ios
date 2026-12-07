@@ -287,6 +287,12 @@ final class AppModel: ObservableObject {
         session?.requestInstalledApps()
     }
 
+    /// The app came back from the background: a new visit, so key presses
+    /// for the rating prompt are counted from zero again.
+    func startNewVisit() {
+        sessionPresses = 0
+    }
+
     private func countPress() {
         sessionPresses += 1
         if sessionPresses == ReviewPolicy.pressesBeforePrompt { maybeShowReview() }

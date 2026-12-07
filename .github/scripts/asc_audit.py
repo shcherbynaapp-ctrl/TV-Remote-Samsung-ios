@@ -46,6 +46,7 @@ def main():
     bundle = os.environ["BUNDLE_ID"]
     app = api("GET", f"/apps?filter[bundleId]={bundle}")["data"][0]
     app_id = app["id"]
+    print(f"App Store Apple ID: {app_id}")
     versions = every(f"/apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=20")
     version = next((v for v in versions if v["attributes"]["appStoreState"] in EDITABLE), None)
     if not version:
