@@ -118,7 +118,7 @@ struct SettingsView: View {
                             // Open the review page itself: iOS often hides the
                             // system rating sheet, so a button can't rely on it.
                             AppAnalytics.log("review_settings")
-                            ReviewPolicy.finish()
+                            ReviewPolicy.rateTapped()
                             openURL(Links.writeReview)
                         }
                         linkRow("Help & support", icon: "questionmark.circle") { openURL(Links.support) }

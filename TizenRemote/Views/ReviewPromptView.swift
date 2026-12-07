@@ -5,28 +5,51 @@ import StoreKit
 ///
 /// First on the 2nd launch, once the remote is connected and has been used a
 /// little. "Not now" postpones it with growing gaps (3, 6, 10 launches, at
-/// least a day apart). After the person rates, we never ask again.
+/// least a day apart); after the 4th "Not now" we stop asking.
 /// Any star opens Apple's own rating sheet: low ratings are not filtered out.
+///
+/// iOS doesn't tell the app whether its rating sheet actually appeared (it
+/// silently skips it after 3 times a year or if the person already rated),
+/// so "Rate" is never taken as proof of a rating. It only pauses the prompt:
+/// we may ask again in a later app version, at least 4 months later.
 enum ReviewPolicy {
     private static let launchesKey = "launchCount"
     private static let doneKey = "reviewDone"
     private static let nextKey = "reviewNextLaunch"
     private static let askedKey = "reviewAsked"
     private static let lastKey = "reviewLastShown"
+    private static let ratedAtKey = "reviewRatedAt"
+    private static let ratedVersionKey = "reviewRatedVersion"
     private static let gaps = [3, 6, 10]
+    private static let pauseAfterRate: TimeInterval = 120 * 24 * 3600
 
     /// Key presses in one session before asking.
     static let pressesBeforePrompt = 10
 
+    private static var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
+    }
+
     static func registerLaunch() {
         let d = UserDefaults.standard
         d.set(d.integer(forKey: launchesKey) + 1, forKey: launchesKey)
+        // Older builds stopped for good after "Rate", even if no sheet showed.
+        // Turn that into the pause above (a stop after 4× "Not now" stays).
+        if d.bool(forKey: doneKey) && d.integer(forKey: askedKey) <= gaps.count {
+            d.set(false, forKey: doneKey)
+            d.set(Date(), forKey: ratedAtKey)
+            d.set("", forKey: ratedVersionKey)
+        }
     }
 
     static var shouldPrompt: Bool {
         if ScreenshotMode.isOn { return false }
         let d = UserDefaults.standard
         guard !d.bool(forKey: doneKey) else { return false }
+        if let rated = d.object(forKey: ratedAtKey) as? Date {
+            guard Date().timeIntervalSince(rated) >= pauseAfterRate,
+                  d.string(forKey: ratedVersionKey) != appVersion else { return false }
+        }
         let next = d.object(forKey: nextKey) as? Int ?? 2
         guard d.integer(forKey: launchesKey) >= next else { return false }
         if let last = d.object(forKey: lastKey) as? Date, Date().timeIntervalSince(last) < 20 * 3600 { return false }
@@ -46,7 +69,14 @@ enum ReviewPolicy {
         }
     }
 
-    static func finish() { UserDefaults.standard.set(true, forKey: doneKey) }
+    /// The person tapped "Rate". We can't know if they really rated, so pause
+    /// the prompt instead of switching it off forever.
+    static func rateTapped() {
+        let d = UserDefaults.standard
+        d.set(Date(), forKey: ratedAtKey)
+        d.set(appVersion, forKey: ratedVersionKey)
+        d.set(0, forKey: askedKey)
+    }
 }
 
 struct ReviewPromptView: View {
@@ -137,7 +167,7 @@ struct ReviewPromptView: View {
 
     private func rate() {
         AppAnalytics.log("review_rate", ["stars": chosen])
-        ReviewPolicy.finish()
+        ReviewPolicy.rateTapped()
         close()
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { requestReview() }
     }
