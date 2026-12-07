@@ -5,7 +5,6 @@ struct SettingsView: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
-    @Environment(\.requestReview) private var requestReview
     @AppStorage("hapticStrength") private var hapticStrength = 1
     @AppStorage("reduceMotion") private var reduceMotion = false
     @AppStorage("accent") private var accent = Accent.cyan.rawValue
@@ -116,8 +115,11 @@ struct SettingsView: View {
                             }
                         }
                         linkRow("Rate the app", icon: "star") {
+                            // Open the review page itself: iOS often hides the
+                            // system rating sheet, so a button can't rely on it.
+                            AppAnalytics.log("review_settings")
                             ReviewPolicy.finish()
-                            requestReview()
+                            openURL(Links.writeReview)
                         }
                         linkRow("Help & support", icon: "questionmark.circle") { openURL(Links.support) }
                         linkRow("Privacy policy", icon: "hand.raised") { openURL(Links.privacy) }
